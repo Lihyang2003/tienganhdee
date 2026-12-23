@@ -51,6 +51,15 @@ VOICES = {
     'nell': ('en-ZA-LeahNeural', 2, 6), 'lin': ('en-HK-YanNeural', -6, -4),
     'jim': ('en-US-EricNeural', 0, -4), 'moore': ('en-US-MichelleNeural', -2, -6),
     'pete': ('en-IN-PrabhatNeural', -2, -8), 'sol': ('en-PH-JamesNeural', 0, 0),
+    # Vùng 6 · Harbor Beach
+    'marina': ('en-PH-RosaNeural', 2, 6), 'basil': ('en-IN-PrabhatNeural', -4, -6),
+    'rosa': ('en-AU-NatashaNeural', -4, -6), 'poppy': ('en-US-AriaNeural', 4, 6),
+    'reed': ('en-NG-AbeoNeural', -10, -12), 'dot': ('en-GB-SoniaNeural', -14, 8),
+    'mo': ('en-KE-ChilembaNeural', 2, 2), 'hana': ('en-SG-LunaNeural', 0, 4),
+    'gus': ('en-US-GuyNeural', -6, -14), 'cleo': ('en-US-JennyNeural', 2, 0),
+    'raj': ('en-IN-PrabhatNeural', 4, 6), 'tess': ('en-GB-LibbyNeural', 2, 8),
+    'eli': ('en-US-AnaNeural', 6, 10), 'viv': ('en-ZA-LeahNeural', 4, 2),
+    'cora': ('en-CA-ClaraNeural', 0, -2),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 

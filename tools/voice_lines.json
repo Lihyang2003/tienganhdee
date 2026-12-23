@@ -7168,5 +7168,1757 @@
   "text": "The tree is very tall.",
   "who": "",
   "region": "downtown"
+ },
+ {
+  "key": "marina|Hi there! I'm Marina. I'm a travel guide here at Harbor Beach.",
+  "text": "Hi there! I'm Marina. I'm a travel guide here at Harbor Beach.",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Are you on holiday? Let's learn some words for your trip.",
+  "text": "Are you on holiday? Let's learn some words for your trip.",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "|trip",
+  "text": "trip",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|holiday",
+  "text": "holiday",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sea",
+  "text": "sea",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|suitcase",
+  "text": "suitcase",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|beach",
+  "text": "beach",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|island",
+  "text": "island",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sunglasses",
+  "text": "sunglasses",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|swimsuit",
+  "text": "swimsuit",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sun cream",
+  "text": "sun cream",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|camera",
+  "text": "camera",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|postcard",
+  "text": "postcard",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|souvenir",
+  "text": "souvenir",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sandals",
+  "text": "sandals",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sailboat",
+  "text": "sailboat",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|backpack",
+  "text": "backpack",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|I'm going to visit the island.",
+  "text": "I'm going to visit the island.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|What are you going to do?",
+  "text": "What are you going to do?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|We're going to swim in the sea.",
+  "text": "We're going to swim in the sea.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Are you going to take a boat trip?",
+  "text": "Are you going to take a boat trip?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Don't forget your sun cream!",
+  "text": "Don't forget your sun cream!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Have a nice trip!",
+  "text": "Have a nice trip!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|What are you going to do tomorrow?",
+  "text": "What are you going to do tomorrow?",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Are you going to swim?",
+  "text": "Are you going to swim?",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, I am. I'm going to swim in the sea.",
+  "text": "Yes, I am. I'm going to swim in the sea.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Have a nice trip!",
+  "text": "Have a nice trip!",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "|Thank you!",
+  "text": "Thank you!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|First, ask Mo. He is on the beach, under the red and white umbrella.",
+  "text": "First, ask Mo. He is on the beach, under the red and white umbrella.",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "mo|Tomorrow? I'm going to swim in the sea and build a big sandcastle!",
+  "text": "Tomorrow? I'm going to swim in the sea and build a big sandcastle!",
+  "who": "mo",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Next, ask Hana. She is on the pier with her big camera.",
+  "text": "Next, ask Hana. She is on the pier with her big camera.",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "hana|I'm going to take photos of the lighthouse. Then I'm going to buy some postcards.",
+  "text": "I'm going to take photos of the lighthouse. Then I'm going to buy some postcards.",
+  "who": "hana",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Thank you! So, what is Hana going to do?",
+  "text": "Thank you! So, what is Hana going to do?",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Photos of the lighthouse, and Mo is going to swim. Nobody wants my boat trip… except you!",
+  "text": "Photos of the lighthouse, and Mo is going to swim. Nobody wants my boat trip… except you!",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "|She's going to take photos of the lighthouse.",
+  "text": "She's going to take photos of the lighthouse.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|She going to take photos of the lighthouse.",
+  "text": "She going to take photos of the lighthouse.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|She's going take photos of the lighthouse.",
+  "text": "She's going take photos of the lighthouse.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Here is a ticket for the boat trip. Have a nice trip!",
+  "text": "Here is a ticket for the boat trip. Have a nice trip!",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|Tomorrow there is a boat trip to Gull Island. Can you ask two tourists about their plans?",
+  "text": "Tomorrow there is a boat trip to Gull Island. Can you ask two tourists about their plans?",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "|I'm going to buy a postcard.",
+  "text": "I'm going to buy a postcard.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|They aren't going to swim. The sea is cold.",
+  "text": "They aren't going to swim. The sea is cold.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Are you going to take a boat trip? Yes, I am.",
+  "text": "Are you going to take a boat trip? Yes, I am.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|She is going to swim.",
+  "text": "She is going to swim.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Good afternoon! Welcome to the Seaview Hotel. I'm Mr. Basil, the receptionist.",
+  "text": "Good afternoon! Welcome to the Seaview Hotel. I'm Mr. Basil, the receptionist.",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Let me teach you the words you need in a hotel, and how to ask politely.",
+  "text": "Let me teach you the words you need in a hotel, and how to ask politely.",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "|reception",
+  "text": "reception",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|receptionist",
+  "text": "receptionist",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|room key",
+  "text": "room key",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|single room",
+  "text": "single room",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|double room",
+  "text": "double room",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|breakfast",
+  "text": "breakfast",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|lift",
+  "text": "lift",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|swimming pool",
+  "text": "swimming pool",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|towel",
+  "text": "towel",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sea view",
+  "text": "sea view",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|luggage",
+  "text": "luggage",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|check in",
+  "text": "check in",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|check out",
+  "text": "check out",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|guest",
+  "text": "guest",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|floor",
+  "text": "floor",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could I have a double room, please?",
+  "text": "Could I have a double room, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Can you help me with my luggage?",
+  "text": "Can you help me with my luggage?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Of course.",
+  "text": "Of course.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Here is your key.",
+  "text": "Here is your key.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|What time is breakfast?",
+  "text": "What time is breakfast?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Your room is on the second floor.",
+  "text": "Your room is on the second floor.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Could I have a single room, please?",
+  "text": "Could I have a single room, please?",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "|Of course. Here is your key.",
+  "text": "Of course. Here is your key.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|What time is breakfast?",
+  "text": "What time is breakfast?",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "|From seven to ten.",
+  "text": "From seven to ten.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Can you help me with my luggage?",
+  "text": "Can you help me with my luggage?",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "|Sure!",
+  "text": "Sure!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "gus|Hello! I'm alone. Could I have a room for one person, please?",
+  "text": "Hello! I'm alone. Could I have a room for one person, please?",
+  "who": "gus",
+  "region": "harbor"
+ },
+ {
+  "key": "gus|A single room. Thank you very much!",
+  "text": "A single room. Thank you very much!",
+  "who": "gus",
+  "region": "harbor"
+ },
+ {
+  "key": "|Of course. Here is the key to a single room.",
+  "text": "Of course. Here is the key to a single room.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Of course. Here is the key to a double room.",
+  "text": "Of course. Here is the key to a double room.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could you have a single room?",
+  "text": "Could you have a single room?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Now, can you take some towels to Cleo? The towels are on the trolley next to the hotel door.",
+  "text": "Now, can you take some towels to Cleo? The towels are on the trolley next to the hotel door.",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "|You have the towels!",
+  "text": "You have the towels!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "cleo|Towels! Thank you, you are very kind.",
+  "text": "Towels! Thank you, you are very kind.",
+  "who": "cleo",
+  "region": "harbor"
+ },
+ {
+  "key": "cleo|Can you tell me: what time is breakfast?",
+  "text": "Can you tell me: what time is breakfast?",
+  "who": "cleo",
+  "region": "harbor"
+ },
+ {
+  "key": "cleo|From seven to ten. Great, I can sleep late!",
+  "text": "From seven to ten. Great, I can sleep late!",
+  "who": "cleo",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's from seven to ten.",
+  "text": "It's from seven to ten.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's from seven to eleven.",
+  "text": "It's from seven to eleven.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, I can breakfast.",
+  "text": "Yes, I can breakfast.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Thank you! You are a great receptionist. Could you come back tomorrow?",
+  "text": "Thank you! You are a great receptionist. Could you come back tomorrow?",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|It's a busy day at the Seaview Hotel! Can you help me with the guests?",
+  "text": "It's a busy day at the Seaview Hotel! Can you help me with the guests?",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could I have a room with a sea view, please?",
+  "text": "Could I have a room with a sea view, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Can you carry my suitcase, please?",
+  "text": "Can you carry my suitcase, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could you call a taxi for me? Sure.",
+  "text": "Could you call a taxi for me? Sure.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could I have a single room, please?",
+  "text": "Could I have a single room, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Can you help me, please?",
+  "text": "Can you help me, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could I have a towel, please?",
+  "text": "Could I have a towel, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Welcome to The Blue Fish! I'm Rosa. We cook the best seafood in Maple Bay.",
+  "text": "Welcome to The Blue Fish! I'm Rosa. We cook the best seafood in Maple Bay.",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Let's learn the words on the menu, and how to order.",
+  "text": "Let's learn the words on the menu, and how to order.",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "|menu",
+  "text": "menu",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|starter",
+  "text": "starter",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|soup",
+  "text": "soup",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|salad",
+  "text": "salad",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|main course",
+  "text": "main course",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|seafood",
+  "text": "seafood",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|prawns",
+  "text": "prawns",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|chips",
+  "text": "chips",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|dessert",
+  "text": "dessert",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|pasta",
+  "text": "pasta",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|bill",
+  "text": "bill",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|knife and fork",
+  "text": "knife and fork",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|spoon",
+  "text": "spoon",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|plate",
+  "text": "plate",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|glass",
+  "text": "glass",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|delicious",
+  "text": "delicious",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|A table for two, please.",
+  "text": "A table for two, please.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Is there any soup?",
+  "text": "Is there any soup?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|There are some prawns.",
+  "text": "There are some prawns.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Sorry, there aren't any chips today.",
+  "text": "Sorry, there aren't any chips today.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Would you like some water?",
+  "text": "Would you like some water?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could I have the bill, please?",
+  "text": "Could I have the bill, please?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Is there any soup today?",
+  "text": "Is there any soup today?",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, there is some fish soup.",
+  "text": "Yes, there is some fish soup.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Would you like a dessert?",
+  "text": "Would you like a dessert?",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, please. Some ice cream.",
+  "text": "Yes, please. Some ice cream.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Could I have the bill, please?",
+  "text": "Could I have the bill, please?",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "|Of course. Here you are.",
+  "text": "Of course. Here you are.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "raj|Hello! Are there any chips?",
+  "text": "Hello! Are there any chips?",
+  "who": "raj",
+  "region": "harbor"
+ },
+ {
+  "key": "raj|No chips? OK. I'd like some pasta, then.",
+  "text": "No chips? OK. I'd like some pasta, then.",
+  "who": "raj",
+  "region": "harbor"
+ },
+ {
+  "key": "|Sorry, there isn't any chips today.",
+  "text": "Sorry, there isn't any chips today.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, there are some chips.",
+  "text": "Yes, there are some chips.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "tess|And is there any soup?",
+  "text": "And is there any soup?",
+  "who": "tess",
+  "region": "harbor"
+ },
+ {
+  "key": "tess|Lovely! Some fish soup for me, please.",
+  "text": "Lovely! Some fish soup for me, please.",
+  "who": "tess",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, there is some fish soup today.",
+  "text": "Yes, there is some fish soup today.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, there are some fish soup today.",
+  "text": "Yes, there are some fish soup today.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|No, there isn't any soup.",
+  "text": "No, there isn't any soup.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|They are finished now. Please take the bill to their table. The bill is on the counter, next to the door.",
+  "text": "They are finished now. Please take the bill to their table. The bill is on the counter, next to the door.",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "raj|The bill, thank you! The food was delicious.",
+  "text": "The bill, thank you! The food was delicious.",
+  "who": "raj",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Thank you! Sit down and have some fish soup. It is free for you!",
+  "text": "Thank you! Sit down and have some fish soup. It is free for you!",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|My waiter is ill today. Can you help me with the customers? Look at the menu board first.",
+  "text": "My waiter is ill today. Can you help me with the customers? Look at the menu board first.",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "|There is some soup, but there isn’t any salad.",
+  "text": "There is some soup, but there isn’t any salad.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Are there any prawns? Yes, there are.",
+  "text": "Are there any prawns? Yes, there are.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Would you like some water? Yes, please.",
+  "text": "Would you like some water? Yes, please.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|There are some prawns on the plate.",
+  "text": "There are some prawns on the plate.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|There aren't any chips today.",
+  "text": "There aren't any chips today.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Are there any chips?",
+  "text": "Are there any chips?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|Hello! I'm Poppy. I'm getting ready for the Harbor Festival on the beach.",
+  "text": "Hello! I'm Poppy. I'm getting ready for the Harbor Festival on the beach.",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|Let's learn words for parties, and how to say dates.",
+  "text": "Let's learn words for parties, and how to say dates.",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "|birthday",
+  "text": "birthday",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|birthday cake",
+  "text": "birthday cake",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|gift",
+  "text": "gift",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|candles",
+  "text": "candles",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|party hat",
+  "text": "party hat",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|birthday card",
+  "text": "birthday card",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|calendar",
+  "text": "calendar",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|fireworks",
+  "text": "fireworks",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|festival",
+  "text": "festival",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|balloons",
+  "text": "balloons",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|lantern",
+  "text": "lantern",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|song",
+  "text": "song",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|party",
+  "text": "party",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|month",
+  "text": "month",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|first · second · third",
+  "text": "first · second · third",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|When is your birthday?",
+  "text": "When is your birthday?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|My birthday is on the fifth of May.",
+  "text": "My birthday is on the fifth of May.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's in May.",
+  "text": "It's in May.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Happy birthday!",
+  "text": "Happy birthday!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The festival is from the eleventh to the thirteenth of August.",
+  "text": "The festival is from the eleventh to the thirteenth of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|When is your birthday?",
+  "text": "When is your birthday?",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|When is the festival?",
+  "text": "When is the festival?",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's in August.",
+  "text": "It's in August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|Happy birthday!",
+  "text": "Happy birthday!",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|Oh no, I lost Dot's gift! I think it is on the beach, next to the big sandcastle.",
+  "text": "Oh no, I lost Dot's gift! I think it is on the beach, next to the big sandcastle.",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "|You found the gift!",
+  "text": "You found the gift!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "dot|A gift for me? Thank you, dear! Yes, today is my birthday, the eleventh of August.",
+  "text": "A gift for me? Thank you, dear! Yes, today is my birthday, the eleventh of August.",
+  "who": "dot",
+  "region": "harbor"
+ },
+ {
+  "key": "eli|Excuse me! When are the fireworks?",
+  "text": "Excuse me! When are the fireworks?",
+  "who": "eli",
+  "region": "harbor"
+ },
+ {
+  "key": "eli|The thirteenth! Two more days. I can’t wait!",
+  "text": "The thirteenth! Two more days. I can’t wait!",
+  "who": "eli",
+  "region": "harbor"
+ },
+ {
+  "key": "|They're on the thirteenth of August.",
+  "text": "They're on the thirteenth of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|They're on the thirteen of August.",
+  "text": "They're on the thirteen of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|They're in the thirteenth August.",
+  "text": "They're in the thirteenth August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|Thank you! Tell me, when is Dot's birthday?",
+  "text": "Thank you! Tell me, when is Dot's birthday?",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|That's today! Everybody, let's sing Happy Birthday!",
+  "text": "That's today! Everybody, let's sing Happy Birthday!",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's on the eleventh of August.",
+  "text": "It's on the eleventh of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's on the eleven of August.",
+  "text": "It's on the eleven of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's in the eleventh of August.",
+  "text": "It's in the eleventh of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|Happy birthday, Dot! And thank you for your help. Have some birthday cake!",
+  "text": "Happy birthday, Dot! And thank you for your help. Have some birthday cake!",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "poppy|The Harbor Festival starts today! And it's Grandma Dot's birthday. Can you help me?",
+  "text": "The Harbor Festival starts today! And it's Grandma Dot's birthday. Can you help me?",
+  "who": "poppy",
+  "region": "harbor"
+ },
+ {
+  "key": "|My birthday is on the third of March.",
+  "text": "My birthday is on the third of March.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The fireworks are on the thirteenth of August.",
+  "text": "The fireworks are on the thirteenth of August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Christmas is on the twenty-fifth of December.",
+  "text": "Christmas is on the twenty-fifth of December.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|When is the festival? It’s in August.",
+  "text": "When is the festival? It’s in August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The festival is in August.",
+  "text": "The festival is in August.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Today is the eleventh of August. (11)",
+  "text": "Today is the eleventh of August. (11)",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|January is the first month. (1)",
+  "text": "January is the first month. (1)",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Harbor Road",
+  "text": "Harbor Road",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Sunny Beach",
+  "text": "Sunny Beach",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Breakfast: 7:00 – 10:00",
+  "text": "Breakfast: 7:00 – 10:00",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Today: fish soup · prawns · pasta. Sorry, no chips today!",
+  "text": "Today: fish soup · prawns · pasta. Sorry, no chips today!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Harbor Festival: 11th – 13th August. Fireworks: 13th August, 9 p.m.",
+  "text": "Harbor Festival: 11th – 13th August. Fireworks: 13th August, 9 p.m.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Boat trips to Gull Island: 10 a.m. and 2 p.m.",
+  "text": "Boat trips to Gull Island: 10 a.m. and 2 p.m.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|No swimming after 6 p.m.",
+  "text": "No swimming after 6 p.m.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|ferry",
+  "text": "ferry",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|pier",
+  "text": "pier",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|life ring",
+  "text": "life ring",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|lifeguard tower",
+  "text": "lifeguard tower",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|ice cream stand",
+  "text": "ice cream stand",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|stage",
+  "text": "stage",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|souvenir shop",
+  "text": "souvenir shop",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|Ahoy! I'm Captain Reed, the harbor master.",
+  "text": "Ahoy! I'm Captain Reed, the harbor master.",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|Pass this test, and you can fly from Maple Bay Airport.",
+  "text": "Pass this test, and you can fly from Maple Bay Airport.",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "marina|What are you going to do tomorrow, Mo?",
+  "text": "What are you going to do tomorrow, Mo?",
+  "who": "marina",
+  "region": "harbor"
+ },
+ {
+  "key": "mo|I'm going to take a boat trip to the island.",
+  "text": "I'm going to take a boat trip to the island.",
+  "who": "mo",
+  "region": "harbor"
+ },
+ {
+  "key": "gus|Could I have a single room, please?",
+  "text": "Could I have a single room, please?",
+  "who": "gus",
+  "region": "harbor"
+ },
+ {
+  "key": "basil|Of course. Your room is on the third floor.",
+  "text": "Of course. Your room is on the third floor.",
+  "who": "basil",
+  "region": "harbor"
+ },
+ {
+  "key": "raj|Is there any soup today?",
+  "text": "Is there any soup today?",
+  "who": "raj",
+  "region": "harbor"
+ },
+ {
+  "key": "rosa|Sorry, there isn't any soup. But there are some prawns.",
+  "text": "Sorry, there isn't any soup. But there are some prawns.",
+  "who": "rosa",
+  "region": "harbor"
+ },
+ {
+  "key": "dot|My birthday is on the eleventh of August.",
+  "text": "My birthday is on the eleventh of August.",
+  "who": "dot",
+  "region": "harbor"
+ },
+ {
+  "key": "|SEAVIEW HOTEL. Breakfast: 7:00 – 10:00. Swimming pool: 8:00 – 20:00. Check out: before 11:00",
+  "text": "SEAVIEW HOTEL. Breakfast: 7:00 – 10:00. Swimming pool: 8:00 – 20:00. Check out: before 11:00",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|HARBOR FESTIVAL. 11th – 13th August. Music on the beach: every evening. Fireworks: 13th August, 9 p.m.",
+  "text": "HARBOR FESTIVAL. 11th – 13th August. Music on the beach: every evening. Fireworks: 13th August, 9 p.m.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|It's on the fifth of May.",
+  "text": "It's on the fifth of May.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|I'm going to swim.",
+  "text": "I'm going to swim.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Yes, there is some soup.",
+  "text": "Yes, there is some soup.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Could I have the key?",
+  "text": "Could I have the key?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|What is he going to do?",
+  "text": "What is he going to do?",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "|He's going to take a boat trip.",
+  "text": "He's going to take a boat trip.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|Well done, sailor! You passed. The airport is waiting for you!",
+  "text": "Well done, sailor! You passed. The airport is waiting for you!",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|Not bad! Practice a little more and come back.",
+  "text": "Not bad! Practice a little more and come back.",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|Tell me about your next holiday. Where are you going to go? What are you going to do?",
+  "text": "Tell me about your next holiday. Where are you going to go? What are you going to do?",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "dot|I love the sea. I come to this beach every summer.",
+  "text": "I love the sea. I come to this beach every summer.",
+  "who": "dot",
+  "region": "harbor"
+ },
+ {
+  "key": "mo|The water is warm today. Are you going to swim?",
+  "text": "The water is warm today. Are you going to swim?",
+  "who": "mo",
+  "region": "harbor"
+ },
+ {
+  "key": "hana|Look at the lighthouse! It is red and white.",
+  "text": "Look at the lighthouse! It is red and white.",
+  "who": "hana",
+  "region": "harbor"
+ },
+ {
+  "key": "gus|My room has a sea view. It is beautiful!",
+  "text": "My room has a sea view. It is beautiful!",
+  "who": "gus",
+  "region": "harbor"
+ },
+ {
+  "key": "cleo|The swimming pool is open from eight to eight.",
+  "text": "The swimming pool is open from eight to eight.",
+  "who": "cleo",
+  "region": "harbor"
+ },
+ {
+  "key": "raj|The pasta here is delicious.",
+  "text": "The pasta here is delicious.",
+  "who": "raj",
+  "region": "harbor"
+ },
+ {
+  "key": "tess|Could I have some more bread, please?",
+  "text": "Could I have some more bread, please?",
+  "who": "tess",
+  "region": "harbor"
+ },
+ {
+  "key": "eli|I love fireworks! They are so loud and colorful.",
+  "text": "I love fireworks! They are so loud and colorful.",
+  "who": "eli",
+  "region": "harbor"
+ },
+ {
+  "key": "viv|Ice cream! Would you like some ice cream?",
+  "text": "Ice cream! Would you like some ice cream?",
+  "who": "viv",
+  "region": "harbor"
+ },
+ {
+  "key": "cora|I'm a lifeguard. Please don't swim after six p.m.",
+  "text": "I'm a lifeguard. Please don't swim after six p.m.",
+  "who": "cora",
+  "region": "harbor"
+ },
+ {
+  "key": "reed|Please learn the four topics at Harbor Beach first. Then come back for the test.",
+  "text": "Please learn the four topics at Harbor Beach first. Then come back for the test.",
+  "who": "reed",
+  "region": "harbor"
+ },
+ {
+  "key": "|Welcome to Harbor Beach!",
+  "text": "Welcome to Harbor Beach!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|January",
+  "text": "January",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|February",
+  "text": "February",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|March",
+  "text": "March",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|April",
+  "text": "April",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|May",
+  "text": "May",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|June",
+  "text": "June",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|July",
+  "text": "July",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|August",
+  "text": "August",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|September",
+  "text": "September",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|October",
+  "text": "October",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|November",
+  "text": "November",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|December",
+  "text": "December",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|towels",
+  "text": "towels",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|the bill",
+  "text": "the bill",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|hotel",
+  "text": "hotel",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|restaurant",
+  "text": "restaurant",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|harbor office",
+  "text": "harbor office",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the harbor office.",
+  "text": "The bus leaves after you pass the test at the harbor office.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|seagull",
+  "text": "seagull",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The seagulls fly over the sea.",
+  "text": "The seagulls fly over the sea.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|seashell",
+  "text": "seashell",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|I found a pink seashell on the beach.",
+  "text": "I found a pink seashell on the beach.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|sandcastle",
+  "text": "sandcastle",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The children are building a sandcastle.",
+  "text": "The children are building a sandcastle.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|crab",
+  "text": "crab",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|A small crab is walking on the sand.",
+  "text": "A small crab is walking on the sand.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|wave",
+  "text": "wave",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The waves are big today.",
+  "text": "The waves are big today.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|starfish",
+  "text": "starfish",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Look! There is a starfish on the rock.",
+  "text": "Look! There is a starfish on the rock.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|anchor",
+  "text": "anchor",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The ship has a big anchor.",
+  "text": "The ship has a big anchor.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|palm tree",
+  "text": "palm tree",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Let’s sit under the palm tree.",
+  "text": "Let’s sit under the palm tree.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|deck chair",
+  "text": "deck chair",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Grandma is sitting in a deck chair.",
+  "text": "Grandma is sitting in a deck chair.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|surfboard",
+  "text": "surfboard",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|He is going to surf with his new surfboard.",
+  "text": "He is going to surf with his new surfboard.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|bucket and spade",
+  "text": "bucket and spade",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Bring your bucket and spade to the beach.",
+  "text": "Bring your bucket and spade to the beach.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|lighthouse",
+  "text": "lighthouse",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|The lighthouse is red and white.",
+  "text": "The lighthouse is red and white.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|boat",
+  "text": "boat",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|There is a boat on the river.",
+  "text": "There is a boat on the river.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|umbrella",
+  "text": "umbrella",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Take an umbrella. It is rainy.",
+  "text": "Take an umbrella. It is rainy.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|flower pot",
+  "text": "flower pot",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|There is a flower pot next to the door.",
+  "text": "There is a flower pot next to the door.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|balcony",
+  "text": "balcony",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|She has flowers on her balcony.",
+  "text": "She has flowers on her balcony.",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|window",
+  "text": "window",
+  "who": "",
+  "region": "harbor"
+ },
+ {
+  "key": "|Open the window, please.",
+  "text": "Open the window, please.",
+  "who": "",
+  "region": "harbor"
  }
 ]

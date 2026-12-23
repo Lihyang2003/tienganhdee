@@ -38,7 +38,7 @@ export const REGIONS = [
     T('Cửa hàng và nơi chốn', 'bank, post office, pharmacy, bakery, cinema', 'Is there a… near here? There’s one on…'),
     T('Nghề nghiệp', 'doctor, driver, cook, police officer, nurse', 'a / an + nghề; He works in a…; hiện tại đơn ngôi thứ 3'),
   ] },
-  { n: 6, id: 'harbor', lv: 'A1', en: 'Harbor Beach', vi: 'Bến cảng và bãi biển', color: '#1aa6b7', plan: [
+  { n: 6, id: 'harbor', lv: 'A1', built: true, en: 'Harbor Beach', vi: 'Bến cảng và bãi biển', color: '#1aa6b7', plan: [
     T('Đi du lịch', 'trip, suitcase, beach, boat, map, holiday', 'be going to (dự định)'),
     T('Khách sạn', 'room, key, reception, single, double, breakfast', 'Could I…? / Can you…? (đề nghị lịch sự)'),
     T('Nhà hàng', 'menu, starter, main course, dessert, bill', 'some / any; danh từ đếm được và không đếm được'),

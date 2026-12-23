@@ -59,4 +59,17 @@ export const ROAD = {
   car: R('car', 'xe ô tô', 'road:7', 'The blue car is fast.', 'Chiếc ô tô xanh chạy nhanh.'),
   mailbox: R('mailbox', 'hòm thư', 'road:4', 'Put the letter in the mailbox.', 'Bỏ lá thư vào hòm thư.'),
   bicycle: R('bicycle', 'xe đạp', 'road:6', 'I go to work by bicycle.', 'Tôi đi làm bằng xe đạp.'),
+  // Vùng 6 · Harbor Beach
+  seagull: R('seagull', 'chim hải âu', 'road4:0', 'The seagulls fly over the sea.', 'Đàn hải âu bay trên biển.'),
+  seashell: R('seashell', 'vỏ sò', 'road4:1', 'I found a pink seashell on the beach.', 'Tôi nhặt được một vỏ sò màu hồng trên bãi biển.'),
+  sandcastle: R('sandcastle', 'lâu đài cát', 'road4:2', 'The children are building a sandcastle.', 'Bọn trẻ đang xây lâu đài cát.'),
+  crab: R('crab', 'con cua', 'road4:3', 'A small crab is walking on the sand.', 'Một con cua nhỏ đang bò trên cát.'),
+  wave: R('wave', 'con sóng', 'road4:4', 'The waves are big today.', 'Hôm nay sóng to.'),
+  starfish: R('starfish', 'sao biển', 'road4:5', 'Look! There is a starfish on the rock.', 'Nhìn kìa! Có một con sao biển trên tảng đá.'),
+  anchor: R('anchor', 'mỏ neo', 'road4:6', 'The ship has a big anchor.', 'Con tàu có một cái mỏ neo to.'),
+  palmtree: R('palm tree', 'cây cọ', 'road4:7', 'Let’s sit under the palm tree.', 'Mình ngồi dưới gốc cây cọ đi.'),
+  deckchair: R('deck chair', 'ghế bố', 'road4:8', 'Grandma is sitting in a deck chair.', 'Bà đang ngồi trên ghế bố.'),
+  surfboard: R('surfboard', 'ván lướt sóng', 'road4:9', 'He is going to surf with his new surfboard.', 'Anh ấy định lướt sóng bằng tấm ván mới.'),
+  bucket: R('bucket and spade', 'xô và xẻng', 'road4:10', 'Bring your bucket and spade to the beach.', 'Mang xô và xẻng ra bãi biển nhé.'),
+  lighthouse: R('lighthouse', 'ngọn hải đăng', 'road4:11', 'The lighthouse is red and white.', 'Ngọn hải đăng màu đỏ trắng.'),
 };

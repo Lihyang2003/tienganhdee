@@ -9,7 +9,8 @@ SHEETS = {'portraits': (3, 2, 384), 'family': (4, 3, 320), 'home': (4, 3, 320), 
           'mportraits': (3, 2, 384), 'fruit': (4, 3, 320), 'clothes': (4, 3, 320), 'cafe': (4, 3, 320), 'shop': (4, 3, 320),
           'sportraits': (3, 2, 384), 'school': (4, 3, 320), 'routine': (4, 3, 320), 'subject': (4, 3, 320),
           'pportraits': (3, 2, 384), 'weather': (4, 3, 320), 'hobby': (4, 3, 320), 'body': (4, 3, 320), 'animal': (4, 3, 320), 'road': (4, 3, 320), 'road2': (4, 3, 320),
-          'dportraits': (3, 2, 384), 'direction': (4, 3, 320), 'transport': (4, 3, 320), 'place': (4, 3, 320), 'job': (4, 3, 320), 'road3': (4, 3, 320)}
+          'dportraits': (3, 2, 384), 'direction': (4, 3, 320), 'transport': (4, 3, 320), 'place': (4, 3, 320), 'job': (4, 3, 320), 'road3': (4, 3, 320),
+          'hportraits': (3, 2, 384), 'trip': (4, 3, 320), 'hotel': (4, 3, 320), 'menu': (4, 3, 320), 'party': (4, 3, 320), 'road4': (4, 3, 320)}
 
 def bbox(im, bg):
     px = im.load(); w, h = im.size; x0, y0, x1, y1 = w, h, -1, -1
