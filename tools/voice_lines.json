@@ -1,0 +1,2150 @@
+[
+ {
+  "key": "rose|Oh, hello! You are new here, right?",
+  "text": "Oh, hello! You are new here, right?",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "rose|Welcome to Maple Street. I am Mrs. Rose.",
+  "text": "Welcome to Maple Street. I am Mrs. Rose.",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "rose|First, let me teach you how to say hello.",
+  "text": "First, let me teach you how to say hello.",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "|hello",
+  "text": "hello",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|hi",
+  "text": "hi",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|good morning",
+  "text": "good morning",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|good afternoon",
+  "text": "good afternoon",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|good evening",
+  "text": "good evening",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|good night",
+  "text": "good night",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|goodbye",
+  "text": "goodbye",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|How are you?",
+  "text": "How are you?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I'm fine, thank you.",
+  "text": "I'm fine, thank you.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|And you?",
+  "text": "And you?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Nice to meet you.",
+  "text": "Nice to meet you.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Nice to meet you, too.",
+  "text": "Nice to meet you, too.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|See you later.",
+  "text": "See you later.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Thank you.",
+  "text": "Thank you.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|You're welcome.",
+  "text": "You're welcome.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "rose|How are you?",
+  "text": "How are you?",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "rose|Nice to meet you.",
+  "text": "Nice to meet you.",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "rose|Thank you.",
+  "text": "Thank you.",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "rose|Goodbye!",
+  "text": "Goodbye!",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "bell|Good morning! How are you today?",
+  "text": "Good morning! How are you today?",
+  "who": "bell",
+  "region": "street"
+ },
+ {
+  "key": "bell|I'm great, thanks! Have a nice day.",
+  "text": "I'm great, thanks! Have a nice day.",
+  "who": "bell",
+  "region": "street"
+ },
+ {
+  "key": "|I'm fine, thank you. And you?",
+  "text": "I'm fine, thank you. And you?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Good night!",
+  "text": "Good night!",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "lopez|Hi! I'm Maria Lopez. Nice to meet you.",
+  "text": "Hi! I'm Maria Lopez. Nice to meet you.",
+  "who": "lopez",
+  "region": "street"
+ },
+ {
+  "key": "lopez|Welcome to our street!",
+  "text": "Welcome to our street!",
+  "who": "lopez",
+  "region": "street"
+ },
+ {
+  "key": "|Good evening!",
+  "text": "Good evening!",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "jones|Thank you for saying hello. Goodbye now!",
+  "text": "Thank you for saying hello. Goodbye now!",
+  "who": "jones",
+  "region": "street"
+ },
+ {
+  "key": "jones|See you later!",
+  "text": "See you later!",
+  "who": "jones",
+  "region": "street"
+ },
+ {
+  "key": "|Goodbye! See you later.",
+  "text": "Goodbye! See you later.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Good morning!",
+  "text": "Good morning!",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "rose|Well done! Now everyone knows you.",
+  "text": "Well done! Now everyone knows you.",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "rose|Now go and say hello to three neighbors!",
+  "text": "Now go and say hello to three neighbors!",
+  "who": "rose",
+  "region": "street"
+ },
+ {
+  "key": "leo|Hey! I'm Leo. What's your name?",
+  "text": "Hey! I'm Leo. What's your name?",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "leo|Cool! Let me show you how to talk about yourself.",
+  "text": "Cool! Let me show you how to talk about yourself.",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "|name",
+  "text": "name",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|What's your name?",
+  "text": "What's your name?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|My name is Leo.",
+  "text": "My name is Leo.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Where are you from?",
+  "text": "Where are you from?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I'm from Vietnam.",
+  "text": "I'm from Vietnam.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I'm Vietnamese.",
+  "text": "I'm Vietnamese.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|How old are you?",
+  "text": "How old are you?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I'm sixteen years old.",
+  "text": "I'm sixteen years old.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|student",
+  "text": "student",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|teacher",
+  "text": "teacher",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|friend",
+  "text": "friend",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I'm a student.",
+  "text": "I'm a student.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I live on Maple Street.",
+  "text": "I live on Maple Street.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|This is my friend.",
+  "text": "This is my friend.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "leo|What's your name?",
+  "text": "What's your name?",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "leo|Where are you from?",
+  "text": "Where are you from?",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "leo|How old are you?",
+  "text": "How old are you?",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "leo|Are you a student?",
+  "text": "Are you a student?",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "|Yes, I'm a student.",
+  "text": "Yes, I'm a student.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "leo|Oh no, my ball! It is under the big tree, next to the pond.",
+  "text": "Oh no, my ball! It is under the big tree, next to the pond.",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "|You found the ball!",
+  "text": "You found the ball!",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "leo|Thanks, my friend! You are a good student.",
+  "text": "Thanks, my friend! You are a good student.",
+  "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "emma|Hi! I am Emma. This is my dog, Max.",
+  "text": "Hi! I am Emma. This is my dog, Max.",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "emma|Do you want to see a photo of my family?",
+  "text": "Do you want to see a photo of my family?",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "|family",
+  "text": "family",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|mother",
+  "text": "mother",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|father",
+  "text": "father",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|sister",
+  "text": "sister",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|brother",
+  "text": "brother",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|grandmother",
+  "text": "grandmother",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|grandfather",
+  "text": "grandfather",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|baby",
+  "text": "baby",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|parents",
+  "text": "parents",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|children",
+  "text": "children",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|This is my family.",
+  "text": "This is my family.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Who is this?",
+  "text": "Who is this?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|She is my mother.",
+  "text": "She is my mother.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|He is my grandfather.",
+  "text": "He is my grandfather.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I have one brother.",
+  "text": "I have one brother.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Do you have a sister?",
+  "text": "Do you have a sister?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Yes, I do.",
+  "text": "Yes, I do.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|No, I don't.",
+  "text": "No, I don't.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "emma|Who is this?",
+  "text": "Who is this?",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "emma|Do you have a sister?",
+  "text": "Do you have a sister?",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "emma|Do you have a brother?",
+  "text": "Do you have a brother?",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "emma|Can you find my brother, Sam? He is reading a book on the bench by the pond.",
+  "text": "Can you find my brother, Sam? He is reading a book on the bench by the pond.",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "sam|Hi! Yes, I'm Sam, Emma's brother. Tell her I'm coming!",
+  "text": "Hi! Yes, I'm Sam, Emma's brother. Tell her I'm coming!",
+  "who": "sam",
+  "region": "street"
+ },
+ {
+  "key": "emma|Thank you! You are like family now.",
+  "text": "Thank you! You are like family now.",
+  "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "patel|Good afternoon! I am Mr. Patel. This yellow house is for rent.",
+  "text": "Good afternoon! I am Mr. Patel. This yellow house is for rent.",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "patel|Before you look inside, learn the names of the rooms.",
+  "text": "Before you look inside, learn the names of the rooms.",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|house",
+  "text": "house",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|room",
+  "text": "room",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|kitchen",
+  "text": "kitchen",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bedroom",
+  "text": "bedroom",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bathroom",
+  "text": "bathroom",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|living room",
+  "text": "living room",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|door",
+  "text": "door",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|window",
+  "text": "window",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|table",
+  "text": "table",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|chair",
+  "text": "chair",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bed",
+  "text": "bed",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|sofa",
+  "text": "sofa",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|lamp",
+  "text": "lamp",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Where is the cat?",
+  "text": "Where is the cat?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|It's in the kitchen.",
+  "text": "It's in the kitchen.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|It's under the table.",
+  "text": "It's under the table.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|It's on the bed.",
+  "text": "It's on the bed.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|There is a sofa in the living room.",
+  "text": "There is a sofa in the living room.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "patel|Where is the cat?",
+  "text": "Where is the cat?",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "patel|Where is the bed?",
+  "text": "Where is the bed?",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|It's in the bedroom.",
+  "text": "It's in the bedroom.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "patel|Is there a sofa?",
+  "text": "Is there a sofa?",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|Yes, there is a sofa in the living room.",
+  "text": "Yes, there is a sofa in the living room.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "patel|Please find my cat, Pepper. She is under the table in the kitchen.",
+  "text": "Please find my cat, Pepper. She is under the table in the kitchen.",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|Meow! You found Pepper.",
+  "text": "Meow! You found Pepper.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "patel|Thank you! Now please turn on the lamp in the living room.",
+  "text": "Thank you! Now please turn on the lamp in the living room.",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|The lamp is on.",
+  "text": "The lamp is on.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "patel|Wonderful! You know every room in the house.",
+  "text": "Wonderful! You know every room in the house.",
+  "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|Maple Street",
+  "text": "Maple Street",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Welcome to Maple Bay",
+  "text": "Welcome to Maple Bay",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|STOP",
+  "text": "STOP",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Bus Stop",
+  "text": "Bus Stop",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|No swimming",
+  "text": "No swimming",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|For Rent",
+  "text": "For Rent",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Please close the gate.",
+  "text": "Please close the gate.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|mailbox",
+  "text": "mailbox",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|flower",
+  "text": "flower",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bicycle",
+  "text": "bicycle",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|dog",
+  "text": "dog",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|car",
+  "text": "car",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "green|Hello! I am Ms. Green, the mayor of Maple Bay.",
+  "text": "Hello! I am Ms. Green, the mayor of Maple Bay.",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "green|Pass this test and you can travel to the next part of town.",
+  "text": "Pass this test and you can travel to the next part of town.",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "lopez|Good evening, Mrs. Rose!",
+  "text": "Good evening, Mrs. Rose!",
+  "who": "lopez",
+  "region": "street"
+ },
+ {
+  "key": "bell|What's your name?",
+  "text": "What's your name?",
+  "who": "bell",
+  "region": "street"
+ },
+ {
+  "key": "anna|My name is Anna. I'm from England.",
+  "text": "My name is Anna. I'm from England.",
+  "who": "anna",
+  "region": "street"
+ },
+ {
+  "key": "ben|This is my family. I have two sisters and one brother.",
+  "text": "This is my family. I have two sisters and one brother.",
+  "who": "ben",
+  "region": "street"
+ },
+ {
+  "key": "anna|Where is the dog?",
+  "text": "Where is the dog?",
+  "who": "anna",
+  "region": "street"
+ },
+ {
+  "key": "ben|It's under the table.",
+  "text": "It's under the table.",
+  "who": "ben",
+  "region": "street"
+ },
+ {
+  "key": "|COMMUNITY CENTER. Open: 9 a.m. – 5 p.m.. Closed on Sunday",
+  "text": "COMMUNITY CENTER. Open: 9 a.m. – 5 p.m.. Closed on Sunday",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Hi! I'm Ben. I'm twelve years old. I'm a student. I live on Maple Street with my mom, my dad and my grandma.",
+  "text": "Hi! I'm Ben. I'm twelve years old. I'm a student. I live on Maple Street with my mom, my dad and my grandma.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Good night.",
+  "text": "Good night.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Good morning! How are you?",
+  "text": "Good morning! How are you?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "green|Where is the cat?",
+  "text": "Where is the cat?",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "green|Congratulations! You passed. Maple Street is your home now.",
+  "text": "Congratulations! You passed. Maple Street is your home now.",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "green|Almost! Practice a little more and try again.",
+  "text": "Almost! Practice a little more and try again.",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "green|Now tell me about you. What is your name, and who is in your family?",
+  "text": "Now tell me about you. What is your name, and who is in your family?",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "bell|Hello! I have a letter for Mrs. Rose.",
+  "text": "Hello! I have a letter for Mrs. Rose.",
+  "who": "bell",
+  "region": "street"
+ },
+ {
+  "key": "lopez|Shh! My baby is sleeping.",
+  "text": "Shh! My baby is sleeping.",
+  "who": "lopez",
+  "region": "street"
+ },
+ {
+  "key": "jones|What a beautiful morning!",
+  "text": "What a beautiful morning!",
+  "who": "jones",
+  "region": "street"
+ },
+ {
+  "key": "sam|I love this book. It is about the sea.",
+  "text": "I love this book. It is about the sea.",
+  "who": "sam",
+  "region": "street"
+ },
+ {
+  "key": "green|Please learn the four topics first. Then come back for the test.",
+  "text": "Please learn the four topics first. Then come back for the test.",
+  "who": "green",
+  "region": "street"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the Community Center.",
+  "text": "The bus leaves after you pass the test at the Community Center.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Welcome to Maple Bay!",
+  "text": "Welcome to Maple Bay!",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Try again.",
+  "text": "Try again.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|fridge",
+  "text": "fridge",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bathtub",
+  "text": "bathtub",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|cat",
+  "text": "cat",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|ball",
+  "text": "ball",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|My name is Mai. I'm from Vietnam.",
+  "text": "My name is Mai. I'm from Vietnam.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "owen|Hello there! Welcome to Sunny Market!",
+  "text": "Hello there! Welcome to Sunny Market!",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "owen|I sell toys and gifts. But first, can you count?",
+  "text": "I sell toys and gifts. But first, can you count?",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "owen|Let me teach you numbers and prices.",
+  "text": "Let me teach you numbers and prices.",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "|one, two, three",
+  "text": "one, two, three",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|four, five, six",
+  "text": "four, five, six",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|seven, eight, nine, ten",
+  "text": "seven, eight, nine, ten",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|eleven, twelve",
+  "text": "eleven, twelve",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|fifteen",
+  "text": "fifteen",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|twenty",
+  "text": "twenty",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|fifty",
+  "text": "fifty",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|one hundred",
+  "text": "one hundred",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|money",
+  "text": "money",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|coin",
+  "text": "coin",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|dollar",
+  "text": "dollar",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|wallet",
+  "text": "wallet",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|kite",
+  "text": "kite",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|teddy bear",
+  "text": "teddy bear",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|balloon",
+  "text": "balloon",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|How much is this?",
+  "text": "How much is this?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's five dollars.",
+  "text": "It's five dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|How much are these?",
+  "text": "How much are these?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|They're two dollars.",
+  "text": "They're two dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|That's cheap!",
+  "text": "That's cheap!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's too expensive.",
+  "text": "It's too expensive.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Here you are.",
+  "text": "Here you are.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "owen|How much is the kite?",
+  "text": "How much is the kite?",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "|It's eight dollars.",
+  "text": "It's eight dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "owen|How much are the balloons?",
+  "text": "How much are the balloons?",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "owen|Here you are.",
+  "text": "Here you are.",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "|Thank you!",
+  "text": "Thank you!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "owen|Is it expensive?",
+  "text": "Is it expensive?",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "|No, it's cheap!",
+  "text": "No, it's cheap!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ben|Excuse me, how much is the kite?",
+  "text": "Excuse me, how much is the kite?",
+  "who": "ben",
+  "region": "market"
+ },
+ {
+  "key": "ben|Great! Here you are. Eight dollars.",
+  "text": "Great! Here you are. Eight dollars.",
+  "who": "ben",
+  "region": "market"
+ },
+ {
+  "key": "|It's eighteen dollars.",
+  "text": "It's eighteen dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's eighty dollars.",
+  "text": "It's eighty dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "mia|Hi! How much are the balloons?",
+  "text": "Hi! How much are the balloons?",
+  "who": "mia",
+  "region": "market"
+ },
+ {
+  "key": "mia|Two balloons, please. Here are four dollars.",
+  "text": "Two balloons, please. Here are four dollars.",
+  "who": "mia",
+  "region": "market"
+ },
+ {
+  "key": "|They're twelve dollars.",
+  "text": "They're twelve dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|They're twenty dollars.",
+  "text": "They're twenty dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ford|Good afternoon. How much is the teddy bear?",
+  "text": "Good afternoon. How much is the teddy bear?",
+  "who": "ford",
+  "region": "market"
+ },
+ {
+  "key": "ford|Oh, that's cheap! I'll take it.",
+  "text": "Oh, that's cheap! I'll take it.",
+  "who": "ford",
+  "region": "market"
+ },
+ {
+  "key": "|It's fifteen dollars.",
+  "text": "It's fifteen dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's fifty dollars.",
+  "text": "It's fifty dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "owen|You are a great seller! Thank you.",
+  "text": "You are a great seller! Thank you.",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "owen|Can you help me? Read the price tags and answer my customers.",
+  "text": "Can you help me? Read the price tags and answer my customers.",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Good morning! Everything here is fresh from my farm.",
+  "text": "Good morning! Everything here is fresh from my farm.",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Do you know the names of fruit and vegetables? Let me show you.",
+  "text": "Do you know the names of fruit and vegetables? Let me show you.",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "|fruit",
+  "text": "fruit",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|vegetables",
+  "text": "vegetables",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|apple",
+  "text": "apple",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|banana",
+  "text": "banana",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|orange",
+  "text": "orange",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|grapes",
+  "text": "grapes",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|watermelon",
+  "text": "watermelon",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|strawberry",
+  "text": "strawberry",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|lemon",
+  "text": "lemon",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|carrot",
+  "text": "carrot",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|tomato",
+  "text": "tomato",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|potato",
+  "text": "potato",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|onion",
+  "text": "onion",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|cabbage",
+  "text": "cabbage",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I like apples.",
+  "text": "I like apples.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I don't like onions.",
+  "text": "I don't like onions.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Do you like bananas?",
+  "text": "Do you like bananas?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Can I have two apples, please?",
+  "text": "Can I have two apples, please?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Do you like bananas?",
+  "text": "Do you like bananas?",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "|Yes, I do. I like bananas.",
+  "text": "Yes, I do. I like bananas.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ivy|What would you like?",
+  "text": "What would you like?",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Do you like onions?",
+  "text": "Do you like onions?",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "|No, I don't like onions.",
+  "text": "No, I don't like onions.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ivy|My carrots are in the blue truck, behind my stall.",
+  "text": "My carrots are in the blue truck, behind my stall.",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "|You found the carrots!",
+  "text": "You found the carrots!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Now I need the lemons. They are in the yellow basket next to the fountain.",
+  "text": "Now I need the lemons. They are in the yellow basket next to the fountain.",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "|You found the lemons!",
+  "text": "You found the lemons!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ivy|And one watermelon, please. It is under the big red umbrella, near the café.",
+  "text": "And one watermelon, please. It is under the big red umbrella, near the café.",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "|You found the watermelon!",
+  "text": "You found the watermelon!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Thank you! Have an apple. It is free!",
+  "text": "Thank you! Have an apple. It is free!",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "nina|Hi! Do you like my clothes? I make them all!",
+  "text": "Hi! Do you like my clothes? I make them all!",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "nina|Let's learn clothes and colors together.",
+  "text": "Let's learn clothes and colors together.",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "|clothes",
+  "text": "clothes",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|T-shirt",
+  "text": "T-shirt",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|dress",
+  "text": "dress",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|skirt",
+  "text": "skirt",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|jeans",
+  "text": "jeans",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|jacket",
+  "text": "jacket",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|hat",
+  "text": "hat",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|shoes",
+  "text": "shoes",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|scarf",
+  "text": "scarf",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|red",
+  "text": "red",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|blue",
+  "text": "blue",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|yellow",
+  "text": "yellow",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|green",
+  "text": "green",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|black",
+  "text": "black",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|white",
+  "text": "white",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|pink",
+  "text": "pink",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|What color is it?",
+  "text": "What color is it?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's green.",
+  "text": "It's green.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'm wearing a blue T-shirt.",
+  "text": "I'm wearing a blue T-shirt.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|She is wearing a red dress.",
+  "text": "She is wearing a red dress.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Can I try it on?",
+  "text": "Can I try it on?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "nina|What color is your hat?",
+  "text": "What color is your hat?",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "|It's red.",
+  "text": "It's red.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "nina|What are you wearing?",
+  "text": "What are you wearing?",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "nina|Can I try it on?",
+  "text": "Can I try it on?",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "|Yes, of course.",
+  "text": "Yes, of course.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "nina|Oh no, where is my little sister Lily? She is wearing a yellow dress and a red hat.",
+  "text": "Oh no, where is my little sister Lily? She is wearing a yellow dress and a red hat.",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "lily|Yes, I'm Lily! Is my sister looking for me? OK, I'm coming.",
+  "text": "Yes, I'm Lily! Is my sister looking for me? OK, I'm coming.",
+  "who": "lily",
+  "region": "market"
+ },
+ {
+  "key": "nina|Thank you so much! Here, take this green scarf. It is a gift.",
+  "text": "Thank you so much! Here, take this green scarf. It is a gift.",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "lucas|Hi, welcome to Sunny Café! I'm Lucas.",
+  "text": "Hi, welcome to Sunny Café! I'm Lucas.",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "lucas|Here is our menu. Let me teach you how to order.",
+  "text": "Here is our menu. Let me teach you how to order.",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "|menu",
+  "text": "menu",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|coffee",
+  "text": "coffee",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|tea",
+  "text": "tea",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|hot chocolate",
+  "text": "hot chocolate",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|orange juice",
+  "text": "orange juice",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|water",
+  "text": "water",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|milk",
+  "text": "milk",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|cake",
+  "text": "cake",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|sandwich",
+  "text": "sandwich",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|cookie",
+  "text": "cookie",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|ice cream",
+  "text": "ice cream",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|a cup of tea",
+  "text": "a cup of tea",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|What would you like?",
+  "text": "What would you like?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'd like a cup of tea, please.",
+  "text": "I'd like a cup of tea, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Can I have a sandwich, please?",
+  "text": "Can I have a sandwich, please?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Anything else?",
+  "text": "Anything else?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|No, thank you. That's all.",
+  "text": "No, thank you. That's all.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Hot or cold?",
+  "text": "Hot or cold?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|For here or to go?",
+  "text": "For here or to go?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "lucas|What would you like?",
+  "text": "What would you like?",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "lucas|Anything else?",
+  "text": "Anything else?",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "lucas|For here or to go?",
+  "text": "For here or to go?",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "|For here, please.",
+  "text": "For here, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "lucas|Hot or cold?",
+  "text": "Hot or cold?",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "|Cold, please.",
+  "text": "Cold, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "lucas|I am very busy! Please ask Grandpa Joe what he would like. He is at the table by the window.",
+  "text": "I am very busy! Please ask Grandpa Joe what he would like. He is at the table by the window.",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "joe|Thank you, dear. I'd like a cup of tea and a piece of chocolate cake, please.",
+  "text": "Thank you, dear. I'd like a cup of tea and a piece of chocolate cake, please.",
+  "who": "joe",
+  "region": "market"
+ },
+ {
+  "key": "lucas|So, what would Grandpa Joe like?",
+  "text": "So, what would Grandpa Joe like?",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "lucas|Here you are. Please take it to him.",
+  "text": "Here you are. Please take it to him.",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "|A cup of tea and a piece of chocolate cake, please.",
+  "text": "A cup of tea and a piece of chocolate cake, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|A cup of coffee and a sandwich, please.",
+  "text": "A cup of coffee and a sandwich, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|A glass of milk and a cookie, please.",
+  "text": "A glass of milk and a cookie, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "joe|Mmm, lovely! Thank you very much.",
+  "text": "Mmm, lovely! Thank you very much.",
+  "who": "joe",
+  "region": "market"
+ },
+ {
+  "key": "lucas|You are a great waiter! Have a hot chocolate. It is on me.",
+  "text": "You are a great waiter! Have a hot chocolate. It is on me.",
+  "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "|Sunny Market",
+  "text": "Sunny Market",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Open every day: 8 a.m. – 6 p.m.",
+  "text": "Open every day: 8 a.m. – 6 p.m.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Fresh fruit",
+  "text": "Fresh fruit",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Sale! 50% off",
+  "text": "Sale! 50% off",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Toys and gifts",
+  "text": "Toys and gifts",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Menu",
+  "text": "Menu",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Toilets",
+  "text": "Toilets",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|fountain",
+  "text": "fountain",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|umbrella",
+  "text": "umbrella",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|bread",
+  "text": "bread",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|flowers",
+  "text": "flowers",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|shopping basket",
+  "text": "shopping basket",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|cash register",
+  "text": "cash register",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|ice cream cart",
+  "text": "ice cream cart",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "park|Hello! I'm Ms. Park. I manage Sunny Market.",
+  "text": "Hello! I'm Ms. Park. I manage Sunny Market.",
+  "who": "park",
+  "region": "market"
+ },
+ {
+  "key": "park|Pass this test, and you are ready to shop in English!",
+  "text": "Pass this test, and you are ready to shop in English!",
+  "who": "park",
+  "region": "market"
+ },
+ {
+  "key": "owen|The red kite is twelve dollars.",
+  "text": "The red kite is twelve dollars.",
+  "who": "owen",
+  "region": "market"
+ },
+ {
+  "key": "ivy|Do you like grapes?",
+  "text": "Do you like grapes?",
+  "who": "ivy",
+  "region": "market"
+ },
+ {
+  "key": "ben|No, I don't. I like strawberries.",
+  "text": "No, I don't. I like strawberries.",
+  "who": "ben",
+  "region": "market"
+ },
+ {
+  "key": "nina|My brother is wearing a black jacket and blue jeans.",
+  "text": "My brother is wearing a black jacket and blue jeans.",
+  "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "mia|A glass of orange juice and a sandwich, please.",
+  "text": "A glass of orange juice and a sandwich, please.",
+  "who": "mia",
+  "region": "market"
+ },
+ {
+  "key": "|SUNNY CAFÉ. Coffee $3. Tea $2. Hot chocolate $4. Cake $5",
+  "text": "SUNNY CAFÉ. Coffee $3. Tea $2. Hot chocolate $4. Cake $5",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Hi, I'm Lily. I'm seven. Today I'm wearing a yellow dress and a red hat. I love strawberries, but I don't like onions.",
+  "text": "Hi, I'm Lily. I'm seven. Today I'm wearing a yellow dress and a red hat. I love strawberries, but I don't like onions.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's nine dollars.",
+  "text": "It's nine dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|It's blue.",
+  "text": "It's blue.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Yes, I do.",
+  "text": "Yes, I do.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'd like a cup of tea.",
+  "text": "I'd like a cup of tea.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|How much is this T-shirt?",
+  "text": "How much is this T-shirt?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'd like a cup of coffee, please.",
+  "text": "I'd like a cup of coffee, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "park|Excellent! You passed. Now you can shop in English!",
+  "text": "Excellent! You passed. Now you can shop in English!",
+  "who": "park",
+  "region": "market"
+ },
+ {
+  "key": "park|Almost! Practice a little more and try again.",
+  "text": "Almost! Practice a little more and try again.",
+  "who": "park",
+  "region": "market"
+ },
+ {
+  "key": "park|Now tell me about you. What do you like to eat and drink?",
+  "text": "Now tell me about you. What do you like to eat and drink?",
+  "who": "park",
+  "region": "market"
+ },
+ {
+  "key": "ben|I want a kite. I have ten dollars!",
+  "text": "I want a kite. I have ten dollars!",
+  "who": "ben",
+  "region": "market"
+ },
+ {
+  "key": "mia|I love balloons. They are so pretty.",
+  "text": "I love balloons. They are so pretty.",
+  "who": "mia",
+  "region": "market"
+ },
+ {
+  "key": "ford|I need a gift for my granddaughter.",
+  "text": "I need a gift for my granddaughter.",
+  "who": "ford",
+  "region": "market"
+ },
+ {
+  "key": "lily|Hi! I like my red hat. Do you like it?",
+  "text": "Hi! I like my red hat. Do you like it?",
+  "who": "lily",
+  "region": "market"
+ },
+ {
+  "key": "ellie|No, I'm not Lily. I'm Ellie. My hat is blue.",
+  "text": "No, I'm not Lily. I'm Ellie. My hat is blue.",
+  "who": "ellie",
+  "region": "market"
+ },
+ {
+  "key": "ava|I'm Ava, not Lily. My dress is pink. Lily has a yellow dress.",
+  "text": "I'm Ava, not Lily. My dress is pink. Lily has a yellow dress.",
+  "who": "ava",
+  "region": "market"
+ },
+ {
+  "key": "joe|I come to this café every morning. The tea is very good.",
+  "text": "I come to this café every morning. The tea is very good.",
+  "who": "joe",
+  "region": "market"
+ },
+ {
+  "key": "park|Please learn the four topics in the market first. Then come back for the test.",
+  "text": "Please learn the four topics in the market first. Then come back for the test.",
+  "who": "park",
+  "region": "market"
+ },
+ {
+  "key": "|Welcome to Sunny Market!",
+  "text": "Welcome to Sunny Market!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Oak School is coming soon!",
+  "text": "Oak School is coming soon!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The kite is eight dollars.",
+  "text": "The kite is eight dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The balloons are two dollars.",
+  "text": "The balloons are two dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The teddy bear is fifteen dollars.",
+  "text": "The teddy bear is fifteen dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The toy car is five dollars.",
+  "text": "The toy car is five dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|carrots",
+  "text": "carrots",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|lemons",
+  "text": "lemons",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|truck",
+  "text": "truck",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|shopping bag",
+  "text": "shopping bag",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the market office.",
+  "text": "The bus leaves after you pass the test at the market office.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "market"
+ }
+]

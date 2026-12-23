@@ -1,0 +1,37 @@
+"""Cắt bộ ảnh lưới thành từng thẻ vuông webp, và nén ảnh bìa.
+Chạy: python tools/slice.py  (bỏ qua bộ nào chưa có ảnh)
+"""
+import os
+from PIL import Image
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+A, OUT = os.path.join(ROOT, 'art'), os.path.join(ROOT, 'game', 'img')
+SHEETS = {'portraits': (3, 2, 384), 'family': (4, 3, 320), 'home': (4, 3, 320), 'street': (4, 3, 320),
+          'mportraits': (3, 2, 384), 'fruit': (4, 3, 320), 'clothes': (4, 3, 320), 'cafe': (4, 3, 320), 'shop': (4, 3, 320)}
+
+def bbox(im, bg):
+    px = im.load(); w, h = im.size; x0, y0, x1, y1 = w, h, -1, -1
+    for y in range(0, h, 2):
+        for x in range(0, w, 2):
+            p = px[x, y]
+            if abs(p[0]-bg[0]) + abs(p[1]-bg[1]) + abs(p[2]-bg[2]) > 40:
+                x0, y0, x1, y1 = min(x0, x), min(y0, y), max(x1, x), max(y1, y)
+    return (x0, y0, x1, y1) if x1 > 0 else (0, 0, w, h)
+
+for name, (cols, rows, size) in SHEETS.items():
+    src = os.path.join(A, f'gen_{name}', 'generated.png')
+    if not os.path.exists(src): print('skip', name); continue
+    im = Image.open(src).convert('RGB'); W, H = im.size; bg = im.getpixel((4, 4))
+    for r in range(rows):
+        for c in range(cols):
+            cell = im.crop((c*W//cols, r*H//rows, (c+1)*W//cols, (r+1)*H//rows))
+            x0, y0, x1, y1 = bbox(cell, bg)
+            cx, cy, s = (x0+x1)/2, (y0+y1)/2, max(x1-x0, y1-y0) * 1.06
+            if name.endswith('portraits'):  # chân dung: lấy phần trên (đầu và vai)
+                s = min(cell.size) * .98; cy = min(cy, cell.size[1] - s/2)
+            box = (int(cx-s/2), int(cy-s/2), int(cx+s/2), int(cy+s/2))
+            sq = Image.new('RGB', (int(s), int(s)), bg); sq.paste(cell, (-box[0], -box[1]))
+            sq.resize((size, size), Image.LANCZOS).save(os.path.join(OUT, f'{name}_{r*cols+c}.webp'), quality=82)
+    print('ok', name)
+k = os.path.join(A, 'gen_keyart', 'generated.png')
+if os.path.exists(k):
+    Image.open(k).convert('RGB').save(os.path.join(OUT, 'keyart.webp'), quality=78); print('ok keyart')

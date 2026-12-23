@@ -1,0 +1,40 @@
+// Lộ trình cả thế giới Maple Bay: 15 vùng, mỗi vùng 4 chủ đề + khám phá + thi thử.
+// built: vùng đã dựng trong bản này. Các vùng khác hiện trên bản đồ, khoá.
+export const LEVELS = [
+  { id: 'A1', vi: 'Sơ cấp', en: 'Beginner' },
+  { id: 'A2', vi: 'Sơ trung cấp', en: 'Elementary' },
+  { id: 'B1', vi: 'Trung cấp', en: 'Intermediate' },
+];
+
+export const REGIONS = [
+  { n: 1, id: 'street', lv: 'A1', en: 'Maple Street', vi: 'Khu phố Cây Phong', built: true,
+    topics: ['Chào hỏi', 'Giới thiệu bản thân', 'Gia đình', 'Nhà cửa'], color: '#e8743b' },
+  { n: 2, id: 'market', lv: 'A1', en: 'Sunny Market', vi: 'Chợ Nắng', built: true,
+    topics: ['Số đếm và giá tiền', 'Hoa quả và rau', 'Quần áo và màu sắc', 'Gọi đồ ở quán cà phê'], color: '#f2b233' },
+  { n: 3, id: 'school', lv: 'A1', en: 'Oak School', vi: 'Trường Cây Sồi',
+    topics: ['Đồ dùng học tập', 'Giờ và ngày trong tuần', 'Một ngày của tôi', 'Môn học'], color: '#5b8def' },
+  { n: 4, id: 'park', lv: 'A1', en: 'Riverside Park', vi: 'Công viên Bờ Sông',
+    topics: ['Thời tiết và mùa', 'Sở thích và thể thao', 'Cơ thể và sức khoẻ', 'Động vật'], color: '#3fa34d' },
+  { n: 5, id: 'downtown', lv: 'A1', en: 'Downtown', vi: 'Trung tâm thị trấn',
+    topics: ['Hỏi đường', 'Phương tiện đi lại', 'Cửa hàng và nơi chốn', 'Nghề nghiệp'], color: '#8a63d2' },
+  { n: 6, id: 'harbor', lv: 'A1', en: 'Harbor Beach', vi: 'Bến cảng và bãi biển',
+    topics: ['Đi du lịch', 'Khách sạn', 'Nhà hàng', 'Sinh nhật và lễ hội'], color: '#1aa6b7' },
+  { n: 7, id: 'airport', lv: 'A2', en: 'Maple Bay Airport', vi: 'Sân bay Maple Bay',
+    topics: ['Làm thủ tục bay', 'Nghe loa thông báo', 'Qua hải quan', 'Thất lạc hành lý'], color: '#2f7fd0' },
+  { n: 8, id: 'clinic', lv: 'A2', en: 'Green Cross Clinic', vi: 'Phòng khám Chữ Thập Xanh',
+    topics: ['Triệu chứng', 'Đặt lịch hẹn', 'Mua thuốc', 'Gọi cấp cứu'], color: '#2bb38a' },
+  { n: 9, id: 'station', lv: 'A2', en: 'Central Station', vi: 'Ga trung tâm',
+    topics: ['Mua vé tàu', 'Đọc lịch tàu', 'Tham quan thành phố', 'Kể chuyện đã qua'], color: '#c0563a' },
+  { n: 10, id: 'office', lv: 'A2', en: 'Office Tower', vi: 'Toà văn phòng',
+    topics: ['Công việc hằng ngày', 'Gọi điện thoại', 'Viết email ngắn', 'Lịch họp'], color: '#4a6fa5' },
+  { n: 11, id: 'camp', lv: 'A2', en: 'Pine Mountain Camp', vi: 'Trại núi Thông',
+    topics: ['Thiên nhiên', 'Cắm trại', 'Kế hoạch tương lai', 'An toàn khi đi rừng'], color: '#4f7d3a' },
+  { n: 12, id: 'uni', lv: 'B1', en: 'Bayview University', vi: 'Đại học Bayview',
+    topics: ['Nghe giảng', 'Nêu ý kiến', 'Làm việc nhóm', 'Thuyết trình'], color: '#7a4fb0' },
+  { n: 13, id: 'radio', lv: 'B1', en: 'Radio Maple', vi: 'Đài phát thanh Maple',
+    topics: ['Nghe tin tức', 'Phỏng vấn', 'Quảng cáo', 'Làm podcast'], color: '#d24d6b' },
+  { n: 14, id: 'museum', lv: 'B1', en: 'Lighthouse Museum', vi: 'Bảo tàng Hải Đăng',
+    topics: ['Lịch sử thị trấn', 'Nghệ thuật', 'Kể lại sự kiện', 'Làm hướng dẫn viên'], color: '#b8863b' },
+  { n: 15, id: 'tech', lv: 'B1', en: 'Tech Valley', vi: 'Thung lũng Công nghệ',
+    topics: ['Công nghệ', 'Mạng xã hội', 'Giải quyết vấn đề', 'Phỏng vấn xin việc'], color: '#2a9df4' },
+];

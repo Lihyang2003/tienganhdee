@@ -1,0 +1,112 @@
+"""Tạo giọng đọc tiếng Anh cho Maple Bay bằng edge-tts, gộp thành tệp mp3 theo vùng.
+
+Chạy: node tools/voice_lines.mjs > tools/voice_lines.json
+      python tools/gen_voice.py
+Ra:   game/audio/voice.json  và  game/audio/v_<vùng>.mp3, v_<vùng>_s.mp3 (bản đọc chậm)
+Cần:  pip install edge-tts, ffmpeg trên PATH. Mỗi câu gửi lên dịch vụ đọc của Microsoft (chỉ câu tiếng Anh trong bài).
+"""
+import asyncio, json, os, subprocess, sys, hashlib, array
+import edge_tts
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, 'tools', 'voice_cache')
+OUT = os.path.join(ROOT, 'game', 'audio')
+SR = 24000
+GAP = int(SR * .25)
+
+VOICES = {
+    '': ('en-US-AvaNeural', -8, 0),
+    'rose': ('en-GB-HollieNeural', -12, -14), 'leo': ('en-US-ChristopherNeural', 4, 10),
+    'emma': ('en-US-AnaNeural', 0, 0), 'sam': ('en-US-EricNeural', 2, 14),
+    'patel': ('en-IN-PrabhatNeural', -6, 0), 'green': ('en-US-MichelleNeural', -4, -2),
+    'bell': ('en-AU-WilliamMultilingualNeural', -2, 0), 'lopez': ('en-US-AriaNeural', 0, 2),
+    'jones': ('en-GB-OliverNeural', -12, -12), 'anna': ('en-GB-HollieNeural', 0, 8),
+    'ben': ('en-US-AnaNeural', 2, -22),
+    # Vùng 2 · Sunny Market
+    'owen': ('en-US-RogerNeural', -6, -8), 'ivy': ('en-AU-NatashaNeural', 0, 4),
+    'nina': ('en-US-JennyNeural', 2, 2), 'lucas': ('en-CA-LiamNeural', 2, 2),
+    'park': ('en-US-EmmaNeural', -4, -2), 'joe': ('en-US-BrianNeural', -14, -14),
+    'mia': ('en-IE-EmilyNeural', 0, 2), 'ford': ('en-US-SteffanNeural', -6, -6),
+    'lily': ('en-US-AnaNeural', 0, 6), 'ellie': ('en-NZ-MollyNeural', 4, 18),
+    'ava': ('en-US-AnaNeural', 2, -6),
+}
+SLOW = -30  # đọc chậm: giảm thêm
+
+
+def pct(v): return f'{v:+d}%'
+def hz(v): return f'{v:+d}Hz'
+
+
+async def synth(sem, text, who, slow, path):
+    if os.path.exists(path) and os.path.getsize(path) > 0:
+        return
+    v, r, p = VOICES.get(who, VOICES[''])
+    if slow:
+        r += SLOW
+    async with sem:
+        for attempt in range(4):
+            try:
+                await edge_tts.Communicate(text, v, rate=pct(r), pitch=hz(p)).save(path + '.part')
+                os.replace(path + '.part', path)
+                return
+            except Exception as e:
+                if attempt == 3:
+                    print('FAIL', who, text, e, file=sys.stderr)
+                await asyncio.sleep(1.5 * (attempt + 1))
+
+
+def pcm(path):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
+    a = array.array('h'); a.frombytes(raw)
+    # cắt khoảng lặng đầu và cuối, chừa 40 ms
+    th, pad = 350, int(SR * .04)
+    i = 0
+    while i < len(a) and abs(a[i]) < th: i += 1
+    j = len(a) - 1
+    while j > i and abs(a[j]) < th: j -= 1
+    return a[max(0, i - pad): min(len(a), j + pad)]
+
+
+def pack(clips, name, kbps):
+    buf = array.array('h', [0] * GAP)
+    pos = {}
+    for key, path in clips:
+        a = pcm(path)
+        pos[key] = (round(len(buf) / SR, 3), round(len(a) / SR, 3))
+        buf.extend(a); buf.extend([0] * GAP)
+    rawp = os.path.join(CACHE, name + '.raw')
+    with open(rawp, 'wb') as f: f.write(buf.tobytes())
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', rawp, '-codec:a', 'libmp3lame', '-b:a', f'{kbps}k', os.path.join(OUT, name + '.mp3')], check=True)
+    os.remove(rawp)
+    return pos
+
+
+async def main():
+    lines = json.load(open(os.path.join(ROOT, 'tools', 'voice_lines.json'), encoding='utf-8'))
+    os.makedirs(CACHE, exist_ok=True); os.makedirs(OUT, exist_ok=True)
+    sem = asyncio.Semaphore(6)
+    jobs = []
+    for ln in lines:
+        v = VOICES.get(ln['who'], VOICES[''])
+        for slow in (False, True):
+            h = hashlib.md5(f"{v}|{slow}|{ln['text']}".encode()).hexdigest()[:16]
+            ln['s' if slow else 'n'] = os.path.join(CACHE, h + '.mp3')
+            jobs.append(synth(sem, ln['text'], ln['who'], slow, ln['s' if slow else 'n']))
+    print('tts jobs', len(jobs))
+    await asyncio.gather(*jobs)
+    files, reg, clips = [], {}, {}
+    for R in sorted({ln['region'] for ln in lines}):
+        group = [ln for ln in lines if ln['region'] == R and os.path.exists(ln['n']) and os.path.exists(ln['s'])]
+        fn, fs = len(files), len(files) + 1
+        files += [f'v_{R}.mp3', f'v_{R}_s.mp3']
+        reg[R] = [fn]
+        pn = pack([(ln['key'], ln['n']) for ln in group], f'v_{R}', 40)
+        ps = pack([(ln['key'], ln['s']) for ln in group], f'v_{R}_s', 32)
+        for ln in group:  # một câu có thể nằm trong gói của nhiều vùng
+            clips.setdefault(ln['key'], []).append([fn, *pn[ln['key']], fs, *ps[ln['key']]])
+        print(R, len(group), 'clips')
+    json.dump({'f': files, 'reg': reg, 'c': clips}, open(os.path.join(OUT, 'voice.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    for f in files: print(f, os.path.getsize(os.path.join(OUT, f)) // 1024, 'KB')
+
+
+asyncio.run(main())

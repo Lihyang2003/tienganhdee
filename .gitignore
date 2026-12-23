@@ -1,0 +1,9 @@
+# bộ đệm giọng edge-tts (tạo lại bằng tools/gen_voice.py)
+tools/voice_cache/
+# ảnh gốc khổ lớn từ Codex; ảnh đã cắt nằm trong game/img
+art/gen_*/
+node_modules/
+*.log
+
+# nhật ký chạy tạo ảnh trên máy
+.forge/
