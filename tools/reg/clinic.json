@@ -1,0 +1,199 @@
+{
+  "id": "clinic",
+  "build": "buildClinic",
+  "topics": [
+    "cl_symptoms",
+    "cl_booking",
+    "cl_pharmacy",
+    "cl_emergency"
+  ],
+  "sheets": {
+    "clinic_por": [
+      3,
+      2,
+      384
+    ],
+    "clinic_1": [
+      4,
+      3,
+      320
+    ],
+    "clinic_2": [
+      4,
+      3,
+      320
+    ],
+    "clinic_3": [
+      4,
+      3,
+      320
+    ],
+    "clinic_4": [
+      4,
+      3,
+      320
+    ],
+    "clinic_road": [
+      4,
+      3,
+      320
+    ]
+  },
+  "voices": {
+    "cl_okafor": [
+      "en-NG-AbeoNeural",
+      -4,
+      -8
+    ],
+    "cl_penny": [
+      "en-PH-RosaNeural",
+      4,
+      8
+    ],
+    "cl_farid": [
+      "en-IN-PrabhatNeural",
+      0,
+      -2
+    ],
+    "cl_tamsin": [
+      "en-GB-LibbyNeural",
+      4,
+      -2
+    ],
+    "cl_vogel": [
+      "en-GB-SoniaNeural",
+      -8,
+      -6
+    ],
+    "cl_marco": [
+      "en-US-ChristopherNeural",
+      0,
+      2
+    ],
+    "cl_hugo": [
+      "en-GB-ThomasNeural",
+      -12,
+      -14
+    ],
+    "cl_daisy": [
+      "en-AU-NatashaNeural",
+      6,
+      8
+    ],
+    "cl_nadia": [
+      "en-ZA-LeahNeural",
+      0,
+      -2
+    ],
+    "cl_sato": [
+      "en-HK-SamNeural",
+      -8,
+      -10
+    ],
+    "cl_lola": [
+      "en-US-AriaNeural",
+      -2,
+      -4
+    ],
+    "cl_otis": [
+      "en-CA-LiamNeural",
+      -2,
+      -4
+    ],
+    "cl_mina": [
+      "en-SG-LunaNeural",
+      -4,
+      -2
+    ],
+    "cl_ray": [
+      "en-IE-ConnorNeural",
+      -4,
+      -6
+    ],
+    "cl_sam": [
+      "en-US-BrianNeural",
+      -6,
+      -2
+    ]
+  },
+  "road": [
+    "  cl_slidingdoor: R('sliding door', 'cửa trượt', 'clinic_road:0', 'The sliding door opens when you walk to it.', 'Cửa trượt tự mở khi bạn đi tới.'),",
+    "  cl_ramp: R('ramp', 'đường dốc (cho xe lăn)', 'clinic_road:1', 'People in wheelchairs can use the ramp.', 'Người đi xe lăn có thể dùng đường dốc.'),",
+    "  cl_handrail: R('handrail', 'tay vịn', 'clinic_road:2', 'Hold the handrail on the stairs.', 'Vịn vào tay vịn khi đi cầu thang.'),",
+    "  cl_pergola: R('pergola', 'giàn hoa (giàn cây leo)', 'clinic_road:3', 'Let’s sit under the pergola. It is cool there.', 'Mình ngồi dưới giàn hoa nhé. Ở đó mát lắm.'),",
+    "  cl_birdbath: R('bird bath', 'bồn nước cho chim', 'clinic_road:4', 'A little bird is drinking from the bird bath.', 'Một chú chim nhỏ đang uống nước ở bồn nước cho chim.'),",
+    "  cl_wateringcan: R('watering can', 'bình tưới cây', 'clinic_road:5', 'Fill the watering can with water.', 'Đổ đầy nước vào bình tưới cây.'),",
+    "  cl_sprinkler: R('sprinkler', 'vòi phun tưới cỏ', 'clinic_road:6', 'The sprinkler waters the grass.', 'Vòi phun tưới nước cho cỏ.'),",
+    "  cl_lawnmower: R('lawn mower', 'máy cắt cỏ', 'clinic_road:7', 'The lawn mower is very loud.', 'Máy cắt cỏ kêu to lắm.'),",
+    "  cl_flowerbed: R('flower bed', 'luống hoa', 'clinic_road:8', 'There are red and yellow flowers in the flower bed.', 'Có hoa đỏ và hoa vàng trong luống hoa.'),",
+    "  cl_speedbump: R('speed bump', 'gờ giảm tốc', 'clinic_road:9', 'Slow down. There is a speed bump.', 'Đi chậm lại. Có gờ giảm tốc.'),",
+    "  cl_solarpanel: R('solar panels', 'tấm pin mặt trời', 'clinic_road:10', 'The solar panels on the roof make electricity.', 'Các tấm pin mặt trời trên mái tạo ra điện.'),",
+    "  cl_zebra: R('zebra crossing', 'vạch qua đường cho người đi bộ', 'clinic_road:11', 'Cross the road at the zebra crossing.', 'Hãy qua đường ở vạch dành cho người đi bộ.'),"
+  ],
+  "looks": [
+    [
+      "front",
+      -8,
+      -27,
+      3.14,
+      0.05
+    ],
+    [
+      "street",
+      6,
+      -21.5,
+      1.2,
+      0
+    ],
+    [
+      "reception",
+      -8,
+      -9.5,
+      3.14,
+      -0.12
+    ],
+    [
+      "waiting",
+      -17,
+      -6,
+      1.57,
+      -0.1
+    ],
+    [
+      "doctor",
+      -19,
+      4.4,
+      1.9,
+      -0.12
+    ],
+    [
+      "pharmacy",
+      3,
+      -8,
+      -2.2,
+      -0.1
+    ],
+    [
+      "bay",
+      34,
+      -14,
+      2.7,
+      -0.05
+    ],
+    [
+      "garden",
+      -2,
+      25.5,
+      0,
+      -0.05
+    ],
+    [
+      "birdbath",
+      -8,
+      21,
+      1.2,
+      -0.1
+    ]
+  ],
+  "newWords": 70
+}

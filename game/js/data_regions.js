@@ -50,19 +50,19 @@ export const REGIONS = [
     T('Qua hải quan', 'customs, declare, visitor, purpose, stay', 'Câu hỏi Yes/No và Wh- ở nhiều thì'),
     T('Thất lạc hành lý', 'bag, lost, describe, wheels, zip, size', 'Quá khứ đơn (động từ có quy tắc và bất quy tắc)'),
   ] },
-  { n: 8, id: 'clinic', lv: 'A2', en: 'Green Cross Clinic', vi: 'Phòng khám Chữ Thập Xanh', color: '#2bb38a', plan: [
+  { n: 8, id: 'clinic', lv: 'A2', built: true, en: 'Green Cross Clinic', vi: 'Phòng khám Chữ Thập Xanh', color: '#2bb38a', plan: [
     T('Triệu chứng', 'fever, cough, sore throat, hurt, dizzy', 'It hurts / I feel…; How long…?'),
     T('Đặt lịch hẹn', 'appointment, available, morning, cancel', 'Hiện tại tiếp diễn cho lịch đã hẹn'),
     T('Mua thuốc', 'medicine, tablet, twice a day, before meals', 'should / shouldn’t; How often…?'),
     T('Gọi cấp cứu', 'emergency, ambulance, accident, address', 'must; quá khứ tiếp diễn: I was walking when…'),
   ] },
-  { n: 9, id: 'station', lv: 'A2', en: 'Central Station', vi: 'Ga trung tâm', color: '#c0563a', plan: [
+  { n: 9, id: 'station', lv: 'A2', built: true, en: 'Central Station', vi: 'Ga trung tâm', color: '#c0563a', plan: [
     T('Mua vé tàu', 'single, return, platform, timetable, fare', 'I’d like… / Could I…?; giờ 24 tiếng'),
     T('Đọc lịch tàu', 'depart, arrive, change trains, direct', 'Hiện tại đơn cho lịch trình'),
     T('Tham quan thành phố', 'tower, bridge, square, famous, old', 'So sánh nhất: the tallest, the most famous'),
     T('Kể chuyện đã qua', 'yesterday, last week, first, then, finally', 'Quá khứ đơn + từ nối thứ tự'),
   ] },
-  { n: 10, id: 'office', lv: 'A2', en: 'Office Tower', vi: 'Toà văn phòng', color: '#4a6fa5', plan: [
+  { n: 10, id: 'office', lv: 'A2', built: true, en: 'Office Tower', vi: 'Toà văn phòng', color: '#4a6fa5', plan: [
     T('Công việc hằng ngày', 'meeting, report, colleague, deadline', 'Hiện tại đơn và hiện tại tiếp diễn'),
     T('Gọi điện thoại', 'call back, message, hold on, speak to', 'Could you…?; will cho lời đề nghị: I’ll tell him.'),
     T('Viết email ngắn', 'Dear…, attached, best regards, reply', 'Hiện tại hoàn thành cơ bản: I have sent…'),

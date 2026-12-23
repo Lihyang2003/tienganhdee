@@ -4,6 +4,9 @@
 import { drive } from './bot.mjs';
 const LOOKS = {
   airport: [['entrance', -23, -15.2, Math.PI, .08], ['checkin', -27, -9.5, Math.PI, .02], ['hall', 0, 10, 0, .06], ['board', 0, -1.2, 0, .16], ['east', 20, 2, -.5, .02], ['carousel', 28.6, 9.6, 0, -.08], ['lost', 31.6, -3.2, 0, .08], ['apron', -10, 12.6, Math.PI - .25, .1], ['security', -28, 2.4, Math.PI + .2, .02], ['gate1', -25, 8.4, Math.PI, .04]],
+  clinic: [["front",-8,-27,3.14,0.05],["street",6,-21.5,1.2,0],["reception",-8,-9.5,3.14,-0.12],["waiting",-17,-6,1.57,-0.1],["doctor",-19,4.4,1.9,-0.12],["pharmacy",3,-8,-2.2,-0.1],["bay",34,-14,2.7,-0.05],["garden",-2,25.5,0,-0.05],["birdbath",-8,21,1.2,-0.1]],
+  station: [["facade",0,20,0,0.15],["concourse",0,2,0,0.1],["ticketoffice",-20,-3,0.85,0],["platforms",0,-17,0,0.05],["footbridge",3,-21,0,0.3],["steamtrain",14,3,-1.19,0],["clocktower",12,14.6,-2,0.25],["canal",-18,24,-2.02,0],["square",-24,16,-1.57,0.05],["bus",-18,6,2.04,0]],
+  office: [["plaza",0,-25,3.14,0.35],["entrance",-20,-21.2,3.14,0.25],["lobby",-2,-9,3.14,0],["lifts",-19,-5.5,1.57,-0.05],["teamboard",-16,0.5,2.6,-0.05],["openoffice",-22,7.5,-1.57,-0.05],["meeting",-23.5,8.5,1.57,-0.1],["printer",16.5,5,0.3,-0.12],["kitchen",26.5,4.5,-1.3,-0.1],["director",21,13.5,-1.9,-0.05]],
 };
 export default async (page, shot) => {
   const U = 'http://127.0.0.1:8731/?dev', REG = process.env.REGION, PREV = process.env.PREV;

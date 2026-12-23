@@ -68,6 +68,31 @@ VOICES = {
     'koa': ('en-NZ-MitchellNeural', 0, -4), 'omar': ('en-KE-ChilembaNeural', -6, -10),
     'paco': ('en-US-RogerNeural', -10, -4), 'bo': ('en-TZ-ElimuNeural', 2, 4),
     'skye': ('en-US-EmmaNeural', 6, 8), 'wes': ('en-ZA-LukeNeural', -8, -12),
+    # Vùng 8 · Green Cross Clinic
+    'cl_okafor': ('en-NG-AbeoNeural', -4, -8), 'cl_penny': ('en-PH-RosaNeural', 4, 8),
+    'cl_farid': ('en-IN-PrabhatNeural', 0, -2), 'cl_tamsin': ('en-GB-LibbyNeural', 4, -2),
+    'cl_vogel': ('en-GB-SoniaNeural', -8, -6), 'cl_marco': ('en-US-ChristopherNeural', 0, 2),
+    'cl_hugo': ('en-GB-ThomasNeural', -12, -14), 'cl_daisy': ('en-AU-NatashaNeural', 6, 8),
+    'cl_nadia': ('en-ZA-LeahNeural', 0, -2), 'cl_sato': ('en-HK-SamNeural', -8, -10),
+    'cl_lola': ('en-US-AriaNeural', -2, -4), 'cl_otis': ('en-CA-LiamNeural', -2, -4),
+    'cl_mina': ('en-SG-LunaNeural', -4, -2), 'cl_ray': ('en-IE-ConnorNeural', -4, -6),
+    'cl_sam': ('en-US-BrianNeural', -6, -2),
+    # Vùng 9 · Central Station
+    'st_nadia': ('en-GB-SoniaNeural', 6, 2), 'st_frank': ('en-GB-RyanNeural', -6, -12),
+    'st_mei': ('en-SG-LunaNeural', 4, 6), 'st_walt': ('en-US-GuyNeural', -14, -16),
+    'st_okafor': ('en-NG-EzinneNeural', -6, -4), 'st_hugo': ('en-US-BrianNeural', 6, 2),
+    'st_lena': ('en-GB-LibbyNeural', 4, 4), 'st_dev': ('en-IN-PrabhatNeural', 6, 10),
+    'st_greta': ('en-GB-HollieNeural', -10, -6), 'st_yusuf': ('en-US-AndrewNeural', -2, -2),
+    'st_kenji': ('en-HK-SamNeural', 0, -2), 'st_cass': ('en-AU-NatashaNeural', 6, 6),
+    'st_pablo': ('en-US-SteffanNeural', -4, -2), 'st_flora': ('en-ZA-LeahNeural', 0, 2),
+    # Vùng 10 · Office Tower
+    'of_dana': ('en-PH-RosaNeural', -2, -2), 'of_hugo': ('en-NG-AbeoNeural', 4, 6),
+    'of_nadia': ('en-GB-SoniaNeural', -6, -10), 'of_lars': ('en-GB-RyanNeural', -4, -6),
+    'of_ruth': ('en-NG-EzinneNeural', -8, -8), 'of_minh': ('en-SG-WayneNeural', 2, 4),
+    'of_kenji': ('en-HK-SamNeural', 0, -2), 'of_lola': ('en-US-AriaNeural', 6, 10),
+    'of_raj': ('en-IN-PrabhatNeural', 2, -2), 'of_wade': ('en-US-GuyNeural', -4, -6),
+    'of_tess': ('en-NZ-MollyNeural', -4, -4), 'of_omari': ('en-KE-ChilembaNeural', 2, 2),
+    'of_greta': ('en-ZA-LeahNeural', -12, -12),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 

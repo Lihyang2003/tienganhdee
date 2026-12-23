@@ -1,0 +1,195 @@
+{
+ "id": "office",
+ "build": "buildOffice",
+ "topics": [
+  "of_work",
+  "of_phone",
+  "of_email",
+  "of_meeting"
+ ],
+ "sheets": {
+  "office_por": [
+   3,
+   2,
+   384
+  ],
+  "office_1": [
+   4,
+   3,
+   320
+  ],
+  "office_2": [
+   4,
+   3,
+   320
+  ],
+  "office_3": [
+   4,
+   3,
+   320
+  ],
+  "office_4": [
+   4,
+   3,
+   320
+  ],
+  "office_road": [
+   4,
+   3,
+   320
+  ]
+ },
+ "voices": {
+  "of_dana": [
+   "en-PH-RosaNeural",
+   -2,
+   -2
+  ],
+  "of_hugo": [
+   "en-NG-AbeoNeural",
+   4,
+   6
+  ],
+  "of_nadia": [
+   "en-GB-SoniaNeural",
+   -6,
+   -10
+  ],
+  "of_lars": [
+   "en-GB-RyanNeural",
+   -4,
+   -6
+  ],
+  "of_ruth": [
+   "en-NG-EzinneNeural",
+   -8,
+   -8
+  ],
+  "of_minh": [
+   "en-SG-WayneNeural",
+   2,
+   4
+  ],
+  "of_kenji": [
+   "en-HK-SamNeural",
+   0,
+   -2
+  ],
+  "of_lola": [
+   "en-US-AriaNeural",
+   6,
+   10
+  ],
+  "of_raj": [
+   "en-IN-PrabhatNeural",
+   2,
+   -2
+  ],
+  "of_wade": [
+   "en-US-GuyNeural",
+   -4,
+   -6
+  ],
+  "of_tess": [
+   "en-NZ-MollyNeural",
+   -4,
+   -4
+  ],
+  "of_omari": [
+   "en-KE-ChilembaNeural",
+   2,
+   2
+  ],
+  "of_greta": [
+   "en-ZA-LeahNeural",
+   -12,
+   -12
+  ]
+ },
+ "road": [
+  "  of_printer: R('printer', 'máy in', 'office_road:0', 'The printer is next to the shelf.', 'Máy in ở cạnh cái kệ.'),",
+  "  of_copier: R('photocopier', 'máy photocopy', 'office_road:1', 'Can I use the photocopier?', 'Tôi dùng máy photocopy được không?'),",
+  "  of_coffeemachine: R('coffee machine', 'máy pha cà phê', 'office_road:2', 'The coffee machine is in the kitchen.', 'Máy pha cà phê ở trong bếp.'),",
+  "  of_watercooler: R('water cooler', 'cây nước nóng lạnh', 'office_road:3', 'I get water from the water cooler.', 'Tôi lấy nước ở cây nước nóng lạnh.'),",
+  "  of_turnstile: R('turnstile', 'cổng soát thẻ (cửa quay)', 'office_road:4', 'Show your badge at the turnstile.', 'Xuất trình thẻ ở cổng soát thẻ.'),",
+  "  of_revolvingdoor: R('revolving door', 'cửa xoay', 'office_road:5', 'Walk slowly through the revolving door.', 'Đi chậm qua cửa xoay nhé.'),",
+  "  of_skyscraper: R('skyscraper', 'toà nhà chọc trời', 'office_road:6', 'The skyscraper has thirty floors.', 'Toà nhà chọc trời có ba mươi tầng.'),",
+  "  of_noticeboard: R('noticeboard', 'bảng thông báo (bảng ghim)', 'office_road:7', 'Read the notes on the noticeboard.', 'Đọc các tờ giấy trên bảng thông báo.'),",
+  "  of_shredder: R('paper shredder', 'máy huỷ giấy', 'office_road:8', 'Put old papers in the paper shredder.', 'Bỏ giấy cũ vào máy huỷ giấy.'),",
+  "  of_windowcleaner: R('window cleaner', 'người lau kính', 'office_road:10', 'The window cleaner is very high up!', 'Người lau kính ở trên cao quá!'),",
+  "  of_camera: R('security camera', 'camera an ninh', 'office_road:11', 'There is a security camera over the door.', 'Có một camera an ninh phía trên cửa.'),"
+ ],
+ "looks": [
+  [
+   "plaza",
+   0,
+   -25,
+   3.14,
+   0.35
+  ],
+  [
+   "entrance",
+   -20,
+   -21.2,
+   3.14,
+   0.25
+  ],
+  [
+   "lobby",
+   -2,
+   -9,
+   3.14,
+   0
+  ],
+  [
+   "lifts",
+   -19,
+   -5.5,
+   1.57,
+   -0.05
+  ],
+  [
+   "teamboard",
+   -16,
+   0.5,
+   2.6,
+   -0.05
+  ],
+  [
+   "openoffice",
+   -22,
+   7.5,
+   -1.57,
+   -0.05
+  ],
+  [
+   "meeting",
+   -23.5,
+   8.5,
+   1.57,
+   -0.1
+  ],
+  [
+   "printer",
+   16.5,
+   5,
+   0.3,
+   -0.12
+  ],
+  [
+   "kitchen",
+   26.5,
+   4.5,
+   -1.3,
+   -0.1
+  ],
+  [
+   "director",
+   21,
+   13.5,
+   -1.9,
+   -0.05
+  ]
+ ],
+ "newWords": 74
+}

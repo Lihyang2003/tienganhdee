@@ -10678,5 +10678,5483 @@
   "text": "The baggage cart takes our bags to the plane.",
   "who": "",
   "region": "airport"
+ },
+ {
+  "key": "cl_okafor|Hello, I'm Dr. Okafor. I'm a family doctor here at the Green Cross Clinic.",
+  "text": "Hello, I'm Dr. Okafor. I'm a family doctor here at the Green Cross Clinic.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|When you see a doctor, you have to say what is wrong. Let's learn the words for how you feel.",
+  "text": "When you see a doctor, you have to say what is wrong. Let's learn the words for how you feel.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "|fever",
+  "text": "fever",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|cough",
+  "text": "cough",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|sore throat",
+  "text": "sore throat",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|runny nose",
+  "text": "runny nose",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|toothache",
+  "text": "toothache",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|earache",
+  "text": "earache",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|dizzy",
+  "text": "dizzy",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|rash",
+  "text": "rash",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|sneeze",
+  "text": "sneeze",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|thermometer",
+  "text": "thermometer",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|sprained ankle",
+  "text": "sprained ankle",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|feel sick",
+  "text": "feel sick",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|symptom",
+  "text": "symptom",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|hurt",
+  "text": "hurt",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|pain",
+  "text": "pain",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|itchy",
+  "text": "itchy",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|worse",
+  "text": "worse",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|since",
+  "text": "since",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|What's wrong?",
+  "text": "What's wrong?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I have a sore throat.",
+  "text": "I have a sore throat.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|My throat hurts.",
+  "text": "My throat hurts.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I feel dizzy.",
+  "text": "I feel dizzy.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|It hurts here.",
+  "text": "It hurts here.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|How long have you had it?",
+  "text": "How long have you had it?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I've had it since Monday.",
+  "text": "I've had it since Monday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|What's wrong?",
+  "text": "What's wrong?",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|How long have you had it?",
+  "text": "How long have you had it?",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "|Since Monday.",
+  "text": "Since Monday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|Does it hurt here?",
+  "text": "Does it hurt here?",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "|Yes, it hurts a lot.",
+  "text": "Yes, it hurts a lot.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|My next patient is Mr. Marco. He has a crutch. He's sitting in the garden, on the bench next to the bird bath.",
+  "text": "My next patient is Mr. Marco. He has a crutch. He's sitting in the garden, on the bench next to the bird bath.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_marco|Hello! Is it my turn? My ankle really hurts.",
+  "text": "Hello! Is it my turn? My ankle really hurts.",
+  "who": "cl_marco",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_marco|I hurt my ankle three days ago. The doctor will ask: how long has it hurt? What do I say?",
+  "text": "I hurt my ankle three days ago. The doctor will ask: how long has it hurt? What do I say?",
+  "who": "cl_marco",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_marco|For three days. Thank you! I'll tell Dr. Okafor.",
+  "text": "For three days. Thank you! I'll tell Dr. Okafor.",
+  "who": "cl_marco",
+  "region": "clinic"
+ },
+ {
+  "key": "|It has hurt for three days.",
+  "text": "It has hurt for three days.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|It has hurt since three days.",
+  "text": "It has hurt since three days.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|It has hurt for three weeks.",
+  "text": "It has hurt for three weeks.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|Mr. Hugo feels hot. Please bring me the thermometer. It's in the white cupboard next to the window in my room.",
+  "text": "Mr. Hugo feels hot. Please bring me the thermometer. It's in the white cupboard next to the window in my room.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "|You have the thermometer!",
+  "text": "You have the thermometer!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_hugo|Thank you. Hmm, it says thirty-nine degrees. And I've had this cough since Sunday.",
+  "text": "Thank you. Hmm, it says thirty-nine degrees. And I've had this cough since Sunday.",
+  "who": "cl_hugo",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|How is Mr. Hugo? How long has he had the cough?",
+  "text": "How is Mr. Hugo? How long has he had the cough?",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|Since Sunday, with a fever of thirty-nine. Thank you. I'll see him now.",
+  "text": "Since Sunday, with a fever of thirty-nine. Thank you. I'll see him now.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "|He's had it since Sunday. And he has a fever.",
+  "text": "He's had it since Sunday. And he has a fever.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|He's had it since Friday. And he has a fever.",
+  "text": "He's had it since Friday. And he has a fever.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|He's had it for Sunday. And he has a fever.",
+  "text": "He's had it for Sunday. And he has a fever.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|Great job! You listen like a real doctor.",
+  "text": "Great job! You listen like a real doctor.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_okafor|I have a lot of patients today. Can you help me? Listen carefully to them.",
+  "text": "I have a lot of patients today. Can you help me? Listen carefully to them.",
+  "who": "cl_okafor",
+  "region": "clinic"
+ },
+ {
+  "key": "|My ankle hurts when I walk.",
+  "text": "My ankle hurts when I walk.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|She feels hot. I think she has a fever.",
+  "text": "She feels hot. I think she has a fever.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|How long have you had this rash? For a week.",
+  "text": "How long have you had this rash? For a week.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I've had a cough since Sunday.",
+  "text": "I've had a cough since Sunday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I've had a cough since Monday.",
+  "text": "I've had a cough since Monday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Hi! I'm Penny. I work at reception. I answer the phone and book appointments.",
+  "text": "Hi! I'm Penny. I work at reception. I answer the phone and book appointments.",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|To see a doctor here, you need an appointment. Let me show you how to make one.",
+  "text": "To see a doctor here, you need an appointment. Let me show you how to make one.",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|appointment",
+  "text": "appointment",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|appointment card",
+  "text": "appointment card",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|patient",
+  "text": "patient",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|health card",
+  "text": "health card",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|form",
+  "text": "form",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|phone call",
+  "text": "phone call",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|planner",
+  "text": "planner",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|check-up",
+  "text": "check-up",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|blood test",
+  "text": "blood test",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|eye test",
+  "text": "eye test",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|injection",
+  "text": "injection",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|dentist",
+  "text": "dentist",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|nurse",
+  "text": "nurse",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|make an appointment",
+  "text": "make an appointment",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|cancel",
+  "text": "cancel",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|fully booked",
+  "text": "fully booked",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|waiting list",
+  "text": "waiting list",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I'd like to make an appointment.",
+  "text": "I'd like to make an appointment.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Is Dr. Okafor available on Monday?",
+  "text": "Is Dr. Okafor available on Monday?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I'm seeing the doctor on Tuesday at ten.",
+  "text": "I'm seeing the doctor on Tuesday at ten.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Can I cancel my appointment?",
+  "text": "Can I cancel my appointment?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|What time are you coming?",
+  "text": "What time are you coming?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Please fill in this form.",
+  "text": "Please fill in this form.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Sorry, she's fully booked today.",
+  "text": "Sorry, she's fully booked today.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|I'd like to make an appointment.",
+  "text": "I'd like to make an appointment.",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|Of course. What day is good for you?",
+  "text": "Of course. What day is good for you?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Is Dr. Vogel available on Thursday?",
+  "text": "Is Dr. Vogel available on Thursday?",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|Yes, she is. In the afternoon.",
+  "text": "Yes, she is. In the afternoon.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|What are you doing on Friday?",
+  "text": "What are you doing on Friday?",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|I'm seeing the dentist.",
+  "text": "I'm seeing the dentist.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_daisy|Hello. I'd like to see Dr. Okafor this week. Is he working on Tuesday?",
+  "text": "Hello. I'd like to see Dr. Okafor this week. Is he working on Tuesday?",
+  "who": "cl_daisy",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_daisy|Then Wednesday at nine, please. I'm seeing Dr. Okafor on Wednesday!",
+  "text": "Then Wednesday at nine, please. I'm seeing Dr. Okafor on Wednesday!",
+  "who": "cl_daisy",
+  "region": "clinic"
+ },
+ {
+  "key": "|No, he isn't. He's working on Monday, Wednesday and Friday mornings.",
+  "text": "No, he isn't. He's working on Monday, Wednesday and Friday mornings.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Yes, he is. He's working on Tuesday afternoon.",
+  "text": "Yes, he is. He's working on Tuesday afternoon.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|No, he doesn't working on Tuesday.",
+  "text": "No, he doesn't working on Tuesday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Oh no, I have no appointment cards here. There's a box of them on the shelf next to the water cooler. Can you get it?",
+  "text": "Oh no, I have no appointment cards here. There's a box of them on the shelf next to the water cooler. Can you get it?",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|You have the appointment cards!",
+  "text": "You have the appointment cards!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_daisy|Thank you! Wednesday at nine. I'm writing it in my planner now.",
+  "text": "Thank you! Wednesday at nine. I'm writing it in my planner now.",
+  "who": "cl_daisy",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Thanks! For my computer: what is Daisy doing on Wednesday?",
+  "text": "Thanks! For my computer: what is Daisy doing on Wednesday?",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Wednesday, nine o'clock, Dr. Okafor. Done!",
+  "text": "Wednesday, nine o'clock, Dr. Okafor. Done!",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|She's seeing Dr. Okafor at nine.",
+  "text": "She's seeing Dr. Okafor at nine.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|She's seeing the dentist at nine.",
+  "text": "She's seeing the dentist at nine.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|She seeing Dr. Okafor at nine.",
+  "text": "She seeing Dr. Okafor at nine.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Thank you! You're a great receptionist. Come and work with me!",
+  "text": "Thank you! You're a great receptionist. Come and work with me!",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|The phone is ringing all day! Can you help me with the patients? Read the doctors' board first.",
+  "text": "The phone is ringing all day! Can you help me with the patients? Read the doctors' board first.",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "|I'm seeing Dr. Okafor on Wednesday at nine.",
+  "text": "I'm seeing Dr. Okafor on Wednesday at nine.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Dr. Vogel isn't working on Monday.",
+  "text": "Dr. Vogel isn't working on Monday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|What are you doing on Saturday morning? I'm having an eye test.",
+  "text": "What are you doing on Saturday morning? I'm having an eye test.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Are you coming to your appointment tomorrow? Yes, I am.",
+  "text": "Are you coming to your appointment tomorrow? Yes, I am.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I am seeing the dentist on Friday.",
+  "text": "I am seeing the dentist on Friday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|She is seeing the doctor tomorrow.",
+  "text": "She is seeing the doctor tomorrow.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|What are you doing on Monday?",
+  "text": "What are you doing on Monday?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Dr. Okafor isn't working on Tuesday.",
+  "text": "Dr. Okafor isn't working on Tuesday.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Hello, I'm Farid, the pharmacist. I sell medicine, and I tell people how to take it.",
+  "text": "Hello, I'm Farid, the pharmacist. I sell medicine, and I tell people how to take it.",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|You should always read the label. Let's learn the words for medicine first.",
+  "text": "You should always read the label. Let's learn the words for medicine first.",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "|cough syrup",
+  "text": "cough syrup",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|pill",
+  "text": "pill",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|capsule",
+  "text": "capsule",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|cream",
+  "text": "cream",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|plaster",
+  "text": "plaster",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|bandage",
+  "text": "bandage",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|eye drops",
+  "text": "eye drops",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|prescription",
+  "text": "prescription",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|vitamins",
+  "text": "vitamins",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|pharmacist",
+  "text": "pharmacist",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|tissues",
+  "text": "tissues",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|face mask",
+  "text": "face mask",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|medicine",
+  "text": "medicine",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|once a day",
+  "text": "once a day",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|twice a day",
+  "text": "twice a day",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|three times a day",
+  "text": "three times a day",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|before meals",
+  "text": "before meals",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|after meals",
+  "text": "after meals",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You should take one tablet twice a day.",
+  "text": "You should take one tablet twice a day.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You shouldn't drive after you take this.",
+  "text": "You shouldn't drive after you take this.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|How often should I take it?",
+  "text": "How often should I take it?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Take it after meals.",
+  "text": "Take it after meals.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Do I need a prescription?",
+  "text": "Do I need a prescription?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Do you have anything for a cough?",
+  "text": "Do you have anything for a cough?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Do you have anything for a cough?",
+  "text": "Do you have anything for a cough?",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "|Yes. Try this cough syrup.",
+  "text": "Yes. Try this cough syrup.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|How often should I take it?",
+  "text": "How often should I take it?",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "|Three times a day, after meals.",
+  "text": "Three times a day, after meals.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Do I need a prescription?",
+  "text": "Do I need a prescription?",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "|No, you don't.",
+  "text": "No, you don't.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_nadia|Excuse me. I'm buying this cough syrup. How often should I take it?",
+  "text": "Excuse me. I'm buying this cough syrup. How often should I take it?",
+  "who": "cl_nadia",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_nadia|Three times a day, after meals. Thank you. I hope I feel better soon!",
+  "text": "Three times a day, after meals. Thank you. I hope I feel better soon!",
+  "who": "cl_nadia",
+  "region": "clinic"
+ },
+ {
+  "key": "|You should take it three times a day, after meals.",
+  "text": "You should take it three times a day, after meals.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You should take it twice a day, before meals.",
+  "text": "You should take it twice a day, before meals.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You should to take it three times a day, after meals.",
+  "text": "You should to take it three times a day, after meals.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Mr. Sato cut his finger. He needs plasters. They are on the bottom shelf, next to the tissues. And tell him he should wash his finger first.",
+  "text": "Mr. Sato cut his finger. He needs plasters. They are on the bottom shelf, next to the tissues. And tell him he should wash his finger first.",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "|You have the plasters!",
+  "text": "You have the plasters!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_sato|Plasters! Thank you. I cut my finger in the garden this morning.",
+  "text": "Plasters! Thank you. I cut my finger in the garden this morning.",
+  "who": "cl_sato",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_sato|Should I put the plaster on now?",
+  "text": "Should I put the plaster on now?",
+  "who": "cl_sato",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_sato|Wash it first. Of course! Thank you.",
+  "text": "Wash it first. Of course! Thank you.",
+  "who": "cl_sato",
+  "region": "clinic"
+ },
+ {
+  "key": "|No, you should wash your finger first.",
+  "text": "No, you should wash your finger first.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Yes, you should. You shouldn't wash it.",
+  "text": "Yes, you should. You shouldn't wash it.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|No, you should to wash your finger first.",
+  "text": "No, you should to wash your finger first.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Thank you! You give good advice. You should be a pharmacist!",
+  "text": "Thank you! You give good advice. You should be a pharmacist!",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Two customers are waiting, and I'm on the phone. Can you help them? The labels can help you.",
+  "text": "Two customers are waiting, and I'm on the phone. Can you help them? The labels can help you.",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "|You have a cold. You should stay at home.",
+  "text": "You have a cold. You should stay at home.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You shouldn't take this medicine before meals.",
+  "text": "You shouldn't take this medicine before meals.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|How often should I use the eye drops? Every four hours.",
+  "text": "How often should I use the eye drops? Every four hours.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Should I go to the doctor? Yes, you should.",
+  "text": "Should I go to the doctor? Yes, you should.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You should drink a lot of water.",
+  "text": "You should drink a lot of water.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|He should stay in bed.",
+  "text": "He should stay in bed.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You shouldn't drive after this medicine.",
+  "text": "You shouldn't drive after this medicine.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|How often should I take it? Twice a day.",
+  "text": "How often should I take it? Twice a day.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|Hi, I'm Tamsin. I'm a paramedic. I drive the ambulance and help people after accidents.",
+  "text": "Hi, I'm Tamsin. I'm a paramedic. I drive the ambulance and help people after accidents.",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|In an emergency, you must stay calm and say what happened. Let's learn how.",
+  "text": "In an emergency, you must stay calm and say what happened. Let's learn how.",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|ambulance",
+  "text": "ambulance",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|paramedic",
+  "text": "paramedic",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|accident",
+  "text": "accident",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|stretcher",
+  "text": "stretcher",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|oxygen mask",
+  "text": "oxygen mask",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|emergency call",
+  "text": "emergency call",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|broken arm",
+  "text": "broken arm",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|cut",
+  "text": "cut",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|burn",
+  "text": "burn",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|fall over",
+  "text": "fall over",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|siren",
+  "text": "siren",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|wheelchair",
+  "text": "wheelchair",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|urgent",
+  "text": "urgent",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|address",
+  "text": "address",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|injured",
+  "text": "injured",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|breathe",
+  "text": "breathe",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|stay calm",
+  "text": "stay calm",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Call an ambulance!",
+  "text": "Call an ambulance!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|There's been an accident.",
+  "text": "There's been an accident.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|What's the address?",
+  "text": "What's the address?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You must stay calm.",
+  "text": "You must stay calm.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You mustn't move him.",
+  "text": "You mustn't move him.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I was walking home when I saw the accident.",
+  "text": "I was walking home when I saw the accident.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Is he breathing?",
+  "text": "Is he breathing?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|What happened?",
+  "text": "What happened?",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|A man fell off his bike.",
+  "text": "A man fell off his bike.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|What's the address?",
+  "text": "What's the address?",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|We're on Willow Road, next to the clinic.",
+  "text": "We're on Willow Road, next to the clinic.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|What were you doing?",
+  "text": "What were you doing?",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|I was crossing the road.",
+  "text": "I was crossing the road.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|The woman who called is waiting at the zebra crossing on Willow Road, next to the traffic lights. Find her and ask what happened.",
+  "text": "The woman who called is waiting at the zebra crossing on Willow Road, next to the traffic lights. Find her and ask what happened.",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_lola|Oh, thank goodness! I was walking to the bakery when I saw him. He was riding his bike very fast, and he fell.",
+  "text": "Oh, thank goodness! I was walking to the bakery when I saw him. He was riding his bike very fast, and he fell.",
+  "who": "cl_lola",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_lola|The ambulance office is calling me back. What must I tell them?",
+  "text": "The ambulance office is calling me back. What must I tell them?",
+  "who": "cl_lola",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_lola|Willow Road, next to the Green Cross Clinic. OK!",
+  "text": "Willow Road, next to the Green Cross Clinic. OK!",
+  "who": "cl_lola",
+  "region": "clinic"
+ },
+ {
+  "key": "|You must tell them the address. We are on Willow Road.",
+  "text": "You must tell them the address. We are on Willow Road.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You must tell them the address. We are on Station Road.",
+  "text": "You must tell them the address. We are on Station Road.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You must to tell them the address. We are on Willow Road.",
+  "text": "You must to tell them the address. We are on Willow Road.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|Please bring the first aid kit. It's on the bench next to the emergency door of the clinic. And you mustn't run on the road!",
+  "text": "Please bring the first aid kit. It's on the bench next to the emergency door of the clinic. And you mustn't run on the road!",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|You have the first aid kit!",
+  "text": "You have the first aid kit!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_otis|Thank you. My arm hurts a lot, but I can breathe and talk. I was going too fast.",
+  "text": "Thank you. My arm hurts a lot, but I can breathe and talk. I was going too fast.",
+  "who": "cl_otis",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|Good work. For my report: what was he doing when he fell?",
+  "text": "Good work. For my report: what was he doing when he fell?",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|Riding his bike, too fast. OK, the ambulance is going now!",
+  "text": "Riding his bike, too fast. OK, the ambulance is going now!",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|He was riding his bike when he fell.",
+  "text": "He was riding his bike when he fell.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|He was walking to the bakery when he fell.",
+  "text": "He was walking to the bakery when he fell.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|He were riding his bike when he fell.",
+  "text": "He were riding his bike when he fell.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|You stayed calm, and you helped. You must come and work with us!",
+  "text": "You stayed calm, and you helped. You must come and work with us!",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|We have an emergency call! A man fell off his bike outside. Please help me.",
+  "text": "We have an emergency call! A man fell off his bike outside. Please help me.",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "|You must tell them your address.",
+  "text": "You must tell them your address.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You mustn't give him food or water.",
+  "text": "You mustn't give him food or water.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|She was cooking when she burned her hand.",
+  "text": "She was cooking when she burned her hand.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|What were you doing when it happened? I was waiting for the bus.",
+  "text": "What were you doing when it happened? I was waiting for the bus.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|You mustn't move him. Wait for the ambulance.",
+  "text": "You mustn't move him. Wait for the ambulance.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|They were crossing the road when the car came.",
+  "text": "They were crossing the road when the car came.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Green Cross Clinic · 12 Willow Road",
+  "text": "Green Cross Clinic · 12 Willow Road",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|OPENING HOURS · Monday – Friday 8:00 – 18:00 · Saturday 9:00 – 12:00 · Sunday: closed",
+  "text": "OPENING HOURS · Monday – Friday 8:00 – 18:00 · Saturday 9:00 – 12:00 · Sunday: closed",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|DOCTORS THIS WEEK · Dr. Okafor: Mon, Wed, Fri mornings · Dr. Vogel: Tue, Thu afternoons · Dentist: Saturday morning",
+  "text": "DOCTORS THIS WEEK · Dr. Okafor: Mon, Wed, Fri mornings · Dr. Vogel: Tue, Thu afternoons · Dentist: Saturday morning",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|COUGH SYRUP · 10 ml three times a day · After meals · Not for children under 6",
+  "text": "COUGH SYRUP · 10 ml three times a day · After meals · Not for children under 6",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|EMERGENCY · Ambulances only · Keep clear",
+  "text": "EMERGENCY · Ambulances only · Keep clear",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|WAITING ROOM · Please wait here. We will call your name.",
+  "text": "WAITING ROOM · Please wait here. We will call your name.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Willow Road",
+  "text": "Willow Road",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|skeleton",
+  "text": "skeleton",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|fish tank",
+  "text": "fish tank",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|water cooler",
+  "text": "water cooler",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|examination bed",
+  "text": "examination bed",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|Hello, I'm Dr. Vogel. I'm the head doctor at the Green Cross Clinic.",
+  "text": "Hello, I'm Dr. Vogel. I'm the head doctor at the Green Cross Clinic.",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|Pass this test, and you can take the bus to Central Station.",
+  "text": "Pass this test, and you can take the bus to Central Station.",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_hugo|I've had a sore throat since Thursday.",
+  "text": "I've had a sore throat since Thursday.",
+  "who": "cl_hugo",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_daisy|Is the dentist available this week?",
+  "text": "Is the dentist available this week?",
+  "who": "cl_daisy",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_penny|Yes. She's working on Saturday morning.",
+  "text": "Yes. She's working on Saturday morning.",
+  "who": "cl_penny",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_farid|Take two tablets twice a day, before meals.",
+  "text": "Take two tablets twice a day, before meals.",
+  "who": "cl_farid",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_tamsin|What were you doing when you fell?",
+  "text": "What were you doing when you fell?",
+  "who": "cl_tamsin",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_marco|I was playing football in the park.",
+  "text": "I was playing football in the park.",
+  "who": "cl_marco",
+  "region": "clinic"
+ },
+ {
+  "key": "|OPENING HOURS. Monday – Friday 8:00 – 18:00. Saturday 9:00 – 12:00. Sunday Closed",
+  "text": "OPENING HOURS. Monday – Friday 8:00 – 18:00. Saturday 9:00 – 12:00. Sunday Closed",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|COUGH SYRUP. 10 ml three times a day. After meals. Not for children under 6",
+  "text": "COUGH SYRUP. 10 ml three times a day. After meals. Not for children under 6",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Twice a day.",
+  "text": "Twice a day.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I'm seeing the doctor.",
+  "text": "I'm seeing the doctor.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|What's wrong?",
+  "text": "What's wrong?",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "|I have a fever.",
+  "text": "I have a fever.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|Excellent! You passed. Next stop: Central Station!",
+  "text": "Excellent! You passed. Next stop: Central Station!",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|Good try! You shouldn't worry. Practise a little more and come back.",
+  "text": "Good try! You shouldn't worry. Practise a little more and come back.",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|Tell me about the last time you were ill. What was wrong? What did you do? What should people do when they have a cold?",
+  "text": "Tell me about the last time you were ill. What was wrong? What did you do? What should people do when they have a cold?",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_marco|I hurt my ankle when I was playing football. Next time I will be careful!",
+  "text": "I hurt my ankle when I was playing football. Next time I will be careful!",
+  "who": "cl_marco",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_hugo|I should drink more hot tea for my cough.",
+  "text": "I should drink more hot tea for my cough.",
+  "who": "cl_hugo",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_daisy|I'm seeing the dentist next month, too. I'm a bit scared!",
+  "text": "I'm seeing the dentist next month, too. I'm a bit scared!",
+  "who": "cl_daisy",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_nadia|My whole family has a cold this week.",
+  "text": "My whole family has a cold this week.",
+  "who": "cl_nadia",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_sato|I love my garden, but I must be more careful.",
+  "text": "I love my garden, but I must be more careful.",
+  "who": "cl_sato",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_lola|I always wait for the green light before I cross.",
+  "text": "I always wait for the green light before I cross.",
+  "who": "cl_lola",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_otis|From now on, I must wear a helmet and ride slowly.",
+  "text": "From now on, I must wear a helmet and ride slowly.",
+  "who": "cl_otis",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_mina|I'm a nurse. I do blood tests and give injections.",
+  "text": "I'm a nurse. I do blood tests and give injections.",
+  "who": "cl_mina",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_ray|Fresh air and flowers are good medicine, too!",
+  "text": "Fresh air and flowers are good medicine, too!",
+  "who": "cl_ray",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_sam|I drive the ambulance. When the siren is on, cars must stop!",
+  "text": "I drive the ambulance. When the siren is on, cars must stop!",
+  "who": "cl_sam",
+  "region": "clinic"
+ },
+ {
+  "key": "cl_vogel|Please learn the four topics at the clinic first. Then come back to the garden for the test.",
+  "text": "Please learn the four topics at the clinic first. Then come back to the garden for the test.",
+  "who": "cl_vogel",
+  "region": "clinic"
+ },
+ {
+  "key": "|Welcome to the Green Cross Clinic!",
+  "text": "Welcome to the Green Cross Clinic!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|appointment cards",
+  "text": "appointment cards",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|plasters",
+  "text": "plasters",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|stethoscope",
+  "text": "stethoscope",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|eye chart",
+  "text": "eye chart",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|first aid kit",
+  "text": "first aid kit",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|clinic",
+  "text": "clinic",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|garden",
+  "text": "garden",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the garden.",
+  "text": "The bus leaves after you pass the test at the garden.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|sliding door",
+  "text": "sliding door",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The sliding door opens when you walk to it.",
+  "text": "The sliding door opens when you walk to it.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|ramp",
+  "text": "ramp",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|People in wheelchairs can use the ramp.",
+  "text": "People in wheelchairs can use the ramp.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|handrail",
+  "text": "handrail",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Hold the handrail on the stairs.",
+  "text": "Hold the handrail on the stairs.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|pergola",
+  "text": "pergola",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Let’s sit under the pergola. It is cool there.",
+  "text": "Let’s sit under the pergola. It is cool there.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|bird bath",
+  "text": "bird bath",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|A little bird is drinking from the bird bath.",
+  "text": "A little bird is drinking from the bird bath.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|watering can",
+  "text": "watering can",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Fill the watering can with water.",
+  "text": "Fill the watering can with water.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|sprinkler",
+  "text": "sprinkler",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The sprinkler waters the grass.",
+  "text": "The sprinkler waters the grass.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|lawn mower",
+  "text": "lawn mower",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The lawn mower is very loud.",
+  "text": "The lawn mower is very loud.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|flower bed",
+  "text": "flower bed",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|There are red and yellow flowers in the flower bed.",
+  "text": "There are red and yellow flowers in the flower bed.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|speed bump",
+  "text": "speed bump",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Slow down. There is a speed bump.",
+  "text": "Slow down. There is a speed bump.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|solar panels",
+  "text": "solar panels",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The solar panels on the roof make electricity.",
+  "text": "The solar panels on the roof make electricity.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|zebra crossing",
+  "text": "zebra crossing",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Cross the road at the zebra crossing.",
+  "text": "Cross the road at the zebra crossing.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|car",
+  "text": "car",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|The blue car is fast.",
+  "text": "The blue car is fast.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|plant",
+  "text": "plant",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Water the plant, please.",
+  "text": "Water the plant, please.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|trash can",
+  "text": "trash can",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "|Put it in the trash can, please.",
+  "text": "Put it in the trash can, please.",
+  "who": "",
+  "region": "clinic"
+ },
+ {
+  "key": "st_nadia|Hello! I'm Nadia. I sell tickets here at Central Station.",
+  "text": "Hello! I'm Nadia. I sell tickets here at Central Station.",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|To buy a ticket, you say where you want to go and what kind of ticket you need. Let me teach you.",
+  "text": "To buy a ticket, you say where you want to go and what kind of ticket you need. Let me teach you.",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "|ticket office",
+  "text": "ticket office",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|ticket machine",
+  "text": "ticket machine",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|single ticket",
+  "text": "single ticket",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|day return",
+  "text": "day return",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|first class",
+  "text": "first class",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|standard class",
+  "text": "standard class",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|railcard",
+  "text": "railcard",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|seat reservation",
+  "text": "seat reservation",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|ticket barrier",
+  "text": "ticket barrier",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|ticket inspector",
+  "text": "ticket inspector",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|queue",
+  "text": "queue",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|card reader",
+  "text": "card reader",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|fare",
+  "text": "fare",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|off-peak",
+  "text": "off-peak",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|peak time",
+  "text": "peak time",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|discount",
+  "text": "discount",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|refund",
+  "text": "refund",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|valid",
+  "text": "valid",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like a single to Riverton, please.",
+  "text": "I'd like a single to Riverton, please.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Could I have a day return to Lakeside?",
+  "text": "Could I have a day return to Lakeside?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|How much is the fare?",
+  "text": "How much is the fare?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Could I pay by card?",
+  "text": "Could I pay by card?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The next train is at fourteen twenty.",
+  "text": "The next train is at fourteen twenty.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Would you like a seat reservation?",
+  "text": "Would you like a seat reservation?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|Where would you like to go?",
+  "text": "Where would you like to go?",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|Could I pay by card?",
+  "text": "Could I pay by card?",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "|Yes, of course. Please use the card reader.",
+  "text": "Yes, of course. Please use the card reader.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|What time is the next train?",
+  "text": "What time is the next train?",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "|It's at fourteen twenty.",
+  "text": "It's at fourteen twenty.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_lena|Hello! I want to go to Riverton and come back today. Which ticket do I need? How much is it?",
+  "text": "Hello! I want to go to Riverton and come back today. Which ticket do I need? How much is it?",
+  "who": "st_lena",
+  "region": "station"
+ },
+ {
+  "key": "st_lena|A day return to Riverton, twenty dollars. I'd like that one. Thank you!",
+  "text": "A day return to Riverton, twenty dollars. I'd like that one. Thank you!",
+  "who": "st_lena",
+  "region": "station"
+ },
+ {
+  "key": "|You need a day return. It's twenty dollars.",
+  "text": "You need a day return. It's twenty dollars.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|You need a single ticket. It's twelve dollars.",
+  "text": "You need a single ticket. It's twelve dollars.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|You need a day return. It's fourteen dollars.",
+  "text": "You need a day return. It's fourteen dollars.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|Oh dear. Hugo left his railcard here. I think it is on the last ticket machine, next to the coffee cart. Can you get it?",
+  "text": "Oh dear. Hugo left his railcard here. I think it is on the last ticket machine, next to the coffee cart. Can you get it?",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "|You have Hugo's railcard!",
+  "text": "You have Hugo's railcard!",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_hugo|My railcard! Thank you. With this card my ticket is cheaper.",
+  "text": "My railcard! Thank you. With this card my ticket is cheaper.",
+  "who": "st_hugo",
+  "region": "station"
+ },
+ {
+  "key": "st_hugo|My English is not very good. I want a single to Bayview. What do I say to Nadia?",
+  "text": "My English is not very good. I want a single to Bayview. What do I say to Nadia?",
+  "who": "st_hugo",
+  "region": "station"
+ },
+ {
+  "key": "st_hugo|Could I have a single to Bayview, please? Great, I can say that!",
+  "text": "Could I have a single to Bayview, please? Great, I can say that!",
+  "who": "st_hugo",
+  "region": "station"
+ },
+ {
+  "key": "|Could I have a single to Bayview, please?",
+  "text": "Could I have a single to Bayview, please?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Could I has a single to Bayview, please?",
+  "text": "Could I has a single to Bayview, please?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like buy a single to Bayview, please.",
+  "text": "I'd like buy a single to Bayview, please.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|Thank you! The queue is short now. Would you like a job here?",
+  "text": "Thank you! The queue is short now. Would you like a job here?",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|There's a long queue today! Can you help my passengers? Read the fares board on the wall first.",
+  "text": "There's a long queue today! Can you help my passengers? Read the fares board on the wall first.",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like a first class ticket to Bayview, please.",
+  "text": "I'd like a first class ticket to Bayview, please.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like to reserve a seat.",
+  "text": "I'd like to reserve a seat.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Could I have a refund? I missed my train.",
+  "text": "Could I have a refund? I missed my train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The last train leaves at twenty-three ten.",
+  "text": "The last train leaves at twenty-three ten.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like a day return to Lakeside, please.",
+  "text": "I'd like a day return to Lakeside, please.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like to buy a ticket to Bayview.",
+  "text": "I'd like to buy a ticket to Bayview.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The train at 16:45 leaves in the afternoon.",
+  "text": "The train at 16:45 leaves in the afternoon.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Good afternoon! I'm Frank. I look after the platforms here. Trains come and go all day.",
+  "text": "Good afternoon! I'm Frank. I look after the platforms here. Trains come and go all day.",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Every train has a time and a platform. Learn these words, and the departure board is easy!",
+  "text": "Every train has a time and a platform. Learn these words, and the departure board is easy!",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "|platform",
+  "text": "platform",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|railway track",
+  "text": "railway track",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|carriage",
+  "text": "carriage",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|train driver",
+  "text": "train driver",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|station clock",
+  "text": "station clock",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|waiting room",
+  "text": "waiting room",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|footbridge",
+  "text": "footbridge",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|luggage rack",
+  "text": "luggage rack",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|high-speed train",
+  "text": "high-speed train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|steam train",
+  "text": "steam train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|railway signal",
+  "text": "railway signal",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|buffet car",
+  "text": "buffet car",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|depart",
+  "text": "depart",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|arrive",
+  "text": "arrive",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|change trains",
+  "text": "change trains",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|direct",
+  "text": "direct",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|journey",
+  "text": "journey",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|connection",
+  "text": "connection",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|every hour",
+  "text": "every hour",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The train departs at fourteen twenty.",
+  "text": "The train departs at fourteen twenty.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|What time does it arrive?",
+  "text": "What time does it arrive?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Does this train stop at Elm Junction?",
+  "text": "Does this train stop at Elm Junction?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|You change trains at Elm Junction.",
+  "text": "You change trains at Elm Junction.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Is it a direct train?",
+  "text": "Is it a direct train?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The journey takes two hours.",
+  "text": "The journey takes two hours.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|What time does the train to Riverton leave?",
+  "text": "What time does the train to Riverton leave?",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "|It leaves at fourteen twenty.",
+  "text": "It leaves at fourteen twenty.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Which platform does it leave from?",
+  "text": "Which platform does it leave from?",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "|Platform two.",
+  "text": "Platform two.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Is it a direct train?",
+  "text": "Is it a direct train?",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "|No, it isn't. You change trains at Elm Junction.",
+  "text": "No, it isn't. You change trains at Elm Junction.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|A student called Dev wants the train to Lakeside, but he's on the wrong platform. He's sitting on a bench on platform one.",
+  "text": "A student called Dev wants the train to Lakeside, but he's on the wrong platform. He's sitting on a bench on platform one.",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "st_dev|Hi! I am waiting for the Lakeside train, but nobody is here. Can you help me?",
+  "text": "Hi! I am waiting for the Lakeside train, but nobody is here. Can you help me?",
+  "who": "st_dev",
+  "region": "station"
+ },
+ {
+  "key": "st_dev|When does the Lakeside train leave, and from which platform?",
+  "text": "When does the Lakeside train leave, and from which platform?",
+  "who": "st_dev",
+  "region": "station"
+ },
+ {
+  "key": "st_dev|Platform four! I am on the wrong platform. Thanks!",
+  "text": "Platform four! I am on the wrong platform. Thanks!",
+  "who": "st_dev",
+  "region": "station"
+ },
+ {
+  "key": "|It leaves at fourteen thirty-five from platform four.",
+  "text": "It leaves at fourteen thirty-five from platform four.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|It leaves at fourteen twenty from platform two.",
+  "text": "It leaves at fourteen twenty from platform two.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|It leave at fourteen thirty-five from platform four.",
+  "text": "It leave at fourteen thirty-five from platform four.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_dev|One more question. Is it a direct train?",
+  "text": "One more question. Is it a direct train?",
+  "who": "st_dev",
+  "region": "station"
+ },
+ {
+  "key": "st_dev|Change at Elm Junction. OK, I will remember that.",
+  "text": "Change at Elm Junction. OK, I will remember that.",
+  "who": "st_dev",
+  "region": "station"
+ },
+ {
+  "key": "|Yes, it is. It goes direct to Lakeside.",
+  "text": "Yes, it is. It goes direct to Lakeside.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|No, it isn't. You changes trains at Elm Junction.",
+  "text": "No, it isn't. You changes trains at Elm Junction.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Please tell Kenji that his train departs in five minutes. He drives the Riverton train on platform two. He is standing next to the engine, at the front of the train.",
+  "text": "Please tell Kenji that his train departs in five minutes. He drives the Riverton train on platform two. He is standing next to the engine, at the front of the train.",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "st_kenji|Five minutes? Thank you! The train departs at fourteen twenty, and I am never late.",
+  "text": "Five minutes? Thank you! The train departs at fourteen twenty, and I am never late.",
+  "who": "st_kenji",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Well done! You read the board like a real railway worker.",
+  "text": "Well done! You read the board like a real railway worker.",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|Some passengers cannot read the departure board. Look at it carefully, then help them, please.",
+  "text": "Some passengers cannot read the departure board. Look at it carefully, then help them, please.",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "|The Bayview train leaves from platform three.",
+  "text": "The Bayview train leaves from platform three.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|What time does the train arrive in Lakeside? At sixteen ten.",
+  "text": "What time does the train arrive in Lakeside? At sixteen ten.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|This train doesn't stop at Riverton.",
+  "text": "This train doesn't stop at Riverton.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Trains to Pine Mountain leave every hour.",
+  "text": "Trains to Pine Mountain leave every hour.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The train to Riverton leaves at fourteen twenty.",
+  "text": "The train to Riverton leaves at fourteen twenty.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|What time does the train arrive?",
+  "text": "What time does the train arrive?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Does this train stop at Lakeside? Yes, it does.",
+  "text": "Does this train stop at Lakeside? Yes, it does.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The Bayview train doesn't stop at Elm Junction.",
+  "text": "The Bayview train doesn't stop at Elm Junction.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|Hi there! I'm Mei, a tour guide. Welcome to Clock Square, the heart of the old town!",
+  "text": "Hi there! I'm Mei, a tour guide. Welcome to Clock Square, the heart of the old town!",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|Visitors always ask me: what is the oldest, the tallest, the most famous? Let me teach you how to answer.",
+  "text": "Visitors always ask me: what is the oldest, the tallest, the most famous? Let me teach you how to answer.",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "|canal",
+  "text": "canal",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|canal boat",
+  "text": "canal boat",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|castle",
+  "text": "castle",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|monument",
+  "text": "monument",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|guidebook",
+  "text": "guidebook",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|open-top bus",
+  "text": "open-top bus",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|street performer",
+  "text": "street performer",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|tourist information",
+  "text": "tourist information",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|viewpoint",
+  "text": "viewpoint",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|city wall",
+  "text": "city wall",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|art gallery",
+  "text": "art gallery",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|clock face",
+  "text": "clock face",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|famous",
+  "text": "famous",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|old town",
+  "text": "old town",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|popular",
+  "text": "popular",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|crowded",
+  "text": "crowded",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|sights",
+  "text": "sights",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|entrance fee",
+  "text": "entrance fee",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|opening hours",
+  "text": "opening hours",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|What is the most famous place in the city?",
+  "text": "What is the most famous place in the city?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The clock tower is the tallest building in the old town.",
+  "text": "The clock tower is the tallest building in the old town.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|This is the oldest bridge in Maple Bay.",
+  "text": "This is the oldest bridge in Maple Bay.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Where is the tourist information point?",
+  "text": "Where is the tourist information point?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Could you take a photo of us, please?",
+  "text": "Could you take a photo of us, please?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Is it far from here? No, it's a five-minute walk.",
+  "text": "Is it far from here? No, it's a five-minute walk.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|What is the tallest building in the old town?",
+  "text": "What is the tallest building in the old town?",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "|The clock tower.",
+  "text": "The clock tower.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|What is the most popular tour?",
+  "text": "What is the most popular tour?",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "|The canal boat tour.",
+  "text": "The canal boat tour.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|Is it far from here?",
+  "text": "Is it far from here?",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "|No, it's a five-minute walk.",
+  "text": "No, it's a five-minute walk.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|Excuse me, young person. Which is the tallest building in the old town?",
+  "text": "Excuse me, young person. Which is the tallest building in the old town?",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|The clock tower! Of course. I want a photo of it. Oh no… where is my camera?",
+  "text": "The clock tower! Of course. I want a photo of it. Oh no… where is my camera?",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "|The clock tower is the tallest building.",
+  "text": "The clock tower is the tallest building.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Kingfisher Bridge is the tallest building.",
+  "text": "Kingfisher Bridge is the tallest building.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The clock tower is the most tall building.",
+  "text": "The clock tower is the most tall building.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|Hugo saw a camera on a bench next to the canal. The bench is at the end of the old bridge. Can you get it?",
+  "text": "Hugo saw a camera on a bench next to the canal. The bench is at the end of the old bridge. Can you get it?",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "|You found Greta's camera!",
+  "text": "You found Greta's camera!",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|My camera! Thank you, dear. My photos of the castle are in it.",
+  "text": "My camera! Thank you, dear. My photos of the castle are in it.",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|Now, what is the oldest place here? I want a photo of that too.",
+  "text": "Now, what is the oldest place here? I want a photo of that too.",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|Seventeen oh two! That is very old. Thank you for your help.",
+  "text": "Seventeen oh two! That is very old. Thank you for your help.",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "|Kingfisher Bridge is the oldest. It's from 1702.",
+  "text": "Kingfisher Bridge is the oldest. It's from 1702.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The clock tower is the oldest. It's from 1702.",
+  "text": "The clock tower is the oldest. It's from 1702.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Kingfisher Bridge is the older. It's from 1702.",
+  "text": "Kingfisher Bridge is the older. It's from 1702.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|You're the best helper in Clock Square! Maybe you can be a tour guide too.",
+  "text": "You're the best helper in Clock Square! Maybe you can be a tour guide too.",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|So many visitors today! Can you help me? The city sights board next to my kiosk has all the answers.",
+  "text": "So many visitors today! Can you help me? The city sights board next to my kiosk has all the answers.",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "|Saturday is the busiest day at the station.",
+  "text": "Saturday is the busiest day at the station.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The canal boat tour is the most popular tour.",
+  "text": "The canal boat tour is the most popular tour.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|What is the best time to visit? In the morning.",
+  "text": "What is the best time to visit? In the morning.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Kingfisher Bridge is the oldest bridge in Maple Bay.",
+  "text": "Kingfisher Bridge is the oldest bridge in Maple Bay.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|This is the most famous place in the city.",
+  "text": "This is the most famous place in the city.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The canal boat tour is the best tour in the city.",
+  "text": "The canal boat tour is the best tour in the city.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|Hello there. I'm Walt. I drove this old steam train for forty years. Now I sit here and tell stories!",
+  "text": "Hello there. I'm Walt. I drove this old steam train for forty years. Now I sit here and tell stories!",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|A good story goes in order: first, then, after that, finally. And you have to use the past.",
+  "text": "A good story goes in order: first, then, after that, finally. And you have to use the past.",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "|wake up late",
+  "text": "wake up late",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|run for the train",
+  "text": "run for the train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|miss the train",
+  "text": "miss the train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|get on the train",
+  "text": "get on the train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|get off the train",
+  "text": "get off the train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|fall asleep",
+  "text": "fall asleep",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|spill my coffee",
+  "text": "spill my coffee",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|meet an old friend",
+  "text": "meet an old friend",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|take the wrong train",
+  "text": "take the wrong train",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|forget my umbrella",
+  "text": "forget my umbrella",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|wave goodbye",
+  "text": "wave goodbye",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|look out of the window",
+  "text": "look out of the window",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|first",
+  "text": "first",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|then",
+  "text": "then",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|after that",
+  "text": "after that",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|finally",
+  "text": "finally",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|ago",
+  "text": "ago",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|last week",
+  "text": "last week",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|the day before yesterday",
+  "text": "the day before yesterday",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|First, I woke up late.",
+  "text": "First, I woke up late.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Then I ran to the station.",
+  "text": "Then I ran to the station.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|After that, I missed my train.",
+  "text": "After that, I missed my train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Finally, I got on the next train.",
+  "text": "Finally, I got on the next train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|What happened next?",
+  "text": "What happened next?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I visited Riverton three days ago.",
+  "text": "I visited Riverton three days ago.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|What happened yesterday?",
+  "text": "What happened yesterday?",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "|I woke up late and missed my train.",
+  "text": "I woke up late and missed my train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|What happened next?",
+  "text": "What happened next?",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "|Then I got on the next train.",
+  "text": "Then I got on the next train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|When did you go to Riverton?",
+  "text": "When did you go to Riverton?",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "|I went there three days ago.",
+  "text": "I went there three days ago.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|That young man, Yusuf, looks very sad today. He is sitting in the waiting room. Go and ask him what happened.",
+  "text": "That young man, Yusuf, looks very sad today. He is sitting in the waiting room. Go and ask him what happened.",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|What a terrible morning! First, I woke up late. Then I ran to the station. But I missed my train! After that, I fell asleep here.",
+  "text": "What a terrible morning! First, I woke up late. Then I ran to the station. But I missed my train! After that, I fell asleep here.",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|I am so tired, I forget my own story. What did I do first?",
+  "text": "I am so tired, I forget my own story. What did I do first?",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|Yes, I woke up late. My alarm clock did not ring.",
+  "text": "Yes, I woke up late. My alarm clock did not ring.",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "|First, you woke up late.",
+  "text": "First, you woke up late.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|First, you missed your train.",
+  "text": "First, you missed your train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|First, you wake up late.",
+  "text": "First, you wake up late.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|And now I can't find my ticket! Before I came here, I sat on the bench next to the old steam train. Maybe it is there.",
+  "text": "And now I can't find my ticket! Before I came here, I sat on the bench next to the old steam train. Maybe it is there.",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "|You found Yusuf's ticket!",
+  "text": "You found Yusuf's ticket!",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|My ticket! It is valid all day, so I can take the next train. Thank you!",
+  "text": "My ticket! It is valid all day, so I can take the next train. Thank you!",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|So, what is Yusuf's story? What happened after he missed the train?",
+  "text": "So, what is Yusuf's story? What happened after he missed the train?",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|He fell asleep! Ha ha. That happened to me once, too.",
+  "text": "He fell asleep! Ha ha. That happened to me once, too.",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "|After that, he fell asleep in the waiting room.",
+  "text": "After that, he fell asleep in the waiting room.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|After that, he falled asleep in the waiting room.",
+  "text": "After that, he falled asleep in the waiting room.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|After that, he woke up late.",
+  "text": "After that, he woke up late.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|What a story! First you listened, then you helped, and finally you told it well. Thank you.",
+  "text": "What a story! First you listened, then you helped, and finally you told it well. Thank you.",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "st_walt|I love a good story. Go and find one for me, then come back and tell it. In the right order, please!",
+  "text": "I love a good story. Go and find one for me, then come back and tell it. In the right order, please!",
+  "who": "st_walt",
+  "region": "station"
+ },
+ {
+  "key": "|First, I bought a ticket. Then I went to platform two.",
+  "text": "First, I bought a ticket. Then I went to platform two.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|After that, I fell asleep on the train.",
+  "text": "After that, I fell asleep on the train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Finally, I arrived in Lakeside at nine o’clock.",
+  "text": "Finally, I arrived in Lakeside at nine o’clock.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I met an old friend at the station last week.",
+  "text": "I met an old friend at the station last week.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I missed my train three days ago.",
+  "text": "I missed my train three days ago.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Maple Bay Central Station",
+  "text": "Maple Bay Central Station",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|FARES · Riverton: single $12, day return $20 · Lakeside: single $8, day return $14",
+  "text": "FARES · Riverton: single $12, day return $20 · Lakeside: single $8, day return $14",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|DEPARTURES · 14:20 Riverton, platform 2, direct · 14:35 Lakeside, platform 4, change at Elm Junction · 15:05 Pine Mountain, platform 1, direct · 15:40 Bayview, platform 3, direct",
+  "text": "DEPARTURES · 14:20 Riverton, platform 2, direct · 14:35 Lakeside, platform 4, change at Elm Junction · 15:05 Pine Mountain, platform 1, direct · 15:40 Bayview, platform 3, direct",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Platforms 1–4 · Please stand behind the yellow line",
+  "text": "Platforms 1–4 · Please stand behind the yellow line",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Tourist Information · Maps and tours · Open 9:00–17:00",
+  "text": "Tourist Information · Maps and tours · Open 9:00–17:00",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|CITY SIGHTS · Old Clock Tower: 64 m, the tallest building in the old town · Kingfisher Bridge: 1702, the oldest place · Canal boat tour: the most popular tour",
+  "text": "CITY SIGHTS · Old Clock Tower: 64 m, the tallest building in the old town · Kingfisher Bridge: 1702, the oldest place · Canal boat tour: the most popular tour",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Old Clock Tower · Built in 1820 · 64 metres tall",
+  "text": "Old Clock Tower · Built in 1820 · 64 metres tall",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Kingfisher Bridge · Built in 1702",
+  "text": "Kingfisher Bridge · Built in 1702",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|Good afternoon. I'm Mrs. Okafor, the station master. Every train here leaves on time, because of me!",
+  "text": "Good afternoon. I'm Mrs. Okafor, the station master. Every train here leaves on time, because of me!",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|Pass this test, and you can take the bus to the Office Tower.",
+  "text": "Pass this test, and you can take the bus to the Office Tower.",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "st_frank|The train to Pine Mountain leaves at fifteen oh five from platform one.",
+  "text": "The train to Pine Mountain leaves at fifteen oh five from platform one.",
+  "who": "st_frank",
+  "region": "station"
+ },
+ {
+  "key": "st_lena|Could I have a single to Lakeside, please?",
+  "text": "Could I have a single to Lakeside, please?",
+  "who": "st_lena",
+  "region": "station"
+ },
+ {
+  "key": "st_nadia|Of course. That's eight dollars.",
+  "text": "Of course. That's eight dollars.",
+  "who": "st_nadia",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|What is the oldest place in the city?",
+  "text": "What is the oldest place in the city?",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "st_mei|Kingfisher Bridge. It's from seventeen oh two.",
+  "text": "Kingfisher Bridge. It's from seventeen oh two.",
+  "who": "st_mei",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|First, I bought a coffee. Then I got on the train. Finally, I fell asleep.",
+  "text": "First, I bought a coffee. Then I got on the train. Finally, I fell asleep.",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "|DEPARTURES. 14:20 Riverton Platform 2 Direct. 14:35 Lakeside Platform 4 Change at Elm Junction. 15:05 Pine Mountain Platform 1 Direct",
+  "text": "DEPARTURES. 14:20 Riverton Platform 2 Direct. 14:35 Lakeside Platform 4 Change at Elm Junction. 15:05 Pine Mountain Platform 1 Direct",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|FARES. Riverton: single $12 · day return $20. Lakeside: single $8 · day return $14",
+  "text": "FARES. Riverton: single $12 · day return $20. Lakeside: single $8 · day return $14",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Of course. It leaves from platform three.",
+  "text": "Of course. It leaves from platform three.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Yes, I did.",
+  "text": "Yes, I did.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|It's the tallest building.",
+  "text": "It's the tallest building.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I'd like a day return to Riverton, please.",
+  "text": "I'd like a day return to Riverton, please.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|What happened yesterday?",
+  "text": "What happened yesterday?",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "|I missed the train.",
+  "text": "I missed the train.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|Excellent! You passed. Next stop: the Office Tower!",
+  "text": "Excellent! You passed. Next stop: the Office Tower!",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|Good try! The next train is never far away. Practice a little more and come back.",
+  "text": "Good try! The next train is never far away. Practice a little more and come back.",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|Tell me about a train journey you took. Where did you go? What happened first, and then?",
+  "text": "Tell me about a train journey you took. Where did you go? What happened first, and then?",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "st_lena|My baby loves trains. She always looks out of the window.",
+  "text": "My baby loves trains. She always looks out of the window.",
+  "who": "st_lena",
+  "region": "station"
+ },
+ {
+  "key": "st_hugo|I travelled here from Brazil. Maple Bay is the most beautiful town on my trip!",
+  "text": "I travelled here from Brazil. Maple Bay is the most beautiful town on my trip!",
+  "who": "st_hugo",
+  "region": "station"
+ },
+ {
+  "key": "st_dev|My university is in Lakeside. I go home every weekend.",
+  "text": "My university is in Lakeside. I go home every weekend.",
+  "who": "st_dev",
+  "region": "station"
+ },
+ {
+  "key": "st_greta|I came here by train the day before yesterday. I love this old town.",
+  "text": "I came here by train the day before yesterday. I love this old town.",
+  "who": "st_greta",
+  "region": "station"
+ },
+ {
+  "key": "st_yusuf|Next time I will put two alarm clocks next to my bed!",
+  "text": "Next time I will put two alarm clocks next to my bed!",
+  "who": "st_yusuf",
+  "region": "station"
+ },
+ {
+  "key": "st_kenji|I drive the train to Riverton four times a day.",
+  "text": "I drive the train to Riverton four times a day.",
+  "who": "st_kenji",
+  "region": "station"
+ },
+ {
+  "key": "st_cass|Would you like a coffee for your journey?",
+  "text": "Would you like a coffee for your journey?",
+  "who": "st_cass",
+  "region": "station"
+ },
+ {
+  "key": "st_pablo|I play my guitar here every day. Clock Square is the best place for music!",
+  "text": "I play my guitar here every day. Clock Square is the best place for music!",
+  "who": "st_pablo",
+  "region": "station"
+ },
+ {
+  "key": "st_flora|Flowers for your trip? The yellow ones are the cheapest today.",
+  "text": "Flowers for your trip? The yellow ones are the cheapest today.",
+  "who": "st_flora",
+  "region": "station"
+ },
+ {
+  "key": "st_okafor|Please learn the four topics at the station first. Then come back to my office for the test.",
+  "text": "Please learn the four topics at the station first. Then come back to my office for the test.",
+  "who": "st_okafor",
+  "region": "station"
+ },
+ {
+  "key": "|Welcome to Central Station!",
+  "text": "Welcome to Central Station!",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|camera",
+  "text": "camera",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|ticket",
+  "text": "ticket",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|station master",
+  "text": "station master",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|city square",
+  "text": "city square",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the station master's office.",
+  "text": "The bus leaves after you pass the test at the station master's office.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|taxi rank",
+  "text": "taxi rank",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The taxi rank is in front of the station.",
+  "text": "The taxi rank is in front of the station.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|bike rack",
+  "text": "bike rack",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Leave your bike in the bike rack.",
+  "text": "Leave your bike in the bike rack.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|glass roof",
+  "text": "glass roof",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The station has a big glass roof.",
+  "text": "The station has a big glass roof.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|coffee cart",
+  "text": "coffee cart",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|I bought a coffee at the coffee cart.",
+  "text": "I bought a coffee at the coffee cart.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|luggage lockers",
+  "text": "luggage lockers",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Put your bag in the luggage lockers.",
+  "text": "Put your bag in the luggage lockers.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|buffer stop",
+  "text": "buffer stop",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The train stops before the buffer stop.",
+  "text": "The train stops before the buffer stop.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|cobblestones",
+  "text": "cobblestones",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The old square has cobblestones.",
+  "text": "The old square has cobblestones.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|pigeon",
+  "text": "pigeon",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The pigeons eat bread in the square.",
+  "text": "The pigeons eat bread in the square.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|flower stall",
+  "text": "flower stall",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The flower stall sells roses and tulips.",
+  "text": "The flower stall sells roses and tulips.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|umbrella",
+  "text": "umbrella",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Take an umbrella. It is rainy.",
+  "text": "Take an umbrella. It is rainy.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|clock tower",
+  "text": "clock tower",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The clock tower is very old.",
+  "text": "The clock tower is very old.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|weather vane",
+  "text": "weather vane",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|The weather vane is on top of the tower.",
+  "text": "The weather vane is on top of the tower.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|archway",
+  "text": "archway",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Walk through the old archway.",
+  "text": "Walk through the old archway.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|drinking fountain",
+  "text": "drinking fountain",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|You can get water at the drinking fountain.",
+  "text": "You can get water at the drinking fountain.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|bridge",
+  "text": "bridge",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Walk over the bridge.",
+  "text": "Walk over the bridge.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|swan",
+  "text": "swan",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "|Two swans are swimming on the canal.",
+  "text": "Two swans are swimming on the canal.",
+  "who": "",
+  "region": "station"
+ },
+ {
+  "key": "of_dana|Hi! I'm Dana. I'm the team leader here at Bay Design. Every day I work with six people.",
+  "text": "Hi! I'm Dana. I'm the team leader here at Bay Design. Every day I work with six people.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|Look, everybody is working right now. Let me teach you the words for an office.",
+  "text": "Look, everybody is working right now. Let me teach you the words for an office.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "|colleague",
+  "text": "colleague",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|keyboard",
+  "text": "keyboard",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|monitor",
+  "text": "monitor",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|office chair",
+  "text": "office chair",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|stapler",
+  "text": "stapler",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|folder",
+  "text": "folder",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|filing cabinet",
+  "text": "filing cabinet",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|sticky notes",
+  "text": "sticky notes",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|ID badge",
+  "text": "ID badge",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|report",
+  "text": "report",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|deadline",
+  "text": "deadline",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|lunch break",
+  "text": "lunch break",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|meeting",
+  "text": "meeting",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|employee",
+  "text": "employee",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|manager",
+  "text": "manager",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|intern",
+  "text": "intern",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|task",
+  "text": "task",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|busy",
+  "text": "busy",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|overtime",
+  "text": "overtime",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|full-time",
+  "text": "full-time",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I work in the design team.",
+  "text": "I work in the design team.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|What are you working on?",
+  "text": "What are you working on?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'm writing a report at the moment.",
+  "text": "I'm writing a report at the moment.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|She usually starts work at nine.",
+  "text": "She usually starts work at nine.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The deadline is on Friday.",
+  "text": "The deadline is on Friday.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'm busy right now. Can we talk later?",
+  "text": "I'm busy right now. Can we talk later?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|What are you working on today?",
+  "text": "What are you working on today?",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "|I'm writing a report.",
+  "text": "I'm writing a report.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|What time do you usually start work?",
+  "text": "What time do you usually start work?",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "|I usually start at nine.",
+  "text": "I usually start at nine.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|Are you busy right now?",
+  "text": "Are you busy right now?",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, I am. The deadline is today.",
+  "text": "Yes, I am. The deadline is today.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|The new intern is Minh. He's standing at the desk next to the window, near the big plant.",
+  "text": "The new intern is Minh. He's standing at the desk next to the window, near the big plant.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|Hi! I'm Minh, the new intern. Everybody is so busy here!",
+  "text": "Hi! I'm Minh, the new intern. Everybody is so busy here!",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|I have a question for Kenji. What is he doing right now?",
+  "text": "I have a question for Kenji. What is he doing right now?",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|He's on the phone. OK, I'll ask him later.",
+  "text": "He's on the phone. OK, I'll ask him later.",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "|He's talking on the phone.",
+  "text": "He's talking on the phone.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|He talks on the phone right now.",
+  "text": "He talks on the phone right now.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|He's eating his lunch.",
+  "text": "He's eating his lunch.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|Oh, Minh needs his ID badge. It's on top of the grey filing cabinet next to my desk.",
+  "text": "Oh, Minh needs his ID badge. It's on top of the grey filing cabinet next to my desk.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "|You have Minh's ID badge!",
+  "text": "You have Minh's ID badge!",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|My badge! Thank you. Now I can open the doors.",
+  "text": "My badge! Thank you. Now I can open the doors.",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|One more question. What time do we usually have lunch here?",
+  "text": "One more question. What time do we usually have lunch here?",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|Half past twelve. Great, I always get hungry at twelve!",
+  "text": "Half past twelve. Great, I always get hungry at twelve!",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "|We usually have lunch at half past twelve.",
+  "text": "We usually have lunch at half past twelve.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|We usually have lunch at half past one.",
+  "text": "We usually have lunch at half past one.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|We are usually having lunch at half past twelve.",
+  "text": "We are usually having lunch at half past twelve.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|Thank you! You work like a real member of our team.",
+  "text": "Thank you! You work like a real member of our team.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|We have a new intern today, and I'm very busy. Can you help him? Read our team board first.",
+  "text": "We have a new intern today, and I'm very busy. Can you help him? Read our team board first.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "|Kenji usually works in the sales team.",
+  "text": "Kenji usually works in the sales team.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Look! He's talking on the phone now.",
+  "text": "Look! He's talking on the phone now.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|We have a team meeting every Monday.",
+  "text": "We have a team meeting every Monday.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'm not working today. I'm on holiday.",
+  "text": "I'm not working today. I'm on holiday.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Dana usually starts work at nine.",
+  "text": "Dana usually starts work at nine.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Look! Kenji is talking on the phone.",
+  "text": "Look! Kenji is talking on the phone.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I am writing a report at the moment.",
+  "text": "I am writing a report at the moment.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Do you work on Saturdays? No, I don’t.",
+  "text": "Do you work on Saturdays? No, I don’t.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|Good morning! I'm Hugo. I work at reception, and I answer the phone all day.",
+  "text": "Good morning! I'm Hugo. I work at reception, and I answer the phone all day.",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|On the phone, people ask politely: Could you…? Let me teach you the words and phrases.",
+  "text": "On the phone, people ask politely: Could you…? Let me teach you the words and phrases.",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "|desk phone",
+  "text": "desk phone",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|headset",
+  "text": "headset",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|message pad",
+  "text": "message pad",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|missed call",
+  "text": "missed call",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|voicemail",
+  "text": "voicemail",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|phone booth",
+  "text": "phone booth",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|ring",
+  "text": "ring",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|pick up",
+  "text": "pick up",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|hang up",
+  "text": "hang up",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|hold on",
+  "text": "hold on",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|call back",
+  "text": "call back",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|dial",
+  "text": "dial",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|speak to",
+  "text": "speak to",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|message",
+  "text": "message",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|take a message",
+  "text": "take a message",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|caller",
+  "text": "caller",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|extension",
+  "text": "extension",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|line",
+  "text": "line",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|spell",
+  "text": "spell",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Good morning, Bay Design. How can I help you?",
+  "text": "Good morning, Bay Design. How can I help you?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Could I speak to Dana, please?",
+  "text": "Could I speak to Dana, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Hold on, please. I'll put you through.",
+  "text": "Hold on, please. I'll put you through.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'm sorry, she's in a meeting.",
+  "text": "I'm sorry, she's in a meeting.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Can I take a message?",
+  "text": "Can I take a message?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Could you spell your name, please?",
+  "text": "Could you spell your name, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'll tell her you called.",
+  "text": "I'll tell her you called.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|Could I speak to Kenji, please?",
+  "text": "Could I speak to Kenji, please?",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "|Hold on, please.",
+  "text": "Hold on, please.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|Can I take a message?",
+  "text": "Can I take a message?",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, please. Could you ask him to call me back?",
+  "text": "Yes, please. Could you ask him to call me back?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|Could you spell your name, please?",
+  "text": "Could you spell your name, please?",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "|Yes. It's W-A-D-E.",
+  "text": "Yes. It's W-A-D-E.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|Listen! The phone in the phone booth next to the lifts is ringing. Could you answer it, please?",
+  "text": "Listen! The phone in the phone booth next to the lifts is ringing. Could you answer it, please?",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "of_wade|Hello, this is Wade Brooks. Could I speak to Lars, please?",
+  "text": "Hello, this is Wade Brooks. Could I speak to Lars, please?",
+  "who": "of_wade",
+  "region": "office"
+ },
+ {
+  "key": "of_wade|Could I speak to Lars, please?",
+  "text": "Could I speak to Lars, please?",
+  "who": "of_wade",
+  "region": "office"
+ },
+ {
+  "key": "of_wade|Yes, please. Could you ask him to call me back this afternoon?",
+  "text": "Yes, please. Could you ask him to call me back this afternoon?",
+  "who": "of_wade",
+  "region": "office"
+ },
+ {
+  "key": "|I'm sorry, he's in a meeting. Can I take a message?",
+  "text": "I'm sorry, he's in a meeting. Can I take a message?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, he's at reception. I'll get him now.",
+  "text": "Yes, he's at reception. I'll get him now.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'm sorry, he's in a meeting. Can I takes a message?",
+  "text": "I'm sorry, he's in a meeting. Can I takes a message?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_wade|Could you ask him to call me back?",
+  "text": "Could you ask him to call me back?",
+  "who": "of_wade",
+  "region": "office"
+ },
+ {
+  "key": "of_wade|Thank you very much. Goodbye!",
+  "text": "Thank you very much. Goodbye!",
+  "who": "of_wade",
+  "region": "office"
+ },
+ {
+  "key": "|Of course. I'll tell him you called.",
+  "text": "Of course. I'll tell him you called.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Of course. I'll to tell him you called.",
+  "text": "Of course. I'll to tell him you called.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Of course. I telled him you called.",
+  "text": "Of course. I telled him you called.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|A message for me? Thank you.",
+  "text": "A message for me? Thank you.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|Who called, and what does he want?",
+  "text": "Who called, and what does he want?",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|Wade Brooks. OK, I'll call him after the meeting.",
+  "text": "Wade Brooks. OK, I'll call him after the meeting.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|Wade Brooks called. Could you call him back, please?",
+  "text": "Wade Brooks called. Could you call him back, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Hugo called. Could you call him back, please?",
+  "text": "Hugo called. Could you call him back, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Wade Brooks called. Could you calling him back?",
+  "text": "Wade Brooks called. Could you calling him back?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|Thank you! You're very good on the phone. Could you work here tomorrow, too?",
+  "text": "Thank you! You're very good on the phone. Could you work here tomorrow, too?",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|The phones are very busy today. Can you help me with a call?",
+  "text": "The phones are very busy today. Can you help me with a call?",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "|Could you say that again, please?",
+  "text": "Could you say that again, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Could I leave a message?",
+  "text": "Could I leave a message?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|He's busy now. I'll ask him to call you.",
+  "text": "He's busy now. I'll ask him to call you.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The phone is ringing. Don't worry, I'll get it.",
+  "text": "The phone is ringing. Don't worry, I'll get it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Could you call back later, please?",
+  "text": "Could you call back later, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|She's in a meeting. I will tell her you called.",
+  "text": "She's in a meeting. I will tell her you called.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Hello, dear. I'm Nadia, the office manager. I have written forty emails today!",
+  "text": "Hello, dear. I'm Nadia, the office manager. I have written forty emails today!",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|A good email is short and polite. Let me show you the words we use every day.",
+  "text": "A good email is short and polite. Let me show you the words we use every day.",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|inbox",
+  "text": "inbox",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|attachment",
+  "text": "attachment",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|paper clip",
+  "text": "paper clip",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|send",
+  "text": "send",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|reply",
+  "text": "reply",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|delete",
+  "text": "delete",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|password",
+  "text": "password",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|spreadsheet",
+  "text": "spreadsheet",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|invoice",
+  "text": "invoice",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|scanner",
+  "text": "scanner",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|memory stick",
+  "text": "memory stick",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|printout",
+  "text": "printout",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|email",
+  "text": "email",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Dear…",
+  "text": "Dear…",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Best regards",
+  "text": "Best regards",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|subject line",
+  "text": "subject line",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|attached",
+  "text": "attached",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|yet",
+  "text": "yet",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|already",
+  "text": "already",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Thanks for your email.",
+  "text": "Thanks for your email.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Please find the report attached.",
+  "text": "Please find the report attached.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I have sent the invoice.",
+  "text": "I have sent the invoice.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Have you replied to the email yet?",
+  "text": "Have you replied to the email yet?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I haven't read it yet.",
+  "text": "I haven't read it yet.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I've just printed it.",
+  "text": "I've just printed it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Have you sent the report?",
+  "text": "Have you sent the report?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, I've just sent it.",
+  "text": "Yes, I've just sent it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Have you read my email yet?",
+  "text": "Have you read my email yet?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|No, I haven't. I'll read it now.",
+  "text": "No, I haven't. I'll read it now.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Is the file attached?",
+  "text": "Is the file attached?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, it is. I've attached it.",
+  "text": "Yes, it is. I've attached it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|I've lost my memory stick, and the invoice is on it. I think I left it next to the coffee machine in the kitchen.",
+  "text": "I've lost my memory stick, and the invoice is on it. I think I left it next to the coffee machine in the kitchen.",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|You have Nadia's memory stick!",
+  "text": "You have Nadia's memory stick!",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|My memory stick! Thank you. Look, I've just sent the invoice to Raj. Could you tell him?",
+  "text": "My memory stick! Thank you. Look, I've just sent the invoice to Raj. Could you tell him?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "of_raj|Hi! Has Nadia sent the invoice yet?",
+  "text": "Hi! Has Nadia sent the invoice yet?",
+  "who": "of_raj",
+  "region": "office"
+ },
+ {
+  "key": "of_raj|Great. I've printed it. Please tell Nadia thank you.",
+  "text": "Great. I've printed it. Please tell Nadia thank you.",
+  "who": "of_raj",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, she has. She has just sent it.",
+  "text": "Yes, she has. She has just sent it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|No, she hasn't sent it yet.",
+  "text": "No, she hasn't sent it yet.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Yes, she has. She has just send it.",
+  "text": "Yes, she has. She has just send it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Now I'm writing a short email to Raj. How do I end it?",
+  "text": "Now I'm writing a short email to Raj. How do I end it?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Best regards, Nadia. Perfect. I've sent it!",
+  "text": "Best regards, Nadia. Perfect. I've sent it!",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|Thanks for your help. Best regards, Nadia",
+  "text": "Thanks for your help. Best regards, Nadia",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Thanks for your help. Dear Nadia",
+  "text": "Thanks for your help. Dear Nadia",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Thanks for you help. Best regards, Nadia",
+  "text": "Thanks for you help. Best regards, Nadia",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Thank you, dear. You've helped me a lot today.",
+  "text": "Thank you, dear. You've helped me a lot today.",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Oh dear, what a morning! Could you help me, please?",
+  "text": "Oh dear, what a morning! Could you help me, please?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "|I've attached the invoice to this email.",
+  "text": "I've attached the invoice to this email.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Raj has fixed the printer.",
+  "text": "Raj has fixed the printer.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Lars hasn't replied yet.",
+  "text": "Lars hasn't replied yet.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Have you written the report yet? Yes, I have.",
+  "text": "Have you written the report yet? Yes, I have.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I have sent the email.",
+  "text": "I have sent the email.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|She hasn't replied yet.",
+  "text": "She hasn't replied yet.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Has he sent the invoice yet?",
+  "text": "Has he sent the invoice yet?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I've just printed the report.",
+  "text": "I've just printed the report.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|Hello! I'm Lars, the project manager. I plan all the meetings here.",
+  "text": "Hello! I'm Lars, the project manager. I plan all the meetings here.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|Next week is going to be very busy. Let's learn the words for meetings and plans.",
+  "text": "Next week is going to be very busy. Let's learn the words for meetings and plans.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|meeting room",
+  "text": "meeting room",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|whiteboard",
+  "text": "whiteboard",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|marker pen",
+  "text": "marker pen",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|projector",
+  "text": "projector",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|video call",
+  "text": "video call",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|presentation",
+  "text": "presentation",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|agenda",
+  "text": "agenda",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|schedule",
+  "text": "schedule",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|postpone",
+  "text": "postpone",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|handout",
+  "text": "handout",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|flip chart",
+  "text": "flip chart",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|coffee break",
+  "text": "coffee break",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|available",
+  "text": "available",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|attend",
+  "text": "attend",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|client",
+  "text": "client",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|project",
+  "text": "project",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|next week",
+  "text": "next week",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|We're going to postpone the meeting.",
+  "text": "We're going to postpone the meeting.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The client meeting is going to be on Thursday.",
+  "text": "The client meeting is going to be on Thursday.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Are you available on Friday at ten?",
+  "text": "Are you available on Friday at ten?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I'll book the meeting room.",
+  "text": "I'll book the meeting room.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|What's on the agenda?",
+  "text": "What's on the agenda?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Is everyone here? Let's start.",
+  "text": "Is everyone here? Let's start.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|Are you available on Friday morning?",
+  "text": "Are you available on Friday morning?",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|Sorry, I'm not. I'm going to visit a client.",
+  "text": "Sorry, I'm not. I'm going to visit a client.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|When is the meeting going to be?",
+  "text": "When is the meeting going to be?",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|It's going to be on Thursday at three.",
+  "text": "It's going to be on Thursday at three.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|The projector isn't working.",
+  "text": "The projector isn't working.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|Don't worry. I'll call Raj.",
+  "text": "Don't worry. I'll call Raj.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_kenji|Is the client meeting still on Wednesday?",
+  "text": "Is the client meeting still on Wednesday?",
+  "who": "of_kenji",
+  "region": "office"
+ },
+ {
+  "key": "of_kenji|Thursday at three. OK, I'll put it in my calendar.",
+  "text": "Thursday at three. OK, I'll put it in my calendar.",
+  "who": "of_kenji",
+  "region": "office"
+ },
+ {
+  "key": "|No. It's going to be on Thursday at three.",
+  "text": "No. It's going to be on Thursday at three.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Yes. It's going to be on Wednesday at two.",
+  "text": "Yes. It's going to be on Wednesday at two.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|No. It's go to be on Thursday at three.",
+  "text": "No. It's go to be on Thursday at three.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|My marker pens are dry. There's a box of new markers on the shelf next to the printer. Could you get it?",
+  "text": "My marker pens are dry. There's a box of new markers on the shelf next to the printer. Could you get it?",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|You have the new marker pens!",
+  "text": "You have the new marker pens!",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|New markers, thank you! Now I can write the agenda. On Thursday I'm going to give a presentation to our client.",
+  "text": "New markers, thank you! Now I can write the agenda. On Thursday I'm going to give a presentation to our client.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "of_lola|What is Lars going to do on Thursday?",
+  "text": "What is Lars going to do on Thursday?",
+  "who": "of_lola",
+  "region": "office"
+ },
+ {
+  "key": "of_lola|A presentation! Then I'll make some handouts for him.",
+  "text": "A presentation! Then I'll make some handouts for him.",
+  "who": "of_lola",
+  "region": "office"
+ },
+ {
+  "key": "|He's going to give a presentation to the client.",
+  "text": "He's going to give a presentation to the client.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|He's going to visit his family.",
+  "text": "He's going to visit his family.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|He going to give a presentation to the client.",
+  "text": "He going to give a presentation to the client.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|Thank you! I think the client meeting will go very well.",
+  "text": "Thank you! I think the client meeting will go very well.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|We're going to have a big client meeting. Could you help me? Read the schedule next to the meeting room door.",
+  "text": "We're going to have a big client meeting. Could you help me? Read the schedule next to the meeting room door.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|I'm going to visit a client next week.",
+  "text": "I'm going to visit a client next week.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Lars is going to give a presentation on Thursday.",
+  "text": "Lars is going to give a presentation on Thursday.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|There are no markers? I'll get some.",
+  "text": "There are no markers? I'll get some.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Don't worry. I think the meeting will be short.",
+  "text": "Don't worry. I think the meeting will be short.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The phone is ringing. I will answer it.",
+  "text": "The phone is ringing. I will answer it.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Lars is going to give a presentation.",
+  "text": "Lars is going to give a presentation.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Are you available on Friday?",
+  "text": "Are you available on Friday?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|MAPLE TOWER · Offices",
+  "text": "MAPLE TOWER · Offices",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|DIRECTORY · Ground floor: Reception, Bay Design · Floors 2–30: Offices · Lifts on the right",
+  "text": "DIRECTORY · Ground floor: Reception, Bay Design · Floors 2–30: Offices · Lifts on the right",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|PHONE BOOTH · Please speak quietly",
+  "text": "PHONE BOOTH · Please speak quietly",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|DESIGN TEAM · Team meeting: Monday 9:30 · Lunch break: 12:30–1:30 · Sales report deadline: Friday",
+  "text": "DESIGN TEAM · Team meeting: Monday 9:30 · Lunch break: 12:30–1:30 · Sales report deadline: Friday",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|MEETING ROOM SCHEDULE · Mon 9:30 Team meeting · Wed 2:00 Client meeting: POSTPONED to Thu 3:00 · Fri 10:00 Training",
+  "text": "MEETING ROOM SCHEDULE · Mon 9:30 Team meeting · Wed 2:00 Client meeting: POSTPONED to Thu 3:00 · Fri 10:00 Training",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|PRINTER · Please turn it off after work.",
+  "text": "PRINTER · Please turn it off after work.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|KITCHEN · Please wash your cup.",
+  "text": "KITCHEN · Please wash your cup.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|DIRECTOR · Ms. Ruth Okafor",
+  "text": "DIRECTOR · Ms. Ruth Okafor",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|fountain",
+  "text": "fountain",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|lifts",
+  "text": "lifts",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|video call screen",
+  "text": "video call screen",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|Hello! I'm Ruth Okafor, the director of Bay Design. Welcome to my office.",
+  "text": "Hello! I'm Ruth Okafor, the director of Bay Design. Welcome to my office.",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|You've worked hard today. Pass this test, and you can go to Pine Mountain Camp for a break.",
+  "text": "You've worked hard today. Pass this test, and you can go to Pine Mountain Camp for a break.",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "of_hugo|I'm sorry, Dana is in a meeting. She will call you back at four o'clock.",
+  "text": "I'm sorry, Dana is in a meeting. She will call you back at four o'clock.",
+  "who": "of_hugo",
+  "region": "office"
+ },
+ {
+  "key": "of_kenji|What are you doing, Dana?",
+  "text": "What are you doing, Dana?",
+  "who": "of_kenji",
+  "region": "office"
+ },
+ {
+  "key": "of_dana|I'm writing the sales report. The deadline is tomorrow.",
+  "text": "I'm writing the sales report. The deadline is tomorrow.",
+  "who": "of_dana",
+  "region": "office"
+ },
+ {
+  "key": "of_nadia|Have you sent the invoice, Raj?",
+  "text": "Have you sent the invoice, Raj?",
+  "who": "of_nadia",
+  "region": "office"
+ },
+ {
+  "key": "of_raj|Not yet. I'm going to send it after lunch.",
+  "text": "Not yet. I'm going to send it after lunch.",
+  "who": "of_raj",
+  "region": "office"
+ },
+ {
+  "key": "of_lars|We're going to postpone the training. It's going to be on Monday next week.",
+  "text": "We're going to postpone the training. It's going to be on Monday next week.",
+  "who": "of_lars",
+  "region": "office"
+ },
+ {
+  "key": "|MEETING ROOM SCHEDULE. Mon 9:30 Team meeting. Wed 2:00 Client meeting: POSTPONED to Thu 3:00. Fri 10:00 Training",
+  "text": "MEETING ROOM SCHEDULE. Mon 9:30 Team meeting. Wed 2:00 Client meeting: POSTPONED to Thu 3:00. Fri 10:00 Training",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Dear Lars,. I've attached the report.. Could you read it before Friday?. Best regards,. Dana",
+  "text": "Dear Lars,. I've attached the report.. Could you read it before Friday?. Best regards,. Dana",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|It's going to be on Thursday.",
+  "text": "It's going to be on Thursday.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Could I speak to Lars, please?",
+  "text": "Could I speak to Lars, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Could you call me back, please?",
+  "text": "Could you call me back, please?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|What are you going to do tomorrow?",
+  "text": "What are you going to do tomorrow?",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "|I'm going to give a presentation.",
+  "text": "I'm going to give a presentation.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|Excellent! You passed. Now take a break. Next stop: Pine Mountain Camp!",
+  "text": "Excellent! You passed. Now take a break. Next stop: Pine Mountain Camp!",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|Good try! Don't worry. Practise a little more and come back to my office.",
+  "text": "Good try! Don't worry. Practise a little more and come back to my office.",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|Tell me about your work or your studies. What do you usually do every day? What are you going to do next week?",
+  "text": "Tell me about your work or your studies. What do you usually do every day? What are you going to do next week?",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "of_minh|It's my first week here. I'm learning a lot!",
+  "text": "It's my first week here. I'm learning a lot!",
+  "who": "of_minh",
+  "region": "office"
+ },
+ {
+  "key": "of_kenji|I usually call ten clients every morning.",
+  "text": "I usually call ten clients every morning.",
+  "who": "of_kenji",
+  "region": "office"
+ },
+ {
+  "key": "of_lola|I'm drawing a new logo for a café. Do you like the colours?",
+  "text": "I'm drawing a new logo for a café. Do you like the colours?",
+  "who": "of_lola",
+  "region": "office"
+ },
+ {
+  "key": "of_raj|I've fixed three computers today. Now the printer!",
+  "text": "I've fixed three computers today. Now the printer!",
+  "who": "of_raj",
+  "region": "office"
+ },
+ {
+  "key": "of_wade|I'm waiting for a call from Bay Design. I hope they'll call soon.",
+  "text": "I'm waiting for a call from Bay Design. I hope they'll call soon.",
+  "who": "of_wade",
+  "region": "office"
+ },
+ {
+  "key": "of_tess|I'm making tea. Would you like a cup?",
+  "text": "I'm making tea. Would you like a cup?",
+  "who": "of_tess",
+  "region": "office"
+ },
+ {
+  "key": "of_omari|I bring parcels to this tower every day. The lifts are very fast!",
+  "text": "I bring parcels to this tower every day. The lifts are very fast!",
+  "who": "of_omari",
+  "region": "office"
+ },
+ {
+  "key": "of_greta|Good morning! Please show your ID badge at the gates.",
+  "text": "Good morning! Please show your ID badge at the gates.",
+  "who": "of_greta",
+  "region": "office"
+ },
+ {
+  "key": "of_ruth|Please learn the four topics in the office first. Then come back to the director's office for the test.",
+  "text": "Please learn the four topics in the office first. Then come back to the director's office for the test.",
+  "who": "of_ruth",
+  "region": "office"
+ },
+ {
+  "key": "|Welcome to Maple Tower!",
+  "text": "Welcome to Maple Tower!",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|office tower",
+  "text": "office tower",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|lobby",
+  "text": "lobby",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|open-plan office",
+  "text": "open-plan office",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|director",
+  "text": "director",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the director's office.",
+  "text": "The bus leaves after you pass the test at the director's office.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|revolving door",
+  "text": "revolving door",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Walk slowly through the revolving door.",
+  "text": "Walk slowly through the revolving door.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|skyscraper",
+  "text": "skyscraper",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The skyscraper has thirty floors.",
+  "text": "The skyscraper has thirty floors.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|window cleaner",
+  "text": "window cleaner",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The window cleaner is very high up!",
+  "text": "The window cleaner is very high up!",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|bike rack",
+  "text": "bike rack",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Leave your bike in the bike rack.",
+  "text": "Leave your bike in the bike rack.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The fountain is in the middle of the square.",
+  "text": "The fountain is in the middle of the square.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|security camera",
+  "text": "security camera",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|There is a security camera over the door.",
+  "text": "There is a security camera over the door.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|turnstile",
+  "text": "turnstile",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Show your badge at the turnstile.",
+  "text": "Show your badge at the turnstile.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|plant",
+  "text": "plant",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Water the plant, please.",
+  "text": "Water the plant, please.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|printer",
+  "text": "printer",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The printer is next to the shelf.",
+  "text": "The printer is next to the shelf.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|photocopier",
+  "text": "photocopier",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Can I use the photocopier?",
+  "text": "Can I use the photocopier?",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|paper shredder",
+  "text": "paper shredder",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Put old papers in the paper shredder.",
+  "text": "Put old papers in the paper shredder.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|noticeboard",
+  "text": "noticeboard",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Read the notes on the noticeboard.",
+  "text": "Read the notes on the noticeboard.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|water cooler",
+  "text": "water cooler",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|I get water from the water cooler.",
+  "text": "I get water from the water cooler.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|coffee machine",
+  "text": "coffee machine",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|The coffee machine is in the kitchen.",
+  "text": "The coffee machine is in the kitchen.",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|window",
+  "text": "window",
+  "who": "",
+  "region": "office"
+ },
+ {
+  "key": "|Open the window, please.",
+  "text": "Open the window, please.",
+  "who": "",
+  "region": "office"
  }
 ]

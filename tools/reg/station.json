@@ -1,0 +1,201 @@
+{
+  "id": "station",
+  "build": "buildStation",
+  "topics": [
+    "st_tickets",
+    "st_times",
+    "st_city",
+    "st_story"
+  ],
+  "sheets": {
+    "station_por": [
+      3,
+      2,
+      384
+    ],
+    "station_1": [
+      4,
+      3,
+      320
+    ],
+    "station_2": [
+      4,
+      3,
+      320
+    ],
+    "station_3": [
+      4,
+      3,
+      320
+    ],
+    "station_4": [
+      4,
+      3,
+      320
+    ],
+    "station_road": [
+      4,
+      3,
+      320
+    ]
+  },
+  "voices": {
+    "st_nadia": [
+      "en-GB-SoniaNeural",
+      6,
+      2
+    ],
+    "st_frank": [
+      "en-GB-RyanNeural",
+      -6,
+      -12
+    ],
+    "st_mei": [
+      "en-SG-LunaNeural",
+      4,
+      6
+    ],
+    "st_walt": [
+      "en-US-GuyNeural",
+      -14,
+      -16
+    ],
+    "st_okafor": [
+      "en-NG-EzinneNeural",
+      -6,
+      -4
+    ],
+    "st_hugo": [
+      "en-US-BrianNeural",
+      6,
+      2
+    ],
+    "st_lena": [
+      "en-GB-LibbyNeural",
+      4,
+      4
+    ],
+    "st_dev": [
+      "en-IN-PrabhatNeural",
+      6,
+      10
+    ],
+    "st_greta": [
+      "en-GB-HollieNeural",
+      -10,
+      -6
+    ],
+    "st_yusuf": [
+      "en-US-AndrewNeural",
+      -2,
+      -2
+    ],
+    "st_kenji": [
+      "en-HK-SamNeural",
+      0,
+      -2
+    ],
+    "st_cass": [
+      "en-AU-NatashaNeural",
+      6,
+      6
+    ],
+    "st_pablo": [
+      "en-US-SteffanNeural",
+      -4,
+      -2
+    ],
+    "st_flora": [
+      "en-ZA-LeahNeural",
+      0,
+      2
+    ]
+  },
+  "road": [
+    "  st_glassroof: R('glass roof', 'mái kính', 'station_road:0', 'The station has a big glass roof.', 'Nhà ga có một mái kính lớn.'),",
+    "  st_lockers: R('luggage lockers', 'tủ gửi hành lý', 'station_road:1', 'Put your bag in the luggage lockers.', 'Bỏ túi của bạn vào tủ gửi hành lý.'),",
+    "  st_flowerstall: R('flower stall', 'quầy bán hoa', 'station_road:2', 'The flower stall sells roses and tulips.', 'Quầy hoa bán hoa hồng và hoa tulip.'),",
+    "  st_coffeecart: R('coffee cart', 'xe bán cà phê', 'station_road:3', 'I bought a coffee at the coffee cart.', 'Tôi mua một cốc cà phê ở xe cà phê.'),",
+    "  st_bufferstop: R('buffer stop', 'trụ chặn cuối đường ray', 'station_road:4', 'The train stops before the buffer stop.', 'Tàu dừng trước trụ chặn cuối đường ray.'),",
+    "  st_taxirank: R('taxi rank', 'bãi đỗ taxi', 'station_road:5', 'The taxi rank is in front of the station.', 'Bãi đỗ taxi ở trước nhà ga.'),",
+    "  st_bikerack: R('bike rack', 'giá để xe đạp', 'station_road:6', 'Leave your bike in the bike rack.', 'Để xe đạp của bạn ở giá để xe.'),",
+    "  st_weathervane: R('weather vane', 'chong chóng chỉ hướng gió', 'station_road:7', 'The weather vane is on top of the tower.', 'Chong chóng gió ở trên đỉnh tháp.'),",
+    "  st_swan: R('swan', 'thiên nga', 'station_road:8', 'Two swans are swimming on the canal.', 'Hai con thiên nga đang bơi trên kênh.'),",
+    "  st_cobbles: R('cobblestones', 'đá cuội lát đường', 'station_road:9', 'The old square has cobblestones.', 'Quảng trường cổ được lát đá cuội.'),",
+    "  st_archway: R('archway', 'cổng vòm', 'station_road:10', 'Walk through the old archway.', 'Đi qua cổng vòm cổ.'),",
+    "  st_drinkingfountain: R('drinking fountain', 'vòi nước uống công cộng', 'station_road:11', 'You can get water at the drinking fountain.', 'Bạn có thể lấy nước ở vòi nước uống.'),"
+  ],
+  "looks": [
+    [
+      "facade",
+      0,
+      20,
+      0,
+      0.15
+    ],
+    [
+      "concourse",
+      0,
+      2,
+      0,
+      0.1
+    ],
+    [
+      "ticketoffice",
+      -20,
+      -3,
+      0.85,
+      0
+    ],
+    [
+      "platforms",
+      0,
+      -17,
+      0,
+      0.05
+    ],
+    [
+      "footbridge",
+      3,
+      -21,
+      0,
+      0.3
+    ],
+    [
+      "steamtrain",
+      14,
+      3,
+      -1.19,
+      0
+    ],
+    [
+      "clocktower",
+      12,
+      14.6,
+      -2,
+      0.25
+    ],
+    [
+      "canal",
+      -18,
+      24,
+      -2.02,
+      0
+    ],
+    [
+      "square",
+      -24,
+      16,
+      -1.57,
+      0.05
+    ],
+    [
+      "bus",
+      -18,
+      6,
+      2.04,
+      0
+    ]
+  ],
+  "newWords": 68
+}
