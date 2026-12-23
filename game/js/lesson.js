@@ -1,6 +1,6 @@
 // Bài học: thẻ từ (nghe, đọc, nói), luyện tập, câu trả lời trong nhiệm vụ, thi thử, ôn tập, trò chuyện với Claude.
 import { say, sfx, listen, speech, bestGrade, words, stopVoice } from './audio.js';
-import { $, esc, shuffle, imgUrl, portraitUrl, S, ICON, modal, closeModal, onModalClose, toast } from './ui.js';
+import { $, esc, shuffle, imgBg, portraitRef, S, ICON, modal, closeModal, onModalClose, toast } from './ui.js';
 
 const PASS = .7;
 // mở bảng bài học. c.view(html) đổi nội dung, c.done(v) đóng, c.end xong khi đóng (null nếu người chơi bấm ×),
@@ -15,7 +15,7 @@ function open(headHtml) {
   c.view = h => { const lx = sh.querySelector('#lx'); lx.innerHTML = h; sh.scrollTop = 0; return lx; };
   return c;
 }
-const head = (who, title, sub) => `<div class="hd">${portraitUrl(who) ? `<div class="por" style="background-image:url(${portraitUrl(who)})"></div>` : ''}<div><h2>${esc(title)}</h2><p>${esc(sub || '')}</p></div></div>`;
+const head = (who, title, sub) => `<div class="hd">${portraitRef(who) ? `<div class="por" style="${imgBg(portraitRef(who))}"></div>` : ''}<div><h2>${esc(title)}</h2><p>${esc(sub || '')}</p></div></div>`;
 const dots = (n, i, res = []) => `<div class="dots">${Array.from({ length: n }, (_, k) => `<i class="${res[k] === true ? 'ok' : res[k] === false ? 'no' : k <= i ? 'on' : ''}"></i>`).join('')}</div>`;
 const isSent = t => /[.?!]$/.test(t) || t.split(' ').length > 3;
 const fill = t => t.replace(/\*/g, S.name && /^[a-z]+$/i.test(S.name) ? S.name : 'Mai');
@@ -54,7 +54,7 @@ export function clockSvg(t) {
   return `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#fffdf6" stroke="#0f4c5c" stroke-width="6"/>${ticks}<line x1="50" y1="50" x2="50" y2="28" stroke="#1e2a32" stroke-width="6.5" stroke-linecap="round" transform="rotate(${ha} 50 50)"/><line x1="50" y1="50" x2="50" y2="15" stroke="#e8743b" stroke-width="4" stroke-linecap="round" transform="rotate(${ma} 50 50)"/><circle cx="50" cy="50" r="4.5" fill="#1e2a32"/></svg>`;
 }
 function cardHtml(it) {
-  const pic = it.clock ? `<div class="pic clock">${clockSvg(it.clock)}</div>` : it.img ? `<div class="pic" style="background-image:url(${imgUrl(it.img)})"></div>` : it.sw ? `<div class="pic sw" style="background:${it.sw}"></div>` : '';
+  const pic = it.clock ? `<div class="pic clock">${clockSvg(it.clock)}</div>` : it.img ? `<div class="pic" style="${imgBg(it.img)}"></div>` : it.sw ? `<div class="pic sw" style="background:${it.sw}"></div>` : '';
   return `<div class="card ${pic ? '' : 'noimg'}">${pic}<div>
     <div class="word">${esc(fill(it.en))}</div><div class="mean">${esc(it.vi)}</div>${it.note ? `<div class="note">${esc(it.note)}</div>` : ''}
     <div class="row"><button class="btn" data-p>${ICON.play}Nghe</button><button class="btn" data-s>${ICON.slow}Chậm</button></div>
@@ -152,7 +152,7 @@ function ask(c, q, top = '') {
     if (q.opts) {
       const o = shuffle(q.opts.map((t, i) => ({ t, ok: i === 0 })));
       q._o = o;
-      optsHtml = q.k === 'pic' ? `<div class="opts pics">${o.map((x, i) => `<button class="opt img" data-i="${i}"><div class="pic" style="background-image:url(${imgUrl(x.t)})"></div></button>`).join('')}</div>`
+      optsHtml = q.k === 'pic' ? `<div class="opts pics">${o.map((x, i) => `<button class="opt img" data-i="${i}"><div class="pic" style="${imgBg(x.t)}"></div></button>`).join('')}</div>`
         : `<div class="opts">${o.map((x, i) => `<button class="opt" data-i="${i}">${esc(x.t)}</button>`).join('')}</div>`;
     }
     const v = c.view(`${top}<div class="qk">${kind}</div><div class="qt">${esc(q.ask)}</div>${body}${optsHtml}<div class="ordr"></div><div class="spk"></div><div class="fb"></div><div class="row"><button class="btn pri grow" data-n hidden>Tiếp${ICON.next}</button></div>`);
@@ -236,7 +236,7 @@ function testQ(c, q, top) {
     if (q.k === 'listen') body = `<div class="row" style="margin-bottom:14px"><button class="btn teal" data-p>${ICON.play}Nghe lại</button><button class="btn" data-s>${ICON.slow}Chậm</button></div>`;
     if (q.k === 'read') body = `<div class="reading">${esc(q.text)}</div><div class="row" style="margin-bottom:12px"><button class="btn sm" data-tv>Xem nghĩa</button></div><div class="note tv" hidden>${esc(q.textVi)}</div>`;
     const speakable = q.k === 'speak' && speech.ok && !speech.denied;
-    if (q.k === 'speak' && q.ask) body = `<div class="row" style="margin-bottom:10px"><button class="btn teal" data-q>${ICON.play}Nghe câu hỏi</button></div>${q.hintImg ? `<div class="pic" style="width:120px;background-image:url(${imgUrl(q.hintImg)});margin-bottom:10px"></div>` : ''}`;
+    if (q.k === 'speak' && q.ask) body = `<div class="row" style="margin-bottom:10px"><button class="btn teal" data-q>${ICON.play}Nghe câu hỏi</button></div>${q.hintImg ? `<div class="pic" style="width:120px;${imgBg(q.hintImg)};margin-bottom:10px"></div>` : ''}`;
     if (q.k === 'speak' && !q.ask) body = `<div class="qt"><span class="en">${esc(q.say.replace('*', '___'))}</span></div>`;
     const o = q.opts ? shuffle(q.opts.map((t, i) => ({ t, ok: i === 0 }))) : null;
     const v = c.view(`${top}<div class="qk">${{ listen: 'NGHE', read: 'ĐỌC', speak: 'NÓI' }[q.k]}</div><div class="qt">${esc(q.vi)}</div>${body}

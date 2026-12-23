@@ -5,7 +5,7 @@ import { REGIONS, LEVELS } from './data_regions.js';
 import { sky as makeSky } from './build.js';
 import { ctx, loadVoice, music, sfx, speech, say } from './audio.js';
 import { ROAD } from './data_road.js';
-import { $, esc, S, toast, line, talk, modal, closeModal, isBusy, imgUrl, ICON, hold, release } from './ui.js';
+import { $, esc, S, toast, line, talk, modal, closeModal, isBusy, imgBg, ICON, hold, release } from './ui.js';
 import * as L from './lesson.js';
 
 const DEV = /[?&]dev/.test(location.search);
@@ -20,6 +20,7 @@ const REG = {
   park: { data: () => import('./data_park.js'), world: () => import('./world_park.js').then(m => m.buildPark), topics: ['weather', 'hobbies', 'health', 'animals'] },
   downtown: { data: () => import('./data_downtown.js'), world: () => import('./world_downtown.js').then(m => m.buildDowntown), topics: ['directions', 'transport', 'places', 'jobs'] },
   harbor: { data: () => import('./data_harbor.js'), world: () => import('./world_harbor.js').then(m => m.buildHarbor), topics: ['trip', 'hotel', 'food', 'party'] },
+  airport: { data: () => import('./data_airport.js'), world: () => import('./world_airport.js').then(m => m.buildAirport), topics: ['checkin', 'announce', 'customs', 'lost'] },
 };
 const regInfo = id => REGIONS.find(r => r.id === id);
 const built = id => !!REG[id];
@@ -156,7 +157,7 @@ function discover(id) {
   for (const s of W.spots) if (s.id === id && s.sp) s.sp.visible = false;
   sfx.pop(); say(w.en);
   const ids = roadIds(), n = ids.filter(i => save.road[i]).length, el = $('roadw');
-  el.innerHTML = `${w.img ? `<span class="th" style="background-image:url(${imgUrl(w.img)})"></span>` : ''}<span class="tx"><i>TỪ DỌC ĐƯỜNG · ${n}/${ids.length}</i><b>${esc(w.en)}</b><span>${esc(w.vi)}</span></span>`;
+  el.innerHTML = `${w.img ? `<span class="th" style="${imgBg(w.img)}"></span>` : ''}<span class="tx"><i>TỪ DỌC ĐƯỜNG · ${n}/${ids.length}</i><b>${esc(w.en)}</b><span>${esc(w.vi)}</span></span>`;
   el.hidden = false; el.classList.remove('go'); void el.offsetWidth; el.classList.add('go'); el.dataset.id = id;
   clearTimeout(roadT); roadT = setTimeout(() => (el.hidden = true), 5200);
   $('bookN').textContent = Object.keys(save.words).length; persist();
@@ -294,7 +295,7 @@ function openBook() {
   const list = Object.values(save.words);
   const sh = modal(`<div class="hd"><div><h2>Sổ từ · ${list.length} từ và câu</h2><p>Bấm để nghe. Ôn tập để nhớ lâu.</p></div></div>
     <div class="tabs"><button class="btn pri" data-rv>Ôn tập nhanh</button><button class="btn teal" data-gr>Ngữ pháp đã học</button></div>
-    <div class="nb">${list.map((w, i) => `<button class="nw" data-i="${i}"><span class="th" style="${w.img ? `background-image:url(${imgUrl(w.img)})` : w.sw ? `background:${w.sw}` : ''}"></span><span><b>${esc(w.en)}</b><span>${esc(w.vi)}</span></span></button>`).join('') || '<p>Chưa có từ nào. Nói chuyện với người có dấu ! để học.</p>'}</div>`);
+    <div class="nb">${list.map((w, i) => `<button class="nw" data-i="${i}"><span class="th" style="${w.img ? `${imgBg(w.img)}` : w.sw ? `background:${w.sw}` : ''}"></span><span><b>${esc(w.en)}</b><span>${esc(w.vi)}</span></span></button>`).join('') || '<p>Chưa có từ nào. Nói chuyện với người có dấu ! để học.</p>'}</div>`);
   sh.querySelectorAll('.nw').forEach(b => b.onclick = () => import('./audio.js').then(a => a.say(list[+b.dataset.i].en)));
   sh.querySelector('[data-rv]').onclick = async () => { closeModal(); await L.review(list); persist(); };
   sh.querySelector('[data-gr]').onclick = async () => {

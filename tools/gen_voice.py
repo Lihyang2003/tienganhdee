@@ -60,6 +60,14 @@ VOICES = {
     'raj': ('en-IN-PrabhatNeural', 4, 6), 'tess': ('en-GB-LibbyNeural', 2, 8),
     'eli': ('en-US-AnaNeural', 6, 10), 'viv': ('en-ZA-LeahNeural', 4, 2),
     'cora': ('en-CA-ClaraNeural', 0, -2),
+    # Vùng 7 · Maple Bay Airport
+    'sofia': ('en-US-JennyNeural', 4, 4), 'alma': ('en-GB-SoniaNeural', 4, -4),
+    'grant': ('en-US-AndrewNeural', -10, -14), 'mabel': ('en-GB-LibbyNeural', -8, -10),
+    'iris': ('en-IN-NeerjaNeural', 2, 2), 'wren': ('en-AU-WilliamMultilingualNeural', -6, 6),
+    'luis': ('en-US-BrianNeural', 0, -6), 'ito': ('en-HK-YanNeural', -10, 6),
+    'koa': ('en-NZ-MitchellNeural', 0, -4), 'omar': ('en-KE-ChilembaNeural', -6, -10),
+    'paco': ('en-US-RogerNeural', -10, -4), 'bo': ('en-TZ-ElimuNeural', 2, 4),
+    'skye': ('en-US-EmmaNeural', 6, 8), 'wes': ('en-ZA-LukeNeural', -8, -12),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 

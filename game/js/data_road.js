@@ -72,4 +72,17 @@ export const ROAD = {
   surfboard: R('surfboard', 'ván lướt sóng', 'road4:9', 'He is going to surf with his new surfboard.', 'Anh ấy định lướt sóng bằng tấm ván mới.'),
   bucket: R('bucket and spade', 'xô và xẻng', 'road4:10', 'Bring your bucket and spade to the beach.', 'Mang xô và xẻng ra bãi biển nhé.'),
   lighthouse: R('lighthouse', 'ngọn hải đăng', 'road4:11', 'The lighthouse is red and white.', 'Ngọn hải đăng màu đỏ trắng.'),
+  // Vùng 7 · Maple Bay Airport
+  controltower: R('control tower', 'tháp điều khiển', 'road5:0', 'The control tower tells the planes when to land.', 'Tháp điều khiển báo cho máy bay khi nào hạ cánh.'),
+  windsock: R('windsock', 'ống gió', 'road5:1', 'The windsock shows where the wind is going.', 'Ống gió cho biết gió đang thổi về hướng nào.'),
+  helicopter: R('helicopter', 'trực thăng', 'road5:2', 'A helicopter can land on a small pad.', 'Trực thăng có thể đáp xuống một bãi nhỏ.'),
+  fueltruck: R('fuel truck', 'xe chở nhiên liệu', 'road5:3', 'The fuel truck puts fuel in the plane.', 'Xe chở nhiên liệu tiếp nhiên liệu cho máy bay.'),
+  escalator: R('escalator', 'thang cuốn', 'road5:4', 'Take the escalator to the first floor.', 'Đi thang cuốn lên tầng một.'),
+  vendingmachine: R('vending machine', 'máy bán hàng tự động', 'road5:5', 'I bought a snack from the vending machine.', 'Tôi đã mua đồ ăn vặt ở máy bán hàng tự động.'),
+  baggagecart: R('baggage cart', 'xe kéo hành lý', 'road5:6', 'The baggage cart takes our bags to the plane.', 'Xe kéo hành lý chở túi của chúng ta ra máy bay.'),
+  carpark: R('car park', 'bãi đỗ xe', 'road5:7', 'We left the car in the car park.', 'Chúng tôi để ô tô ở bãi đỗ xe.'),
+  movingwalkway: R('moving walkway', 'băng chuyền đi bộ', 'road5:8', 'Stand on the moving walkway. It is fast!', 'Đứng lên băng chuyền đi bộ đi. Nhanh lắm!'),
+  jetengine: R('jet engine', 'động cơ phản lực', 'road5:9', 'The jet engine is very loud.', 'Động cơ phản lực ồn lắm.'),
+  wing: R('wing', 'cánh (máy bay, chim)', 'road5:10', 'I can see the wing from my window seat.', 'Từ ghế cạnh cửa sổ tôi nhìn thấy cánh máy bay.'),
+  trafficcone: R('traffic cone', 'cọc giao thông', 'road5:11', "Don't park here. There are traffic cones.", 'Đừng đỗ xe ở đây. Có cọc giao thông.'),
 };

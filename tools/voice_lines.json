@@ -8920,5 +8920,1763 @@
   "text": "Open the window, please.",
   "who": "",
   "region": "harbor"
+ },
+ {
+  "key": "sofia|Good morning! I'm Sofia. I work at the check-in desk here at Maple Bay Airport.",
+  "text": "Good morning! I'm Sofia. I work at the check-in desk here at Maple Bay Airport.",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|Before a flight, you have to check in. Let me teach you the words you need.",
+  "text": "Before a flight, you have to check in. Let me teach you the words you need.",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "|passport",
+  "text": "passport",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|boarding pass",
+  "text": "boarding pass",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|check-in desk",
+  "text": "check-in desk",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|window seat",
+  "text": "window seat",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|aisle seat",
+  "text": "aisle seat",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|hand luggage",
+  "text": "hand luggage",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|luggage tag",
+  "text": "luggage tag",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|scales",
+  "text": "scales",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|security check",
+  "text": "security check",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|liquids",
+  "text": "liquids",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|luggage trolley",
+  "text": "luggage trolley",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|seat belt",
+  "text": "seat belt",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|gate",
+  "text": "gate",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|airline",
+  "text": "airline",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|passenger",
+  "text": "passenger",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|heavy",
+  "text": "heavy",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|weigh",
+  "text": "weigh",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|kilo",
+  "text": "kilo",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|You have to show your passport.",
+  "text": "You have to show your passport.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Do I have to pay for my bag?",
+  "text": "Do I have to pay for my bag?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|You don't have to print your boarding pass.",
+  "text": "You don't have to print your boarding pass.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Would you like a window seat or an aisle seat?",
+  "text": "Would you like a window seat or an aisle seat?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Please put your suitcase on the scales.",
+  "text": "Please put your suitcase on the scales.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Your flight leaves from gate six.",
+  "text": "Your flight leaves from gate six.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|Would you like a window seat or an aisle seat?",
+  "text": "Would you like a window seat or an aisle seat?",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "|A window seat, please.",
+  "text": "A window seat, please.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|Do I have to pay for my bag?",
+  "text": "Do I have to pay for my bag?",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "|No, you don't. It's only fifteen kilos.",
+  "text": "No, you don't. It's only fifteen kilos.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|Can I see your passport, please?",
+  "text": "Can I see your passport, please?",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "|Yes, here you are.",
+  "text": "Yes, here you are.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "luis|Hello! My suitcase is twenty-five kilos. Do I have to pay?",
+  "text": "Hello! My suitcase is twenty-five kilos. Do I have to pay?",
+  "who": "luis",
+  "region": "airport"
+ },
+ {
+  "key": "luis|Two kilos too heavy! OK, I'll pay. Thank you.",
+  "text": "Two kilos too heavy! OK, I'll pay. Thank you.",
+  "who": "luis",
+  "region": "airport"
+ },
+ {
+  "key": "|Yes, you have to pay. It's more than twenty-three kilos.",
+  "text": "Yes, you have to pay. It's more than twenty-three kilos.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|No, you don't have to pay. It's more than twenty-three kilos.",
+  "text": "No, you don't have to pay. It's more than twenty-three kilos.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Yes, you has to pay. It is very heavy.",
+  "text": "Yes, you has to pay. It is very heavy.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|Oh no! Mrs. Ito left her passport here. It's on the scales at the end of the desk. Can you get it?",
+  "text": "Oh no! Mrs. Ito left her passport here. It's on the scales at the end of the desk. Can you get it?",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "|You have Mrs. Ito's passport!",
+  "text": "You have Mrs. Ito's passport!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "ito|My passport! Thank you. I can't fly without it.",
+  "text": "My passport! Thank you. I can't fly without it.",
+  "who": "ito",
+  "region": "airport"
+ },
+ {
+  "key": "ito|Can I ask you something? Do I have to take my shoes off at security?",
+  "text": "Can I ask you something? Do I have to take my shoes off at security?",
+  "who": "ito",
+  "region": "airport"
+ },
+ {
+  "key": "ito|Good. But I have to take my laptop out of my bag. I read the sign. Thank you!",
+  "text": "Good. But I have to take my laptop out of my bag. I read the sign. Thank you!",
+  "who": "ito",
+  "region": "airport"
+ },
+ {
+  "key": "|No, you don't have to take your shoes off.",
+  "text": "No, you don't have to take your shoes off.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Yes, you have to take your shoes off.",
+  "text": "Yes, you have to take your shoes off.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|No, you doesn't have to take your shoes off.",
+  "text": "No, you doesn't have to take your shoes off.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|Great work! You have to come and work with me one day!",
+  "text": "Great work! You have to come and work with me one day!",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|It's very busy at check-in today. Can you help me with the passengers? Read the signs first.",
+  "text": "It's very busy at check-in today. Can you help me with the passengers? Read the signs first.",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "|You have to check in two hours before the flight.",
+  "text": "You have to check in two hours before the flight.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|He has to pay because his bag is too heavy.",
+  "text": "He has to pay because his bag is too heavy.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|You don't have to take your shoes off.",
+  "text": "You don't have to take your shoes off.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Do I have to take my laptop out? Yes, you do.",
+  "text": "Do I have to take my laptop out? Yes, you do.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|She has to pay for her bag.",
+  "text": "She has to pay for her bag.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Do I have to print my boarding pass?",
+  "text": "Do I have to print my boarding pass?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Hello. I'm Alma. I make the announcements at this airport. Maybe you know my voice!",
+  "text": "Hello. I'm Alma. I make the announcements at this airport. Maybe you know my voice!",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Announcements are fast, so you have to listen carefully. Let’s learn the words first.",
+  "text": "Announcements are fast, so you have to listen carefully. Let’s learn the words first.",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "|airplane",
+  "text": "airplane",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|departures board",
+  "text": "departures board",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|pilot",
+  "text": "pilot",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|flight attendant",
+  "text": "flight attendant",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|runway",
+  "text": "runway",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|cockpit",
+  "text": "cockpit",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|take off",
+  "text": "take off",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|land",
+  "text": "land",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|delay",
+  "text": "delay",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|waiting area",
+  "text": "waiting area",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|loudspeaker",
+  "text": "loudspeaker",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|traveller",
+  "text": "traveller",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|flight",
+  "text": "flight",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|departure",
+  "text": "departure",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|arrival",
+  "text": "arrival",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|on time",
+  "text": "on time",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|cancelled",
+  "text": "cancelled",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|boarding",
+  "text": "boarding",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|last call",
+  "text": "last call",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Attention, please.",
+  "text": "Attention, please.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Flight MB 207 to Sydney is delayed.",
+  "text": "Flight MB 207 to Sydney is delayed.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The flight will leave at eleven forty.",
+  "text": "The flight will leave at eleven forty.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Boarding will start in ten minutes.",
+  "text": "Boarding will start in ten minutes.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|This is the last call for flight MB 315.",
+  "text": "This is the last call for flight MB 315.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Please go to gate two now.",
+  "text": "Please go to gate two now.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|When will the flight leave?",
+  "text": "When will the flight leave?",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "|It will leave at eleven forty.",
+  "text": "It will leave at eleven forty.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Is the flight on time?",
+  "text": "Is the flight on time?",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "|No, it isn't. It's delayed.",
+  "text": "No, it isn't. It's delayed.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Which gate do I have to go to?",
+  "text": "Which gate do I have to go to?",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "|Gate two.",
+  "text": "Gate two.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Attention, please. Flight MB 207 to Sydney is delayed. It will leave at eleven forty from gate six.",
+  "text": "Attention, please. Flight MB 207 to Sydney is delayed. It will leave at eleven forty from gate six.",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "koa|Hi! I was at the café. Did you hear the announcement about my flight to Sydney?",
+  "text": "Hi! I was at the café. Did you hear the announcement about my flight to Sydney?",
+  "who": "koa",
+  "region": "airport"
+ },
+ {
+  "key": "koa|When will my flight leave?",
+  "text": "When will my flight leave?",
+  "who": "koa",
+  "region": "airport"
+ },
+ {
+  "key": "koa|Eleven forty. Then I'll get another coffee. Thanks!",
+  "text": "Eleven forty. Then I'll get another coffee. Thanks!",
+  "who": "koa",
+  "region": "airport"
+ },
+ {
+  "key": "|It will leave at eleven forty, from gate six.",
+  "text": "It will leave at eleven forty, from gate six.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|It will leave at eleven fourteen, from gate six.",
+  "text": "It will leave at eleven fourteen, from gate six.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|It will leaves at eleven forty, from gate six.",
+  "text": "It will leaves at eleven forty, from gate six.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|This is the last call for flight MB 315 to Tokyo. Passengers, please go to gate two now.",
+  "text": "This is the last call for flight MB 315 to Tokyo. Passengers, please go to gate two now.",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "wren|Huh? What? Was that my flight to Tokyo?",
+  "text": "Huh? What? Was that my flight to Tokyo?",
+  "who": "wren",
+  "region": "airport"
+ },
+ {
+  "key": "wren|Which gate do I have to go to?",
+  "text": "Which gate do I have to go to?",
+  "who": "wren",
+  "region": "airport"
+ },
+ {
+  "key": "wren|Gate two! Thank you! I'll run!",
+  "text": "Gate two! Thank you! I'll run!",
+  "who": "wren",
+  "region": "airport"
+ },
+ {
+  "key": "|Gate two. Hurry, it's the last call!",
+  "text": "Gate two. Hurry, it's the last call!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Gate twelve. Hurry, it's the last call!",
+  "text": "Gate twelve. Hurry, it's the last call!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Gate two. The flight will leave tomorrow.",
+  "text": "Gate two. The flight will leave tomorrow.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Well done! You listen better than many passengers.",
+  "text": "Well done! You listen better than many passengers.",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Some passengers don’t hear my announcements. Listen carefully and help them, please.",
+  "text": "Some passengers don’t hear my announcements. Listen carefully and help them, please.",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "|The plane will land at six thirty.",
+  "text": "The plane will land at six thirty.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Don't worry. It won't take long.",
+  "text": "Don't worry. It won't take long.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|When will boarding start? In ten minutes.",
+  "text": "When will boarding start? In ten minutes.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I'm hungry. I think I'll get a sandwich.",
+  "text": "I'm hungry. I think I'll get a sandwich.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|When will the plane land?",
+  "text": "When will the plane land?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Don't worry. It won't be late.",
+  "text": "Don't worry. It won't be late.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Will it be on time? No, it won't.",
+  "text": "Will it be on time? No, it won't.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|Good afternoon. I'm Officer Grant. I check passports and bags here.",
+  "text": "Good afternoon. I'm Officer Grant. I check passports and bags here.",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "grant|Every visitor has to answer some questions. Let me show you the words and the questions.",
+  "text": "Every visitor has to answer some questions. Let me show you the words and the questions.",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|passport control",
+  "text": "passport control",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|visa",
+  "text": "visa",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|arrival card",
+  "text": "arrival card",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|customs officer",
+  "text": "customs officer",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|sniffer dog",
+  "text": "sniffer dog",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|hotel booking",
+  "text": "hotel booking",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|return ticket",
+  "text": "return ticket",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|business trip",
+  "text": "business trip",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|sightseeing",
+  "text": "sightseeing",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|visit family",
+  "text": "visit family",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|stamp",
+  "text": "stamp",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|study",
+  "text": "study",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|customs",
+  "text": "customs",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|visitor",
+  "text": "visitor",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|purpose",
+  "text": "purpose",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|nationality",
+  "text": "nationality",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|declare",
+  "text": "declare",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|stay",
+  "text": "stay",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|What is the purpose of your visit?",
+  "text": "What is the purpose of your visit?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I'm here on holiday.",
+  "text": "I'm here on holiday.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|How long are you going to stay?",
+  "text": "How long are you going to stay?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Where are you staying?",
+  "text": "Where are you staying?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Did you pack your bag yourself?",
+  "text": "Did you pack your bag yourself?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Do you have anything to declare?",
+  "text": "Do you have anything to declare?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|No, I have nothing to declare.",
+  "text": "No, I have nothing to declare.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|What is the purpose of your visit?",
+  "text": "What is the purpose of your visit?",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|I'm here on business.",
+  "text": "I'm here on business.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|How long are you going to stay?",
+  "text": "How long are you going to stay?",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|For two weeks.",
+  "text": "For two weeks.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|Did you pack your bag yourself?",
+  "text": "Did you pack your bag yourself?",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|Yes, I did.",
+  "text": "Yes, I did.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|On holiday. Very nice.",
+  "text": "On holiday. Very nice.",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|I'm here on holiday since two weeks.",
+  "text": "I'm here on holiday since two weeks.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|My purpose is the Seaview Hotel.",
+  "text": "My purpose is the Seaview Hotel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|Two weeks, at the Seaview Hotel. It's all on your card. Welcome to Maple Bay!",
+  "text": "Two weeks, at the Seaview Hotel. It's all on your card. Welcome to Maple Bay!",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|I'm going to stay for two weeks.",
+  "text": "I'm going to stay for two weeks.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I stayed for two weeks.",
+  "text": "I stayed for two weeks.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I'm going to stay at the Seaview Hotel.",
+  "text": "I'm going to stay at the Seaview Hotel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|Can you help me? Mr. Omar doesn't have an arrival card. The cards are in a box on the small table next to the sniffer dog.",
+  "text": "Can you help me? Mr. Omar doesn't have an arrival card. The cards are in a box on the small table next to the sniffer dog.",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|You have an arrival card!",
+  "text": "You have an arrival card!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "omar|An arrival card. Thank you! But I don't understand one question.",
+  "text": "An arrival card. Thank you! But I don't understand one question.",
+  "who": "omar",
+  "region": "airport"
+ },
+ {
+  "key": "omar|Which question do I answer with 'For ten days'?",
+  "text": "Which question do I answer with 'For ten days'?",
+  "who": "omar",
+  "region": "airport"
+ },
+ {
+  "key": "omar|How long… for ten days. Of course! Thank you.",
+  "text": "How long… for ten days. Of course! Thank you.",
+  "who": "omar",
+  "region": "airport"
+ },
+ {
+  "key": "|What is your nationality?",
+  "text": "What is your nationality?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "grant|You ask and answer like a real officer. Enjoy your holiday!",
+  "text": "You ask and answer like a real officer. Enjoy your holiday!",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "grant|Welcome to Maple Bay. Let's start with you. Look at your arrival card on my desk and answer my questions.",
+  "text": "Welcome to Maple Bay. Let's start with you. Look at your arrival card on my desk and answer my questions.",
+  "who": "grant",
+  "region": "airport"
+ },
+ {
+  "key": "|Where are you staying? At the Seaview Hotel.",
+  "text": "Where are you staying? At the Seaview Hotel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Did you buy any food on the plane? No, I didn’t.",
+  "text": "Did you buy any food on the plane? No, I didn’t.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|How long are you going to stay? For ten days.",
+  "text": "How long are you going to stay? For ten days.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Are you here on business? No, I’m visiting my family.",
+  "text": "Are you here on business? No, I’m visiting my family.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Did you pack your bag yourself? Yes, I did.",
+  "text": "Did you pack your bag yourself? Yes, I did.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Do you have anything to declare? No, I don't.",
+  "text": "Do you have anything to declare? No, I don't.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Hello, dear. I'm Mabel. People lose bags here every day, and I help them find them.",
+  "text": "Hello, dear. I'm Mabel. People lose bags here every day, and I help them find them.",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|To find a bag, you have to describe it. And you have to talk about the past: I lost, I left, I put…",
+  "text": "To find a bag, you have to describe it. And you have to talk about the past: I lost, I left, I put…",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "|baggage carousel",
+  "text": "baggage carousel",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|wheels",
+  "text": "wheels",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|zip",
+  "text": "zip",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|handle",
+  "text": "handle",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|striped",
+  "text": "striped",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|leather",
+  "text": "leather",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|sports bag",
+  "text": "sports bag",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|small · medium · large",
+  "text": "small · medium · large",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|sticker",
+  "text": "sticker",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|pocket",
+  "text": "pocket",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|padlock",
+  "text": "padlock",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|guitar case",
+  "text": "guitar case",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|lost",
+  "text": "lost",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|describe",
+  "text": "describe",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|light",
+  "text": "light",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|found",
+  "text": "found",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|left",
+  "text": "left",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I lost my bag.",
+  "text": "I lost my bag.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Can you describe it?",
+  "text": "Can you describe it?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|It's a large blue suitcase with wheels.",
+  "text": "It's a large blue suitcase with wheels.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I left it on the plane.",
+  "text": "I left it on the plane.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|When did you arrive?",
+  "text": "When did you arrive?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I arrived last night.",
+  "text": "I arrived last night.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|We found your bag!",
+  "text": "We found your bag!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Can you describe your bag?",
+  "text": "Can you describe your bag?",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "|It's a small red sports bag.",
+  "text": "It's a small red sports bag.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|When did you arrive?",
+  "text": "When did you arrive?",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Where did you leave it?",
+  "text": "Where did you leave it?",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Mr. Paco lost his bag. He said it was big and green, with a yellow sticker. I think it is next to the baggage carousel.",
+  "text": "Mr. Paco lost his bag. He said it was big and green, with a yellow sticker. I think it is next to the baggage carousel.",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "|You found the green bag!",
+  "text": "You found the green bag!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "paco|My bag! I looked everywhere for it!",
+  "text": "My bag! I looked everywhere for it!",
+  "who": "paco",
+  "region": "airport"
+ },
+ {
+  "key": "paco|Where did you find it?",
+  "text": "Where did you find it?",
+  "who": "paco",
+  "region": "airport"
+ },
+ {
+  "key": "paco|Next to the carousel! I didn't see it. Thank you so much.",
+  "text": "Next to the carousel! I didn't see it. Thank you so much.",
+  "who": "paco",
+  "region": "airport"
+ },
+ {
+  "key": "|I found it next to the carousel.",
+  "text": "I found it next to the carousel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I finded it next to the carousel.",
+  "text": "I finded it next to the carousel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I find it next to the carousel yesterday.",
+  "text": "I find it next to the carousel yesterday.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Good job! For my report: what did Mr. Paco lose?",
+  "text": "Good job! For my report: what did Mr. Paco lose?",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|A big green bag. And now he has it again. Lovely!",
+  "text": "A big green bag. And now he has it again. Lovely!",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "|He lost a big green bag.",
+  "text": "He lost a big green bag.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|He losed a big green bag.",
+  "text": "He losed a big green bag.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|He loses a big green bag yesterday.",
+  "text": "He loses a big green bag yesterday.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Thank you, dear. You were a big help today.",
+  "text": "Thank you, dear. You were a big help today.",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "mabel|Another lost bag today! Will you help me, dear?",
+  "text": "Another lost bag today! Will you help me, dear?",
+  "who": "mabel",
+  "region": "airport"
+ },
+ {
+  "key": "|I flew from Hanoi yesterday.",
+  "text": "I flew from Hanoi yesterday.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|She put her phone in the front pocket.",
+  "text": "She put her phone in the front pocket.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I looked everywhere, but I didn't find it.",
+  "text": "I looked everywhere, but I didn't find it.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Did you leave it on the plane? No, I didn’t.",
+  "text": "Did you leave it on the plane? No, I didn’t.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|He lost his bag at the airport.",
+  "text": "He lost his bag at the airport.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Did you find it?",
+  "text": "Did you find it?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I didn't see it on the carousel.",
+  "text": "I didn't see it on the carousel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Maple Bay Airport · Terminal 1",
+  "text": "Maple Bay Airport · Terminal 1",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Free bag: up to 23 kg",
+  "text": "Free bag: up to 23 kg",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|SECURITY · Laptops out of bags. Shoes on. Liquids: up to 100 ml.",
+  "text": "SECURITY · Laptops out of bags. Shoes on. Liquids: up to 100 ml.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|DEPARTURES · MB 118 Hanoi 12:15 gate 4 on time · MB 207 Sydney 11:40 gate 6 delayed · MB 315 Tokyo 10:50 gate 2 last call",
+  "text": "DEPARTURES · MB 118 Hanoi 12:15 gate 4 on time · MB 207 Sydney 11:40 gate 6 delayed · MB 315 Tokyo 10:50 gate 2 last call",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|ARRIVAL CARD · Purpose of visit: holiday · Stay: 2 weeks · Address: Seaview Hotel",
+  "text": "ARRIVAL CARD · Purpose of visit: holiday · Stay: 2 weeks · Address: Seaview Hotel",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Arrivals · Baggage reclaim",
+  "text": "Arrivals · Baggage reclaim",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Lost luggage office · Open 24 hours",
+  "text": "Lost luggage office · Open 24 hours",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|control tower",
+  "text": "control tower",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|coffee kiosk",
+  "text": "coffee kiosk",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|X-ray scanner",
+  "text": "X-ray scanner",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|luggage trolleys",
+  "text": "luggage trolleys",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "iris|Hello! I'm Captain Iris. I fly to Green Cross City every week.",
+  "text": "Hello! I'm Captain Iris. I fly to Green Cross City every week.",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "iris|Pass this test, and you can come to the Green Cross Clinic.",
+  "text": "Pass this test, and you can come to the Green Cross Clinic.",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "alma|Flight MB 118 to Hanoi will leave at twelve fifteen from gate four.",
+  "text": "Flight MB 118 to Hanoi will leave at twelve fifteen from gate four.",
+  "who": "alma",
+  "region": "airport"
+ },
+ {
+  "key": "luis|Do I have to pay for my bag?",
+  "text": "Do I have to pay for my bag?",
+  "who": "luis",
+  "region": "airport"
+ },
+ {
+  "key": "sofia|No, you don't. Your bag is only eighteen kilos.",
+  "text": "No, you don't. Your bag is only eighteen kilos.",
+  "who": "sofia",
+  "region": "airport"
+ },
+ {
+  "key": "omar|I'm visiting my family. I'm going to stay for ten days.",
+  "text": "I'm visiting my family. I'm going to stay for ten days.",
+  "who": "omar",
+  "region": "airport"
+ },
+ {
+  "key": "paco|I lost my bag yesterday. It was blue, with big wheels.",
+  "text": "I lost my bag yesterday. It was blue, with big wheels.",
+  "who": "paco",
+  "region": "airport"
+ },
+ {
+  "key": "|DEPARTURES. MB 118 Hanoi 12:15 Gate 4 On time. MB 207 Sydney 11:40 Gate 6 Delayed. MB 315 Tokyo 10:50 Gate 2 Last call",
+  "text": "DEPARTURES. MB 118 Hanoi 12:15 Gate 4 On time. MB 207 Sydney 11:40 Gate 6 Delayed. MB 315 Tokyo 10:50 Gate 2 Last call",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|SECURITY. Laptops out of bags.. Shoes on.. Liquids: up to 100 ml.",
+  "text": "SECURITY. Laptops out of bags.. Shoes on.. Liquids: up to 100 ml.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|At the Seaview Hotel.",
+  "text": "At the Seaview Hotel.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "iris|What did you lose?",
+  "text": "What did you lose?",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "|I lost my striped bag.",
+  "text": "I lost my striped bag.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "iris|Excellent! You passed. Next stop: the Green Cross Clinic!",
+  "text": "Excellent! You passed. Next stop: the Green Cross Clinic!",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "iris|Good try! You don't have to worry. Practice a little more and come back.",
+  "text": "Good try! You don't have to worry. Practice a little more and come back.",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "iris|Tell me about a trip you took. Where did you go? How did you travel? What will you do on your next trip?",
+  "text": "Tell me about a trip you took. Where did you go? How did you travel? What will you do on your next trip?",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "luis|Next time I will pack fewer shoes.",
+  "text": "Next time I will pack fewer shoes.",
+  "who": "luis",
+  "region": "airport"
+ },
+ {
+  "key": "ito|I'm flying to Hanoi to see my daughter.",
+  "text": "I'm flying to Hanoi to see my daughter.",
+  "who": "ito",
+  "region": "airport"
+ },
+ {
+  "key": "koa|I'm going to surf in Sydney. The waves there are great!",
+  "text": "I'm going to surf in Sydney. The waves there are great!",
+  "who": "koa",
+  "region": "airport"
+ },
+ {
+  "key": "wren|I flew for fourteen hours yesterday. I am so tired!",
+  "text": "I flew for fourteen hours yesterday. I am so tired!",
+  "who": "wren",
+  "region": "airport"
+ },
+ {
+  "key": "omar|My brother lives in Maple Bay. I am visiting him.",
+  "text": "My brother lives in Maple Bay. I am visiting him.",
+  "who": "omar",
+  "region": "airport"
+ },
+ {
+  "key": "paco|Next time I will put a big sticker on my bag.",
+  "text": "Next time I will put a big sticker on my bag.",
+  "who": "paco",
+  "region": "airport"
+ },
+ {
+  "key": "bo|Would you like a coffee before your flight?",
+  "text": "Would you like a coffee before your flight?",
+  "who": "bo",
+  "region": "airport"
+ },
+ {
+  "key": "skye|I'm a flight attendant. I visited six countries last month!",
+  "text": "I'm a flight attendant. I visited six countries last month!",
+  "who": "skye",
+  "region": "airport"
+ },
+ {
+  "key": "wes|People leave so many things here. Yesterday I found a guitar!",
+  "text": "People leave so many things here. Yesterday I found a guitar!",
+  "who": "wes",
+  "region": "airport"
+ },
+ {
+  "key": "iris|Please learn the four topics at the airport first. Then come back to gate one for the test.",
+  "text": "Please learn the four topics at the airport first. Then come back to gate one for the test.",
+  "who": "iris",
+  "region": "airport"
+ },
+ {
+  "key": "|Welcome to Maple Bay Airport!",
+  "text": "Welcome to Maple Bay Airport!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|green bag",
+  "text": "green bag",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|arrival cards",
+  "text": "arrival cards",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|airport",
+  "text": "airport",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|terminal",
+  "text": "terminal",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|lost luggage office",
+  "text": "lost luggage office",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at gate one.",
+  "text": "The bus leaves after you pass the test at gate one.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|car",
+  "text": "car",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The blue car is fast.",
+  "text": "The blue car is fast.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|car park",
+  "text": "car park",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|We left the car in the car park.",
+  "text": "We left the car in the car park.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|traffic cone",
+  "text": "traffic cone",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Don't park here. There are traffic cones.",
+  "text": "Don't park here. There are traffic cones.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|escalator",
+  "text": "escalator",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Take the escalator to the first floor.",
+  "text": "Take the escalator to the first floor.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|vending machine",
+  "text": "vending machine",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I bought a snack from the vending machine.",
+  "text": "I bought a snack from the vending machine.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|moving walkway",
+  "text": "moving walkway",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Stand on the moving walkway. It is fast!",
+  "text": "Stand on the moving walkway. It is fast!",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|plant",
+  "text": "plant",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Water the plant, please.",
+  "text": "Water the plant, please.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|trash can",
+  "text": "trash can",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Put it in the trash can, please.",
+  "text": "Put it in the trash can, please.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|window",
+  "text": "window",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|Open the window, please.",
+  "text": "Open the window, please.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The control tower tells the planes when to land.",
+  "text": "The control tower tells the planes when to land.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|windsock",
+  "text": "windsock",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The windsock shows where the wind is going.",
+  "text": "The windsock shows where the wind is going.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|helicopter",
+  "text": "helicopter",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|A helicopter can land on a small pad.",
+  "text": "A helicopter can land on a small pad.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|fuel truck",
+  "text": "fuel truck",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The fuel truck puts fuel in the plane.",
+  "text": "The fuel truck puts fuel in the plane.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|jet engine",
+  "text": "jet engine",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The jet engine is very loud.",
+  "text": "The jet engine is very loud.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|wing",
+  "text": "wing",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|I can see the wing from my window seat.",
+  "text": "I can see the wing from my window seat.",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|baggage cart",
+  "text": "baggage cart",
+  "who": "",
+  "region": "airport"
+ },
+ {
+  "key": "|The baggage cart takes our bags to the plane.",
+  "text": "The baggage cart takes our bags to the plane.",
+  "who": "",
+  "region": "airport"
  }
 ]

@@ -1,12 +1,16 @@
 // Giao diện chung: hộp thoại người dân, bảng nổi, thông báo nhỏ.
 import { say, stopVoice, sfx } from './audio.js';
+import { ATLAS } from './atlas.js';
 
 export const $ = id => document.getElementById(id);
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-export const imgUrl = ref => ref ? `img/${ref.replace(':', '_')}.webp` : '';
+// Ảnh thẻ: mỗi bộ là một tệp lưới img/s/<bộ>.webp; 'bộ:ô' được cắt bằng background-size / position.
+export const imgStyle = ref => { if (!ref) return null; const [k, i] = String(ref).split(':'), [c, r] = ATLAS[k] || [1, 1], n = +i || 0, x = n % c, y = n / c | 0;
+  return { backgroundImage: `url(img/s/${k}.webp)`, backgroundSize: `${c * 100}% ${r * 100}%`, backgroundPosition: `${c > 1 ? x / (c - 1) * 100 : 0}% ${r > 1 ? y / (r - 1) * 100 : 0}%` }; };
+export const imgBg = ref => { const o = imgStyle(ref); return o ? `background-image:${o.backgroundImage};background-size:${o.backgroundSize};background-position:${o.backgroundPosition}` : ''; };
 export const S = { vi: true, NPCS: {}, name: '' };
-export const portraitUrl = who => { const n = S.NPCS[who]; return !n || n.portrait === undefined ? '' : typeof n.portrait === 'number' ? `img/portraits_${n.portrait}.webp` : imgUrl(n.portrait); };
+export const portraitRef = who => { const n = S.NPCS[who]; return !n || n.portrait === undefined ? '' : typeof n.portrait === 'number' ? `portraits:${n.portrait}` : n.portrait; };
 export const ICON = {
   play: '<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4Z"/></svg>',
   slow: '<svg viewBox="0 0 24 24"><path d="M12 5a7 7 0 0 0-7 7v3H3v2h18v-2h-2v-3a7 7 0 0 0-7-7Zm-1 3h2v4.6l3 1.8-1 1.7-4-2.4V8Z"/></svg>',
@@ -29,8 +33,8 @@ export function toast(text, gold) {
 // Một câu thoại. o: { hide (ẩn chữ để luyện nghe), buttons:[{t,v,cls}], noAuto }
 export function line(l, o = {}) {
   hold();
-  const who = l.who || '', npc = S.NPCS[who], por = $('dPor'), url = portraitUrl(who);
-  por.className = 'por' + (url ? '' : ' none'); por.style.backgroundImage = url ? `url(${url})` : '';
+  const who = l.who || '', npc = S.NPCS[who], por = $('dPor'), ref = portraitRef(who);
+  por.className = 'por' + (ref ? '' : ' none'); Object.assign(por.style, imgStyle(ref) || { backgroundImage: '' });
   $('dWho').innerHTML = npc ? `${esc(npc.name)}<small>${esc(npc.role)}</small>` : (who === 'me' ? esc(S.name || 'Bạn') : 'Maple Bay');
   const en = $('dEn'), vi = $('dVi');
   en.textContent = l.en.replace(/\*/g, '…'); en.className = 'en' + (o.hide ? ' hide' : '');

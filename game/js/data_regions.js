@@ -44,7 +44,7 @@ export const REGIONS = [
     T('Nhà hàng', 'menu, starter, main course, dessert, bill', 'some / any; danh từ đếm được và không đếm được'),
     T('Sinh nhật và lễ hội', 'tháng trong năm, first–thirty-first, party, gift', 'Số thứ tự và ngày tháng; When is your birthday?'),
   ] },
-  { n: 7, id: 'airport', lv: 'A2', en: 'Maple Bay Airport', vi: 'Sân bay Maple Bay', color: '#2f7fd0', plan: [
+  { n: 7, id: 'airport', lv: 'A2', built: true, en: 'Maple Bay Airport', vi: 'Sân bay Maple Bay', color: '#2f7fd0', plan: [
     T('Làm thủ tục bay', 'passport, boarding pass, seat, luggage, gate', 'have to / don’t have to'),
     T('Nghe loa thông báo', 'flight, delay, boarding, departure, arrival', 'will (thông báo, lịch trình); nghe số và giờ'),
     T('Qua hải quan', 'customs, declare, visitor, purpose, stay', 'Câu hỏi Yes/No và Wh- ở nhiều thì'),
