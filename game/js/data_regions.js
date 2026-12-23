@@ -32,7 +32,7 @@ export const REGIONS = [
     T('Cơ thể và sức khoẻ', 'head, arm, leg, stomach, headache, tired', 'What’s the matter?; I have / he has a…; My… hurts'),
     T('Động vật', 'duck, rabbit, squirrel, bird, fish, big, small, fast', 'So sánh hơn: bigger than, faster than'),
   ] },
-  { n: 5, id: 'downtown', lv: 'A1', en: 'Downtown', vi: 'Trung tâm thị trấn', color: '#8a63d2', plan: [
+  { n: 5, id: 'downtown', lv: 'A1', built: true, en: 'Downtown', vi: 'Trung tâm thị trấn', color: '#8a63d2', plan: [
     T('Hỏi đường', 'turn left / right, go straight, corner, crossing, block', 'Câu mệnh lệnh; between, opposite, next to'),
     T('Phương tiện đi lại', 'bus, train, taxi, bike, on foot, ticket', 'by bus / on foot; How do you get to…?'),
     T('Cửa hàng và nơi chốn', 'bank, post office, pharmacy, bakery, cinema', 'Is there a… near here? There’s one on…'),

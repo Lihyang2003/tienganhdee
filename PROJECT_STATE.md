@@ -5,9 +5,9 @@
 - **Dự án:** game học tiếng Anh cho người Việt. Thế giới mở, góc nhìn thứ nhất (3D). Luyện nghe, đọc và nói. Mỗi vùng có nhiều chủ đề.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A, theo nhịp game: dựng vùng → chủ dự án chơi duyệt).
-- **Giai đoạn hiện tại:** bản 0.4 = Vùng 1–4 (thêm Riverside Park) + từ dọc đường ở cả 4 vùng, chờ **Duyệt 4**.
-- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 2"). Duyệt 2 = bản 0.2 Vùng 2 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 3 Trường Cây Sồi"). Duyệt 3 = bản 0.3 Vùng 3 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 4 Công viên Bờ Sông", kèm yêu cầu từ dọc đường). Duyệt 4 = bản 0.4 Vùng 4. Không tự duyệt.
-- **Artifact (CÔNG KHAI, chủ dự án tự chia sẻ):** slug 8b18e253-8d6b-44be-a95a-e70be5abef3c · https://claude.ai/artifact/JBE8JmdSzgJxjwyCSQNAuR · v0.1 = 1797933364-b02e · v0.2 = 1797992731-4906 · v0.3 = 1797995743-14aa · v0.4 = 1797998446-32a4. Đăng lại phải kèm shared_live public + artifact_title. Khai báo năng lực: speech, sample, ui (claims all).
+- **Giai đoạn hiện tại:** bản 0.5 = Vùng 1–5 (thêm Downtown) + từ dọc đường ở cả 5 vùng, chờ **Duyệt 5**.
+- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 2"). Duyệt 2 = bản 0.2 Vùng 2 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 3 Trường Cây Sồi"). Duyệt 3 = bản 0.3 Vùng 3 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 4 Công viên Bờ Sông", kèm yêu cầu từ dọc đường). Duyệt 4 = bản 0.4 Vùng 4 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 5 Trung tâm thị trấn"). Duyệt 5 = bản 0.5 Vùng 5. Không tự duyệt.
+- **Artifact (CÔNG KHAI, chủ dự án tự chia sẻ):** slug 8b18e253-8d6b-44be-a95a-e70be5abef3c · https://claude.ai/artifact/JBE8JmdSzgJxjwyCSQNAuR · v0.1 = 1797933364-b02e · v0.2 = 1797992731-4906 · v0.3 = 1797995743-14aa · v0.4 = 1797998446-32a4 · v0.5 = 1798001297-21b1. Đăng lại phải kèm shared_live public + artifact_title. Khai báo năng lực: speech, sample, ui (claims all).
 - **GitHub:** https://github.com/Lihyang2003/tienganhdee (nhánh main, công khai). Chơi trên GitHub Pages: https://lihyang2003.github.io/tienganhdee/ (Deploy from branch main, trang gốc chuyển vào game/; trò chuyện Claude không chạy ở đây). Chủ dự án yêu cầu đẩy lên sau mỗi lần xong việc.
 
 ## Quyết định của chủ dự án (2026-12-22)
@@ -70,7 +70,18 @@ Công viên mùa thu, trời nắng có gió (cờ, diều, chong chóng, ống 
 | Cơ thể và sức khoẻ | Nurse Amy, lều sơ cứu (chữ thập xanh, không dùng chữ thập đỏ) | 20 | What's the matter?, I have / he has, hurts | Hỏi anh Dan (ghế gần cầu), báo Amy: He has a headache, mang nước cho Dan |
 | Động vật | Mr. Finn, cho vịt ăn bên sông | 18 | so sánh hơn -er than | Tìm thỏ (bụi cây cạnh thảm dã ngoại, bờ nam), sóc (cây lớn cạnh bàn cờ), rùa (đá giữa sông gần cầu); trả lời: The rabbit is faster than the turtle |
 | Khám phá | 7 biển, 7 đồ vật | 14 | — | — |
-| Thi thử | Mrs. Willow, văn phòng công viên | 10 câu, đạt 7 | — | Mở đường sang Vùng 5 (chưa dựng) |
+| Thi thử | Mrs. Willow, văn phòng công viên | 10 câu, đạt 7 | — | Mở đường sang Vùng 5 |
+
+## Nội dung Vùng 5 · Downtown (A1)
+Phố Main chạy đông–tây, cắt Park Road (x = -14) và Station Road (x = 20). Bờ bắc: ngân hàng, bưu điện, quảng trường (tượng, đài phun nước, bồ câu, toà thị chính), nhà ga có bảng giờ tàu đọc được và tàu chạy ra vào. Bờ nam: hiệu thuốc (chữ thập xanh), tiệm bánh, rạp phim, nhà hàng có bàn ngoài trời, siêu thị, khách sạn. Phía nam: bệnh viện đối diện thư viện, đồn cảnh sát đối diện bảo tàng. Đèn giao thông đổi màu, vạch sang đường, xe chạy trên phố dừng khi có người phía trước, bản đồ thị trấn vẽ đúng vị trí các toà nhà.
+| Chủ đề | Nhân vật | Từ và câu | Ngữ pháp | Nhiệm vụ trong thế giới |
+|---|---|---|---|---|
+| Hỏi đường | Officer Kim, góc Main / Park Road | 19 | câu mệnh lệnh; between, opposite, next to | Tìm túi của Otto (sau tượng), mang trả; chỉ Otto: khách sạn đối diện nhà ga, bưu điện cạnh ngân hàng |
+| Phương tiện | Mr. Ray, quầy vé nhà ga | 19 | by bus / on foot, How do you get to…? | Hỏi Bea (trước hiệu thuốc), Tony (taxi), Nell (đài phun nước); báo Ray: She goes by bike |
+| Cửa hàng và nơi chốn | Ms. Grace, quầy thông tin | 19 | Is there a…? There's one on… | Trả lời bà Lin (có hiệu thuốc trên phố Main), Jim (không có sở thú, có bảo tàng); gửi thư ở hòm thư bưu điện |
+| Nghề nghiệp | Chef Leon, nhà hàng | 19 | a/an + nghề, He works in a… | Mang cơm cho bác sĩ Moore (bệnh viện) và chú Pete (bưu điện); trả lời Leon: She's a doctor. She works in the hospital |
+| Khám phá | 7 biển, 7 đồ vật | 14 | — | — |
+| Thi thử | Mayor Hart, toà thị chính | 10 câu, đạt 7 | — | Mở đường sang Vùng 6 (chưa dựng) |
 
 Từ dọc đường (từ v0.4, `game/js/data_road.js`): mỗi vùng có `W.spots` = chỗ lấp lánh; đi ngang qua là học thêm 1 từ (chip góc phải, bấm để mở thẻ có câu ví dụ), từ vào Sổ từ, lưu trong `save.road`. Không bật khi đang có hội thoại hay bảng mở. Một từ chỉ học một lần dù gặp ở vùng khác. Giọng của từ và câu ví dụ được gom theo `W.spots` trong `world_<vùng>.js`.
 
@@ -83,7 +94,7 @@ Thêm vùng mới: `data_<vùng>.js` (META, NPCS, TOPICS, EXPLORE, TEST, FREE_TA
 - Chạy thử: `node tools/serve.mjs 8731` rồi mở http://127.0.0.1:8731/?dev (window.__mb).
 - Giọng: `node tools/voice_lines.mjs > tools/voice_lines.json` rồi `python tools/gen_voice.py`.
 - Ảnh: `python tools/slice.py`.
-- Chụp kiểm tra: `OUT=<thư mục> node D:/Design/Game/tools/shots.mjs tools/dev/bot.mjs 844 390` (bot chơi trọn chủ đề Chào hỏi + làm bài thi). Vùng 2: `tools/dev/bot2.mjs` (xe buýt sang chợ, trọn 4 chủ đề, thi, tải lại, về Vùng 1); `tools/dev/shot_market.mjs` chụp nhanh. Vùng 3: `tools/dev/bot3.mjs` (xe buýt từ chợ sang trường, trọn 4 chủ đề, thẻ đồng hồ, ngữ pháp, thi, tải lại, về chợ). Vùng 4: `tools/dev/bot4.mjs` (xe buýt từ trường sang công viên, từ dọc đường, 8 góc chụp, trọn 4 chủ đề, thi, tải lại, về trường).
+- Chụp kiểm tra: `OUT=<thư mục> node D:/Design/Game/tools/shots.mjs tools/dev/bot.mjs 844 390` (bot chơi trọn chủ đề Chào hỏi + làm bài thi). Vùng 2: `tools/dev/bot2.mjs` (xe buýt sang chợ, trọn 4 chủ đề, thi, tải lại, về Vùng 1); `tools/dev/shot_market.mjs` chụp nhanh. Vùng 3: `tools/dev/bot3.mjs` (xe buýt từ chợ sang trường, trọn 4 chủ đề, thẻ đồng hồ, ngữ pháp, thi, tải lại, về chợ). Vùng 4: `tools/dev/bot4.mjs` (xe buýt từ trường sang công viên, từ dọc đường, 8 góc chụp, trọn 4 chủ đề, thi, tải lại, về trường). Vùng 5: `tools/dev/bot5.mjs` (xe buýt từ công viên sang Downtown, 10 góc chụp, từ dọc đường, bản đồ, bảng giờ tàu, trọn 4 chủ đề, thi chọn đúng đáp án theo dữ liệu, tải lại, về công viên). Các bot cũ chọn đáp án thi lần lượt nên điểm thi ngẫu nhiên, trượt là bình thường.
 - Đăng: thư mục không gắn vào phiên, nên chép `game/` (trừ vendor) sang scratchpad rồi publish_files.
 
 ## Nhật ký
@@ -91,3 +102,4 @@ Thêm vùng mới: `data_<vùng>.js` (META, NPCS, TOPICS, EXPLORE, TEST, FREE_TA
 - 2026-12-23: Duyệt 1 đồng ý. v0.2 Vùng 2 Sunny Market: 4 chủ đề, 80 từ và câu, quán cà phê vào được, 5 bộ ảnh mới (6 chân dung + 48 thẻ, Codex), 198 câu giọng mới (11 giọng), đổi vùng bằng xe buýt/bản đồ. Bot chơi trọn 4 chủ đề Vùng 2 + thi + tải lại + quay về Vùng 1 không lỗi; bot Vùng 1 vẫn chạy. Đăng lên artifact (đã công khai) và đẩy lên GitHub.
 - 2026-12-23: Duyệt 2 đồng ý. v0.3 Vùng 3 Oak School: 4 chủ đề 78 từ và câu, lớp 1A vào được, tháp đồng hồ, sân bóng, cây sồi, vườn trường; 4 bộ ảnh mới (6 chân dung + 36 thẻ, Codex); 11 giọng mới. Thêm ngữ pháp cho cả 12 chủ đề (thẻ + câu điền), lộ trình từ vựng/ngữ pháp 15 vùng hiện trên Bản đồ, chấm giọng hiểu giờ dạng 10:30. Sửa lỗi bảng mở đè làm kẹt game. Bot Vùng 3 chơi trọn không lỗi; bot Vùng 1 và 2 vẫn chạy. Đăng artifact v0.3 và đẩy GitHub.
 - 2026-12-23: Duyệt 3 đồng ý. v0.4 Vùng 4 Riverside Park: 4 chủ đề 77 từ và câu, sông + cầu gỗ + bến thuyền, trạm thời tiết có bảng dự báo đọc được, sân quần vợt, sân khấu, lều sơ cứu, dã ngoại và diều ở bờ nam; 7 bộ ảnh mới (6 chân dung + 72 thẻ, Codex; chữ thập đỏ trên hộp cứu thương đổi sang xanh). Thêm từ dọc đường (39 từ có ảnh và câu ví dụ) cho cả 4 vùng. 12 giọng mới. Bot Vùng 4 chơi trọn không lỗi; bot Vùng 1 và 3 vẫn chạy. Đăng artifact v0.4 và đẩy GitHub.
+- 2026-12-23: Duyệt 4 đồng ý. v0.5 Vùng 5 Downtown: 4 chủ đề 76 từ và câu, 10 toà nhà có biển tên chạm được, quảng trường + toà thị chính, nhà ga + tàu, bảng giờ tàu, bản đồ thị trấn, đèn giao thông, xe chạy dừng khi có người; 6 bộ ảnh mới (6 chân dung + 60 thẻ, Codex, đã soát không có chữ thập đỏ); 17 từ dọc đường mới (19 chỗ lấp lánh); 14 giọng mới. Bot Vùng 5 chơi trọn và thi đạt, tải lại giữ đúng, console sạch; bot Vùng 1 và 4 vẫn chạy. Đăng artifact v0.5 và đẩy GitHub.

@@ -5608,5 +5608,1565 @@
   "text": "The street lamp is on at night.",
   "who": "",
   "region": "park"
+ },
+ {
+  "key": "kim|Hello! I'm Officer Kim. I help people find their way in Downtown.",
+  "text": "Hello! I'm Officer Kim. I help people find their way in Downtown.",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|Let me teach you how to ask for directions, and how to give them.",
+  "text": "Let me teach you how to ask for directions, and how to give them.",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "|turn left",
+  "text": "turn left",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|turn right",
+  "text": "turn right",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|go straight",
+  "text": "go straight",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|corner",
+  "text": "corner",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|crossing",
+  "text": "crossing",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|map",
+  "text": "map",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|next to",
+  "text": "next to",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|between",
+  "text": "between",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|opposite",
+  "text": "opposite",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|behind",
+  "text": "behind",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|in front of",
+  "text": "in front of",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|street",
+  "text": "street",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Excuse me, where is the bank?",
+  "text": "Excuse me, where is the bank?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Go straight and turn left.",
+  "text": "Go straight and turn left.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Turn right at the corner.",
+  "text": "Turn right at the corner.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's next to the post office.",
+  "text": "It's next to the post office.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's between the bank and the bakery.",
+  "text": "It's between the bank and the bakery.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's opposite the cinema.",
+  "text": "It's opposite the cinema.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's on Main Street.",
+  "text": "It's on Main Street.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|Excuse me, where is the bank?",
+  "text": "Excuse me, where is the bank?",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|How do I get to Town Square?",
+  "text": "How do I get to Town Square?",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|Is it far?",
+  "text": "Is it far?",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "|No, it isn't. It's very near.",
+  "text": "No, it isn't. It's very near.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|Go straight along Main Street, then turn left into Town Square. The bag is behind the statue.",
+  "text": "Go straight along Main Street, then turn left into Town Square. The bag is behind the statue.",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "|You found the bag!",
+  "text": "You found the bag!",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|My bag! Thank you so much! My map and my camera are in it.",
+  "text": "My bag! Thank you so much! My map and my camera are in it.",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|One more thing. Where is the hotel?",
+  "text": "One more thing. Where is the hotel?",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|Opposite the train station. Great, I can see it now!",
+  "text": "Opposite the train station. Great, I can see it now!",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's opposite the train station.",
+  "text": "It's opposite the train station.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's next to the bank.",
+  "text": "It's next to the bank.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's behind the cinema.",
+  "text": "It's behind the cinema.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|And where is the post office? I want to send a postcard.",
+  "text": "And where is the post office? I want to send a postcard.",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|Next to the bank, on Main Street. Thank you, you are very kind!",
+  "text": "Next to the bank, on Main Street. Thank you, you are very kind!",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's opposite the bank.",
+  "text": "It's opposite the bank.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|It's between the hotel and the bank.",
+  "text": "It's between the hotel and the bank.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|Well done! You can give directions like a police officer now.",
+  "text": "Well done! You can give directions like a police officer now.",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|A tourist called Otto lost his bag. Someone found it in Town Square. Can you help him?",
+  "text": "A tourist called Otto lost his bag. Someone found it in Town Square. Can you help him?",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "|Go straight and turn right at the corner.",
+  "text": "Go straight and turn right at the corner.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The bank is next to the post office.",
+  "text": "The bank is next to the post office.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The cinema is between the bakery and the restaurant.",
+  "text": "The cinema is between the bakery and the restaurant.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The hotel is opposite the train station.",
+  "text": "The hotel is opposite the train station.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Turn left at the corner.",
+  "text": "Turn left at the corner.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The cat is in front of the box.",
+  "text": "The cat is in front of the box.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|Good morning! I'm Mr. Ray. I sell tickets at the station.",
+  "text": "Good morning! I'm Mr. Ray. I sell tickets at the station.",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|Trains, buses, taxis… Let me teach you the words for getting around.",
+  "text": "Trains, buses, taxis… Let me teach you the words for getting around.",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "|train",
+  "text": "train",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|taxi",
+  "text": "taxi",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|motorbike",
+  "text": "motorbike",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|on foot",
+  "text": "on foot",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|plane",
+  "text": "plane",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|ship",
+  "text": "ship",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|ticket",
+  "text": "ticket",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|train station",
+  "text": "train station",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|bus stop",
+  "text": "bus stop",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|subway",
+  "text": "subway",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|tram",
+  "text": "tram",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|How do you get to work?",
+  "text": "How do you get to work?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|I go by bus.",
+  "text": "I go by bus.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|I go on foot.",
+  "text": "I go on foot.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She goes to work by bike.",
+  "text": "She goes to work by bike.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|A ticket to Harbor Beach, please.",
+  "text": "A ticket to Harbor Beach, please.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|What time does the train leave?",
+  "text": "What time does the train leave?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Platform two.",
+  "text": "Platform two.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|How do you get to work?",
+  "text": "How do you get to work?",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|How do you get to school?",
+  "text": "How do you get to school?",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|What time does the train leave?",
+  "text": "What time does the train leave?",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "|At quarter past ten.",
+  "text": "At quarter past ten.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|First, ask Bea. She is in front of the pharmacy, on Main Street.",
+  "text": "First, ask Bea. She is in front of the pharmacy, on Main Street.",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "bea|How do I get to work? By bike, every day! It is fast and cheap.",
+  "text": "How do I get to work? By bike, every day! It is fast and cheap.",
+  "who": "bea",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|Next, ask Tony. He is next to his yellow taxi on Station Road, next to the supermarket.",
+  "text": "Next, ask Tony. He is next to his yellow taxi on Station Road, next to the supermarket.",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "tony|I'm a taxi driver, so I go to work by taxi, of course!",
+  "text": "I'm a taxi driver, so I go to work by taxi, of course!",
+  "who": "tony",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|And ask Nell. She is in Town Square, next to the fountain.",
+  "text": "And ask Nell. She is in Town Square, next to the fountain.",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "nell|I live very near, so I go to work on foot. I love walking.",
+  "text": "I live very near, so I go to work on foot. I love walking.",
+  "who": "nell",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|Thank you! So, how does Bea get to work?",
+  "text": "Thank you! So, how does Bea get to work?",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|By bike. And Tony by taxi, and Nell on foot. Perfect!",
+  "text": "By bike. And Tony by taxi, and Nell on foot. Perfect!",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "|She goes by bike.",
+  "text": "She goes by bike.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She go by bike.",
+  "text": "She go by bike.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She goes on bike.",
+  "text": "She goes on bike.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|Here is a free ticket to Harbor Beach for you. The train leaves from platform two!",
+  "text": "Here is a free ticket to Harbor Beach for you. The train leaves from platform two!",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|The town wants to know how people get to work. Can you ask three people for me?",
+  "text": "The town wants to know how people get to work. Can you ask three people for me?",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "|How do you get to work? I go by train.",
+  "text": "How do you get to work? I go by train.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|He goes to school on foot.",
+  "text": "He goes to school on foot.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|How does she get to the station? By taxi.",
+  "text": "How does she get to the station? By taxi.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|I go to work by bus.",
+  "text": "I go to work by bus.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|He walks. He goes on foot.",
+  "text": "He walks. He goes on foot.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|How does she get to work?",
+  "text": "How does she get to work?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She goes to work by train.",
+  "text": "She goes to work by train.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Welcome to Downtown! I'm Mrs. Grace from the tourist information desk.",
+  "text": "Welcome to Downtown! I'm Mrs. Grace from the tourist information desk.",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Let's learn the names of places in town.",
+  "text": "Let's learn the names of places in town.",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "|bank",
+  "text": "bank",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|post office",
+  "text": "post office",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|pharmacy",
+  "text": "pharmacy",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|bakery",
+  "text": "bakery",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|cinema",
+  "text": "cinema",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|supermarket",
+  "text": "supermarket",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|hospital",
+  "text": "hospital",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|library",
+  "text": "library",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|restaurant",
+  "text": "restaurant",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|hotel",
+  "text": "hotel",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|police station",
+  "text": "police station",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|museum",
+  "text": "museum",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Is there a bank near here?",
+  "text": "Is there a bank near here?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Yes, there is.",
+  "text": "Yes, there is.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|No, there isn't.",
+  "text": "No, there isn't.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|There's one on Main Street.",
+  "text": "There's one on Main Street.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Are there any shops near here?",
+  "text": "Are there any shops near here?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Where can I buy bread?",
+  "text": "Where can I buy bread?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|At the bakery.",
+  "text": "At the bakery.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Is there a pharmacy near here?",
+  "text": "Is there a pharmacy near here?",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "|Yes, there is. There's one on Main Street.",
+  "text": "Yes, there is. There's one on Main Street.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Is there a zoo near here?",
+  "text": "Is there a zoo near here?",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Where can I buy bread?",
+  "text": "Where can I buy bread?",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "lin|Excuse me. I have a cold. Is there a pharmacy near here?",
+  "text": "Excuse me. I have a cold. Is there a pharmacy near here?",
+  "who": "lin",
+  "region": "downtown"
+ },
+ {
+  "key": "lin|On Main Street. Thank you, dear!",
+  "text": "On Main Street. Thank you, dear!",
+  "who": "lin",
+  "region": "downtown"
+ },
+ {
+  "key": "|Yes, it is. On Main Street.",
+  "text": "Yes, it is. On Main Street.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "jim|Hi! Is there a zoo near here? I love animals.",
+  "text": "Hi! Is there a zoo near here? I love animals.",
+  "who": "jim",
+  "region": "downtown"
+ },
+ {
+  "key": "jim|A museum? With dinosaurs? Great, I want to go!",
+  "text": "A museum? With dinosaurs? Great, I want to go!",
+  "who": "jim",
+  "region": "downtown"
+ },
+ {
+  "key": "|No, there isn't. But there's a museum.",
+  "text": "No, there isn't. But there's a museum.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Yes, there is. It's next to the bank.",
+  "text": "Yes, there is. It's next to the bank.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|No, it isn't.",
+  "text": "No, it isn't.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Last thing: please post this letter for me. The post office is on Main Street, next to the bank. The mailbox is in front of it.",
+  "text": "Last thing: please post this letter for me. The post office is on Main Street, next to the bank. The mailbox is in front of it.",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "|You posted the letter!",
+  "text": "You posted the letter!",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Thank you! You know Downtown very well now. Here is a free map for you.",
+  "text": "Thank you! You know Downtown very well now. Here is a free map for you.",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|So many tourists today! Can you help me answer their questions? Look at the town map next to my desk.",
+  "text": "So many tourists today! Can you help me answer their questions? Look at the town map next to my desk.",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "|Is there a bank near here? Yes, there is. There's one on Main Street.",
+  "text": "Is there a bank near here? Yes, there is. There's one on Main Street.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Is there a swimming pool? No, there isn't.",
+  "text": "Is there a swimming pool? No, there isn't.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Are there any restaurants near here? Yes, there are.",
+  "text": "Are there any restaurants near here? Yes, there are.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Is there a bakery near here?",
+  "text": "Is there a bakery near here?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Is there a zoo? No, there isn't.",
+  "text": "Is there a zoo? No, there isn't.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Is there a bank? Yes, there is.",
+  "text": "Is there a bank? Yes, there is.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|Bonjour! I'm Chef Leon. I'm a cook. I work in this restaurant.",
+  "text": "Bonjour! I'm Chef Leon. I'm a cook. I work in this restaurant.",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|Everybody in town has a job. Let me teach you the names of jobs.",
+  "text": "Everybody in town has a job. Let me teach you the names of jobs.",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|job",
+  "text": "job",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|doctor",
+  "text": "doctor",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|driver",
+  "text": "driver",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|cook",
+  "text": "cook",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|police officer",
+  "text": "police officer",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|teacher",
+  "text": "teacher",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|farmer",
+  "text": "farmer",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|waiter",
+  "text": "waiter",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|shop assistant",
+  "text": "shop assistant",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|firefighter",
+  "text": "firefighter",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|mail carrier",
+  "text": "mail carrier",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|office worker",
+  "text": "office worker",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|artist",
+  "text": "artist",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|What do you do?",
+  "text": "What do you do?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|I'm a teacher.",
+  "text": "I'm a teacher.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|What does she do?",
+  "text": "What does she do?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She's a doctor.",
+  "text": "She's a doctor.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|He works in a hospital.",
+  "text": "He works in a hospital.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She works at the bank.",
+  "text": "She works at the bank.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|What do you do?",
+  "text": "What do you do?",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|I'm an office worker.",
+  "text": "I'm an office worker.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|What does he do?",
+  "text": "What does he do?",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|He's a police officer.",
+  "text": "He's a police officer.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|Where does she work?",
+  "text": "Where does she work?",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|She works in a hospital.",
+  "text": "She works in a hospital.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|This lunch is for Dr. Moore. She's a doctor. She works in the hospital on Park Road.",
+  "text": "This lunch is for Dr. Moore. She's a doctor. She works in the hospital on Park Road.",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "moore|Lunch from Chef Leon? Thank you! I am very busy today.",
+  "text": "Lunch from Chef Leon? Thank you! I am very busy today.",
+  "who": "moore",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|This one is for Pete. He's a mail carrier. He works at the post office.",
+  "text": "This one is for Pete. He's a mail carrier. He works at the post office.",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "pete|Lunch! Great, I am so hungry. I walk all day with the letters.",
+  "text": "Lunch! Great, I am so hungry. I walk all day with the letters.",
+  "who": "pete",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|Thank you! Tell me, what does Dr. Moore do?",
+  "text": "Thank you! Tell me, what does Dr. Moore do?",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|Exactly! You are a great helper.",
+  "text": "Exactly! You are a great helper.",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|She's a doctor. She works in the hospital.",
+  "text": "She's a doctor. She works in the hospital.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She's doctor. She works in the hospital.",
+  "text": "She's doctor. She works in the hospital.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She's a doctor. She work in the hospital.",
+  "text": "She's a doctor. She work in the hospital.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|Here, take this lunch box. It is for you! Bon appétit!",
+  "text": "Here, take this lunch box. It is for you! Bon appétit!",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|It is lunch time, and I have two lunch boxes to deliver. Can you help me?",
+  "text": "It is lunch time, and I have two lunch boxes to deliver. Can you help me?",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|What do you do? I'm a waiter.",
+  "text": "What do you do? I'm a waiter.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|What does she do? She's an artist.",
+  "text": "What does she do? She's an artist.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|He works in a restaurant.",
+  "text": "He works in a restaurant.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She's an artist.",
+  "text": "She's an artist.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|He's a doctor.",
+  "text": "He's a doctor.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|What does he do?",
+  "text": "What does he do?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Main Street",
+  "text": "Main Street",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Park Road",
+  "text": "Park Road",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Station Road",
+  "text": "Station Road",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Town Square",
+  "text": "Town Square",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Town Hall",
+  "text": "Town Hall",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Open: 7 a.m. – 6 p.m.",
+  "text": "Open: 7 a.m. – 6 p.m.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Wait for the green light.",
+  "text": "Wait for the green light.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|statue",
+  "text": "statue",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|traffic lights",
+  "text": "traffic lights",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|town map",
+  "text": "town map",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|bread",
+  "text": "bread",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|Hello! I'm Mayor Hart. Welcome to the Town Hall.",
+  "text": "Hello! I'm Mayor Hart. Welcome to the Town Hall.",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|Pass this test, and the bus to Harbor Beach is yours.",
+  "text": "Pass this test, and the bus to Harbor Beach is yours.",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|Excuse me, where is the library?",
+  "text": "Excuse me, where is the library?",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "kim|Go straight and turn right. It is opposite the hospital.",
+  "text": "Go straight and turn right. It is opposite the hospital.",
+  "who": "kim",
+  "region": "downtown"
+ },
+ {
+  "key": "ray|How do you get to work, Pete?",
+  "text": "How do you get to work, Pete?",
+  "who": "ray",
+  "region": "downtown"
+ },
+ {
+  "key": "pete|I go on foot. I never take the bus.",
+  "text": "I go on foot. I never take the bus.",
+  "who": "pete",
+  "region": "downtown"
+ },
+ {
+  "key": "lin|Is there a bakery near here?",
+  "text": "Is there a bakery near here?",
+  "who": "lin",
+  "region": "downtown"
+ },
+ {
+  "key": "grace|Yes, there is. There's one next to the pharmacy.",
+  "text": "Yes, there is. There's one next to the pharmacy.",
+  "who": "grace",
+  "region": "downtown"
+ },
+ {
+  "key": "leon|My sister is a firefighter, and my brother is a farmer.",
+  "text": "My sister is a firefighter, and my brother is a farmer.",
+  "who": "leon",
+  "region": "downtown"
+ },
+ {
+  "key": "|TRAINS · MAPLE BAY STATION. Harbor Beach: 10:15 · Platform 2. Green Hills: 11:30 · Platform 1. City Center: 12:45 · Platform 3",
+  "text": "TRAINS · MAPLE BAY STATION. Harbor Beach: 10:15 · Platform 2. Green Hills: 11:30 · Platform 1. City Center: 12:45 · Platform 3",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Hi, I'm Tony. I'm a taxi driver. I work every day from eight to six. My wife is a nurse. She works in the hospital. She goes to work by bus.",
+  "text": "Hi, I'm Tony. I'm a taxi driver. I work every day from eight to six. My wife is a nurse. She works in the hospital. She goes to work by bus.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She's a teacher.",
+  "text": "She's a teacher.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She goes by bus.",
+  "text": "She goes by bus.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|What does he do?",
+  "text": "What does he do?",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|Congratulations! You passed. Enjoy your trip to Harbor Beach!",
+  "text": "Congratulations! You passed. Enjoy your trip to Harbor Beach!",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|Not bad! Practice a little more and come back.",
+  "text": "Not bad! Practice a little more and come back.",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|Tell me about your town. What places are there? How do you get to work?",
+  "text": "Tell me about your town. What places are there? How do you get to work?",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "otto|This town is beautiful. I want to take a photo of the statue.",
+  "text": "This town is beautiful. I want to take a photo of the statue.",
+  "who": "otto",
+  "region": "downtown"
+ },
+ {
+  "key": "bea|Look at my new bike! It is red and very fast.",
+  "text": "Look at my new bike! It is red and very fast.",
+  "who": "bea",
+  "region": "downtown"
+ },
+ {
+  "key": "tony|Taxi! Where do you want to go?",
+  "text": "Taxi! Where do you want to go?",
+  "who": "tony",
+  "region": "downtown"
+ },
+ {
+  "key": "nell|I walk to work every day. It is good for me.",
+  "text": "I walk to work every day. It is good for me.",
+  "who": "nell",
+  "region": "downtown"
+ },
+ {
+  "key": "lin|The pharmacy is very good. I feel better now.",
+  "text": "The pharmacy is very good. I feel better now.",
+  "who": "lin",
+  "region": "downtown"
+ },
+ {
+  "key": "jim|The museum is opposite the police station. I can go there now!",
+  "text": "The museum is opposite the police station. I can go there now!",
+  "who": "jim",
+  "region": "downtown"
+ },
+ {
+  "key": "moore|I work in the hospital. I am a doctor.",
+  "text": "I work in the hospital. I am a doctor.",
+  "who": "moore",
+  "region": "downtown"
+ },
+ {
+  "key": "pete|I bring letters to every house in Maple Bay.",
+  "text": "I bring letters to every house in Maple Bay.",
+  "who": "pete",
+  "region": "downtown"
+ },
+ {
+  "key": "sol|I'm a waiter. Would you like a table?",
+  "text": "I'm a waiter. Would you like a table?",
+  "who": "sol",
+  "region": "downtown"
+ },
+ {
+  "key": "hart|Please learn the four topics in Downtown first. Then come back for the test.",
+  "text": "Please learn the four topics in Downtown first. Then come back for the test.",
+  "who": "hart",
+  "region": "downtown"
+ },
+ {
+  "key": "|Welcome to Downtown!",
+  "text": "Welcome to Downtown!",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Harbor Beach: 10:15 · Platform 2",
+  "text": "Harbor Beach: 10:15 · Platform 2",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Green Hills: 11:30 · Platform 1",
+  "text": "Green Hills: 11:30 · Platform 1",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|City Center: 12:45 · Platform 3",
+  "text": "City Center: 12:45 · Platform 3",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|bag",
+  "text": "bag",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|letter",
+  "text": "letter",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|lunch box",
+  "text": "lunch box",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the town hall.",
+  "text": "The bus leaves after you pass the test at the town hall.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|There is a statue in the town square.",
+  "text": "There is a statue in the town square.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|pigeon",
+  "text": "pigeon",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The pigeons eat bread in the square.",
+  "text": "The pigeons eat bread in the square.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|street sign",
+  "text": "street sign",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Read the street sign: Main Street.",
+  "text": "Read the street sign: Main Street.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|shop window",
+  "text": "shop window",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Look at the cakes in the shop window!",
+  "text": "Look at the cakes in the shop window!",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|newspaper",
+  "text": "newspaper",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|My grandpa reads the newspaper every morning.",
+  "text": "My grandpa reads the newspaper every morning.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|flower pot",
+  "text": "flower pot",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|There is a flower pot next to the door.",
+  "text": "There is a flower pot next to the door.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|umbrella",
+  "text": "umbrella",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Take an umbrella. It is rainy.",
+  "text": "Take an umbrella. It is rainy.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|window",
+  "text": "window",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Open the window, please.",
+  "text": "Open the window, please.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|door",
+  "text": "door",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The door is red.",
+  "text": "The door is red.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|stairs",
+  "text": "stairs",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Go up the stairs to the town hall.",
+  "text": "Go up the stairs to the town hall.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|balcony",
+  "text": "balcony",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|She has flowers on her balcony.",
+  "text": "She has flowers on her balcony.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|chimney",
+  "text": "chimney",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|There is smoke from the chimney.",
+  "text": "There is smoke from the chimney.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Stop! The traffic light is red.",
+  "text": "Stop! The traffic light is red.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|fountain",
+  "text": "fountain",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The fountain is in the middle of the square.",
+  "text": "The fountain is in the middle of the square.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|car",
+  "text": "car",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The blue car is fast.",
+  "text": "The blue car is fast.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|mailbox",
+  "text": "mailbox",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|Put the letter in the mailbox.",
+  "text": "Put the letter in the mailbox.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|bicycle",
+  "text": "bicycle",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|I go to work by bicycle.",
+  "text": "I go to work by bicycle.",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "downtown"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "downtown"
  }
 ]

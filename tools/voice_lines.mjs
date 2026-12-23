@@ -3,7 +3,7 @@
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
 const D = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'game', 'js');
-const REG = ['street', 'market', 'school', 'park'];
+const REG = ['street', 'market', 'school', 'park', 'downtown'];
 const { ROAD } = await import(pathToFileURL(path.join(D, 'data_road.js')).href);
 import fs from 'node:fs';
 const out = new Map();

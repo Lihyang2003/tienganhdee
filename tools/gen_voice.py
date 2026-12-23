@@ -43,6 +43,14 @@ VOICES = {
     'jack': ('en-HK-SamNeural', -4, -6), 'rita': ('en-US-EmmaNeural', 4, 4),
     'sue': ('en-NG-EzinneNeural', -14, -6), 'lee': ('en-TZ-ElimuNeural', -10, -12),
     'pia': ('en-US-AnaNeural', 4, 14), 'dan': ('en-KE-ChilembaNeural', -4, -4),
+    # Vùng 5 · Downtown
+    'kim': ('en-GB-SoniaNeural', -2, 0), 'ray': ('en-GB-RyanNeural', -8, -8),
+    'grace': ('en-GB-LibbyNeural', 0, 2), 'leon': ('en-US-ChristopherNeural', -4, -6),
+    'hart': ('en-GB-ThomasNeural', -8, -10), 'otto': ('en-ZA-LukeNeural', 0, -4),
+    'bea': ('en-AU-NatashaNeural', 2, 4), 'tony': ('en-US-SteffanNeural', 2, -10),
+    'nell': ('en-ZA-LeahNeural', 2, 6), 'lin': ('en-HK-YanNeural', -6, -4),
+    'jim': ('en-US-EricNeural', 0, -4), 'moore': ('en-US-MichelleNeural', -2, -6),
+    'pete': ('en-IN-PrabhatNeural', -2, -8), 'sol': ('en-PH-JamesNeural', 0, 0),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 

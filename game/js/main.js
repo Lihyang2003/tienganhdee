@@ -18,6 +18,7 @@ const REG = {
   market: { data: () => import('./data_market.js'), world: () => import('./world_market.js').then(m => m.buildMarket), topics: ['money', 'fruit', 'clothes', 'cafe'] },
   school: { data: () => import('./data_school.js'), world: () => import('./world_school.js').then(m => m.buildSchool), topics: ['supplies', 'time', 'routine', 'subjects'] },
   park: { data: () => import('./data_park.js'), world: () => import('./world_park.js').then(m => m.buildPark), topics: ['weather', 'hobbies', 'health', 'animals'] },
+  downtown: { data: () => import('./data_downtown.js'), world: () => import('./world_downtown.js').then(m => m.buildDowntown), topics: ['directions', 'transport', 'places', 'jobs'] },
 };
 const regInfo = id => REGIONS.find(r => r.id === id);
 const built = id => !!REG[id];
