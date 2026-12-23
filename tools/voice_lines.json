@@ -210,6 +210,12 @@
   "region": "street"
  },
  {
+  "key": "|It's nice to meet you.",
+  "text": "It's nice to meet you.",
+  "who": "",
+  "region": "street"
+ },
+ {
   "key": "leo|Hey! I'm Leo. What's your name?",
   "text": "Hey! I'm Leo. What's your name?",
   "who": "leo",
@@ -351,6 +357,36 @@
   "key": "leo|Thanks, my friend! You are a good student.",
   "text": "Thanks, my friend! You are a good student.",
   "who": "leo",
+  "region": "street"
+ },
+ {
+  "key": "|What's your name? My name is Leo.",
+  "text": "What's your name? My name is Leo.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Where are you from? I'm from Vietnam.",
+  "text": "Where are you from? I'm from Vietnam.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|How old are you? I'm twenty.",
+  "text": "How old are you? I'm twenty.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|How old are you? I am sixteen.",
+  "text": "How old are you? I am sixteen.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I am a student.",
+  "text": "I am a student.",
+  "who": "",
   "region": "street"
  },
  {
@@ -507,6 +543,36 @@
   "key": "emma|Thank you! You are like family now.",
   "text": "Thank you! You are like family now.",
   "who": "emma",
+  "region": "street"
+ },
+ {
+  "key": "|This is my mother. She is a teacher.",
+  "text": "This is my mother. She is a teacher.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Do you have a sister? Yes, I do.",
+  "text": "Do you have a sister? Yes, I do.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|This is my father. He is a doctor.",
+  "text": "This is my father. He is a doctor.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|This is my sister. She is ten.",
+  "text": "This is my sister. She is ten.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Do you have a brother? No, I don't.",
+  "text": "Do you have a brother? No, I don't.",
+  "who": "",
   "region": "street"
  },
  {
@@ -687,6 +753,42 @@
   "key": "patel|Wonderful! You know every room in the house.",
   "text": "Wonderful! You know every room in the house.",
   "who": "patel",
+  "region": "street"
+ },
+ {
+  "key": "|There is a bed in my room.",
+  "text": "There is a bed in my room.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|There are two chairs in the kitchen.",
+  "text": "There are two chairs in the kitchen.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The cat is under the table.",
+  "text": "The cat is under the table.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|There is a lamp on the table.",
+  "text": "There is a lamp on the table.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|There are three bedrooms.",
+  "text": "There are three bedrooms.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The ball is under the bed.",
+  "text": "The ball is under the bed.",
+  "who": "",
   "region": "street"
  },
  {
@@ -1236,6 +1338,30 @@
   "region": "market"
  },
  {
+  "key": "|How much is the kite? It is eight dollars.",
+  "text": "How much is the kite? It is eight dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|How much are the balloons? They're two dollars.",
+  "text": "How much are the balloons? They're two dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|How much are the balloons?",
+  "text": "How much are the balloons?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|How much is the hat? It's ten dollars.",
+  "text": "How much is the hat? It's ten dollars.",
+  "who": "",
+  "region": "market"
+ },
+ {
   "key": "ivy|Good morning! Everything here is fresh from my farm.",
   "text": "Good morning! Everything here is fresh from my farm.",
   "who": "ivy",
@@ -1428,6 +1554,24 @@
   "region": "market"
  },
  {
+  "key": "|Do you like bananas? Yes, I do.",
+  "text": "Do you like bananas? Yes, I do.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Do you like grapes? Yes, I do.",
+  "text": "Do you like grapes? Yes, I do.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I like tomatoes.",
+  "text": "I like tomatoes.",
+  "who": "",
+  "region": "market"
+ },
+ {
   "key": "nina|Hi! Do you like my clothes? I make them all!",
   "text": "Hi! Do you like my clothes? I make them all!",
   "who": "nina",
@@ -1611,6 +1755,30 @@
   "key": "nina|Thank you so much! Here, take this green scarf. It is a gift.",
   "text": "Thank you so much! Here, take this green scarf. It is a gift.",
   "who": "nina",
+  "region": "market"
+ },
+ {
+  "key": "|She's wearing a yellow dress.",
+  "text": "She's wearing a yellow dress.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|What color is it? It's green.",
+  "text": "What color is it? It's green.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'm wearing a black jacket.",
+  "text": "I'm wearing a black jacket.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|What color is your hat?",
+  "text": "What color is your hat?",
+  "who": "",
   "region": "market"
  },
  {
@@ -1827,6 +1995,36 @@
   "key": "lucas|You are a great waiter! Have a hot chocolate. It is on me.",
   "text": "You are a great waiter! Have a hot chocolate. It is on me.",
   "who": "lucas",
+  "region": "market"
+ },
+ {
+  "key": "|Can I have a glass of milk?",
+  "text": "Can I have a glass of milk?",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|A piece of cake, please.",
+  "text": "A piece of cake, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'd like a glass of orange juice.",
+  "text": "I'd like a glass of orange juice.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|A piece of chocolate cake, please.",
+  "text": "A piece of chocolate cake, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|I'd like a coffee, please.",
+  "text": "I'd like a coffee, please.",
+  "who": "",
   "region": "market"
  },
  {
@@ -2076,12 +2274,6 @@
   "region": "market"
  },
  {
-  "key": "|Oak School is coming soon!",
-  "text": "Oak School is coming soon!",
-  "who": "",
-  "region": "market"
- },
- {
   "key": "|Where do you want to go?",
   "text": "Where do you want to go?",
   "who": "",
@@ -2146,5 +2338,1373 @@
   "text": "This part of town is coming soon!",
   "who": "",
   "region": "market"
+ },
+ {
+  "key": "brown|Good morning! I'm Mr. Brown. Welcome to Oak School!",
+  "text": "Good morning! I'm Mr. Brown. Welcome to Oak School!",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "brown|This is my classroom. Let me show you the things we use at school.",
+  "text": "This is my classroom. Let me show you the things we use at school.",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|pen",
+  "text": "pen",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|pencil",
+  "text": "pencil",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|ruler",
+  "text": "ruler",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|eraser",
+  "text": "eraser",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|notebook",
+  "text": "notebook",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|book",
+  "text": "book",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|schoolbag",
+  "text": "schoolbag",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|scissors",
+  "text": "scissors",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|glue",
+  "text": "glue",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|crayons",
+  "text": "crayons",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|desk",
+  "text": "desk",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|board",
+  "text": "board",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What's this?",
+  "text": "What's this?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's a ruler.",
+  "text": "It's a ruler.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What are these?",
+  "text": "What are these?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|They're crayons.",
+  "text": "They're crayons.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Is this your pen?",
+  "text": "Is this your pen?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Can I borrow your eraser?",
+  "text": "Can I borrow your eraser?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Open your book, please.",
+  "text": "Open your book, please.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Close your book.",
+  "text": "Close your book.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Sit down, please.",
+  "text": "Sit down, please.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "brown|What's this?",
+  "text": "What's this?",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|It's a pencil.",
+  "text": "It's a pencil.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "brown|What are these?",
+  "text": "What are these?",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|They're scissors.",
+  "text": "They're scissors.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "brown|Can I borrow your ruler?",
+  "text": "Can I borrow your ruler?",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|Yes, of course. Here you are.",
+  "text": "Yes, of course. Here you are.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "brown|Is this your schoolbag?",
+  "text": "Is this your schoolbag?",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|Yes, it is. Thank you!",
+  "text": "Yes, it is. Thank you!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "brown|First, I need my long ruler. It is on the bookshelf, next to the globe.",
+  "text": "First, I need my long ruler. It is on the bookshelf, next to the globe.",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|You found the ruler!",
+  "text": "You found the ruler!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "kai|Excuse me, what are these? They are in a yellow box.",
+  "text": "Excuse me, what are these? They are in a yellow box.",
+  "who": "kai",
+  "region": "school"
+ },
+ {
+  "key": "kai|Crayons! Thank you. I love drawing.",
+  "text": "Crayons! Thank you. I love drawing.",
+  "who": "kai",
+  "region": "school"
+ },
+ {
+  "key": "|It's a crayon.",
+  "text": "It's a crayon.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "zoe|Hi! Is this your pen? It was on the floor.",
+  "text": "Hi! Is this your pen? It was on the floor.",
+  "who": "zoe",
+  "region": "school"
+ },
+ {
+  "key": "zoe|You are welcome. Here you are.",
+  "text": "You are welcome. Here you are.",
+  "who": "zoe",
+  "region": "school"
+ },
+ {
+  "key": "|Yes, they are.",
+  "text": "Yes, they are.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Yes, I am.",
+  "text": "Yes, I am.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "brown|Thank you! Now my classroom is ready. Take this notebook. It is a gift.",
+  "text": "Thank you! Now my classroom is ready. Take this notebook. It is a gift.",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "brown|Class starts soon, but my classroom is a mess! Can you help me?",
+  "text": "Class starts soon, but my classroom is a mess! Can you help me?",
+  "who": "brown",
+  "region": "school"
+ },
+ {
+  "key": "|What's this? It's a notebook.",
+  "text": "What's this? It's a notebook.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What are these? They're pencils.",
+  "text": "What are these? They're pencils.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's an eraser.",
+  "text": "It's an eraser.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What are these? They're crayons.",
+  "text": "What are these? They're crayons.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What's this? It's an eraser.",
+  "text": "What's this? It's an eraser.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What's this? It's a ruler.",
+  "text": "What's this? It's a ruler.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "hall|Hello, dear! I'm Mrs. Hall. I know every time and every day at this school.",
+  "text": "Hello, dear! I'm Mrs. Hall. I know every time and every day at this school.",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "hall|Let's learn how to tell the time, and the days of the week.",
+  "text": "Let's learn how to tell the time, and the days of the week.",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "|clock",
+  "text": "clock",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What time is it?",
+  "text": "What time is it?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's one o'clock.",
+  "text": "It's one o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's seven o'clock.",
+  "text": "It's seven o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's half past ten.",
+  "text": "It's half past ten.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's quarter past two.",
+  "text": "It's quarter past two.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Monday, Tuesday, Wednesday",
+  "text": "Monday, Tuesday, Wednesday",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Thursday, Friday",
+  "text": "Thursday, Friday",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Saturday, Sunday",
+  "text": "Saturday, Sunday",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|weekend",
+  "text": "weekend",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|today",
+  "text": "today",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|tomorrow",
+  "text": "tomorrow",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What day is it today?",
+  "text": "What day is it today?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's Monday.",
+  "text": "It's Monday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|timetable",
+  "text": "timetable",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The class is at nine o'clock.",
+  "text": "The class is at nine o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I have music on Monday.",
+  "text": "I have music on Monday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Don't be late!",
+  "text": "Don't be late!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "hall|What time is it?",
+  "text": "What time is it?",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "hall|What day is it today?",
+  "text": "What day is it today?",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "|It's Friday.",
+  "text": "It's Friday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "hall|When is the art class?",
+  "text": "When is the art class?",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "|It's on Wednesday.",
+  "text": "It's on Wednesday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "max|Hi! What time is the music class?",
+  "text": "Hi! What time is the music class?",
+  "who": "max",
+  "region": "school"
+ },
+ {
+  "key": "max|Half past ten. Great, I have my guitar!",
+  "text": "Half past ten. Great, I have my guitar!",
+  "who": "max",
+  "region": "school"
+ },
+ {
+  "key": "|It's at half past ten.",
+  "text": "It's at half past ten.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's at half past two.",
+  "text": "It's at half past two.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's on ten o'clock.",
+  "text": "It's on ten o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "nora|Excuse me, what day is the art club?",
+  "text": "Excuse me, what day is the art club?",
+  "who": "nora",
+  "region": "school"
+ },
+ {
+  "key": "nora|On Wednesday. Thank you!",
+  "text": "On Wednesday. Thank you!",
+  "who": "nora",
+  "region": "school"
+ },
+ {
+  "key": "|It's at Wednesday.",
+  "text": "It's at Wednesday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's on Monday.",
+  "text": "It's on Monday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "grey|My watch is broken. What time is it now?",
+  "text": "My watch is broken. What time is it now?",
+  "who": "grey",
+  "region": "school"
+ },
+ {
+  "key": "grey|Two o'clock? Oh no, I'm late! Thank you.",
+  "text": "Two o'clock? Oh no, I'm late! Thank you.",
+  "who": "grey",
+  "region": "school"
+ },
+ {
+  "key": "|It's two o'clock.",
+  "text": "It's two o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's twelve o'clock.",
+  "text": "It's twelve o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|It's half past two.",
+  "text": "It's half past two.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "hall|Wonderful! You know the times and the days now. Thank you, dear.",
+  "text": "Wonderful! You know the times and the days now. Thank you, dear.",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "hall|The students ask me questions all day! Can you help them? Read the timetable board next to my desk, and look at the big clock.",
+  "text": "The students ask me questions all day! Can you help them? Read the timetable board next to my desk, and look at the big clock.",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "|What time is it? It's two o'clock.",
+  "text": "What time is it? It's two o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The music class is at half past ten.",
+  "text": "The music class is at half past ten.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The art club is on Wednesday.",
+  "text": "The art club is on Wednesday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I have art on Friday.",
+  "text": "I have art on Friday.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "tom|Hey! I'm Tom. I play football, and I write for the school newspaper.",
+  "text": "Hey! I'm Tom. I play football, and I write for the school newspaper.",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "tom|Today I want to write about a day at school. Let me teach you some words first.",
+  "text": "Today I want to write about a day at school. Let me teach you some words first.",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "|get up",
+  "text": "get up",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|brush my teeth",
+  "text": "brush my teeth",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|take a shower",
+  "text": "take a shower",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|have breakfast",
+  "text": "have breakfast",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|go to school",
+  "text": "go to school",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|have lunch",
+  "text": "have lunch",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|play football",
+  "text": "play football",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|do my homework",
+  "text": "do my homework",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|have dinner",
+  "text": "have dinner",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|watch TV",
+  "text": "watch TV",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|read a book",
+  "text": "read a book",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|go to bed",
+  "text": "go to bed",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I get up at six o'clock.",
+  "text": "I get up at six o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I go to school by bike.",
+  "text": "I go to school by bike.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|She gets up at seven o'clock.",
+  "text": "She gets up at seven o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|He has lunch at school.",
+  "text": "He has lunch at school.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I always have breakfast.",
+  "text": "I always have breakfast.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I never watch TV in the morning.",
+  "text": "I never watch TV in the morning.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What time do you get up?",
+  "text": "What time do you get up?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "tom|What time do you get up?",
+  "text": "What time do you get up?",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "tom|How do you go to school?",
+  "text": "How do you go to school?",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "|I go to school by bus.",
+  "text": "I go to school by bus.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "tom|Do you have breakfast?",
+  "text": "Do you have breakfast?",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "|Yes, I always have breakfast.",
+  "text": "Yes, I always have breakfast.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "tom|I want to write about my friend Lucy. She's under the big oak tree. She's reading a book. Can you ask her about her day?",
+  "text": "I want to write about my friend Lucy. She's under the big oak tree. She's reading a book. Can you ask her about her day?",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "lucy|My day? I get up at six o'clock. I go to school by bike. After school, I play football with Tom. I go to bed at nine.",
+  "text": "My day? I get up at six o'clock. I go to school by bike. After school, I play football with Tom. I go to bed at nine.",
+  "who": "lucy",
+  "region": "school"
+ },
+ {
+  "key": "tom|So, what time does Lucy get up?",
+  "text": "So, what time does Lucy get up?",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "tom|Six o’clock! That is early.",
+  "text": "Six o’clock! That is early.",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "|She gets up at six o'clock.",
+  "text": "She gets up at six o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|She get up at six o'clock.",
+  "text": "She get up at six o'clock.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "tom|And how does she go to school?",
+  "text": "And how does she go to school?",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "tom|By bike. Perfect, my story is ready!",
+  "text": "By bike. Perfect, my story is ready!",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "|She goes to school by bike.",
+  "text": "She goes to school by bike.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|She go to school by bike.",
+  "text": "She go to school by bike.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|She goes to school by bus.",
+  "text": "She goes to school by bus.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "tom|Thanks a lot! You are a great reporter. Come and play football with us after school!",
+  "text": "Thanks a lot! You are a great reporter. Come and play football with us after school!",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "|He goes to school by bus.",
+  "text": "He goes to school by bus.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I usually do my homework after dinner.",
+  "text": "I usually do my homework after dinner.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|She gets up at six.",
+  "text": "She gets up at six.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Tom goes to school by bike.",
+  "text": "Tom goes to school by bike.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|Hi there! I'm Ms. Silva, the art teacher. Art is my favorite subject, of course!",
+  "text": "Hi there! I'm Ms. Silva, the art teacher. Art is my favorite subject, of course!",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "silva|Let's learn the names of school subjects.",
+  "text": "Let's learn the names of school subjects.",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|subject",
+  "text": "subject",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|math",
+  "text": "math",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|science",
+  "text": "science",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|history",
+  "text": "history",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|geography",
+  "text": "geography",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|art",
+  "text": "art",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|music",
+  "text": "music",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|P.E.",
+  "text": "P.E.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|computer science",
+  "text": "computer science",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|English",
+  "text": "English",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|library",
+  "text": "library",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|classroom",
+  "text": "classroom",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|playground",
+  "text": "playground",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|easy",
+  "text": "easy",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|difficult",
+  "text": "difficult",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|What's your favorite subject?",
+  "text": "What's your favorite subject?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|My favorite subject is art.",
+  "text": "My favorite subject is art.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I like music because it's fun.",
+  "text": "I like music because it's fun.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Math is difficult for me.",
+  "text": "Math is difficult for me.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I'm good at English.",
+  "text": "I'm good at English.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|What's your favorite subject?",
+  "text": "What's your favorite subject?",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|My favorite subject is science.",
+  "text": "My favorite subject is science.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|Why do you like music?",
+  "text": "Why do you like music?",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|Because it's fun.",
+  "text": "Because it's fun.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|Is math easy for you?",
+  "text": "Is math easy for you?",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|No, it's difficult.",
+  "text": "No, it's difficult.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|Her football boots are for P.E. They are on the bench, next to the football field.",
+  "text": "Her football boots are for P.E. They are on the bench, next to the football field.",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|You found the football boots!",
+  "text": "You found the football boots!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|Her paint box is for art. It is next to the flagpole.",
+  "text": "Her paint box is for art. It is next to the flagpole.",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|You found the paint box!",
+  "text": "You found the paint box!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|And her science book is in the school garden, under the sunflowers.",
+  "text": "And her science book is in the school garden, under the sunflowers.",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|You found the science book!",
+  "text": "You found the science book!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "lucy|My boots, my paints and my science book! Thank you so much! What's your favorite subject?",
+  "text": "My boots, my paints and my science book! Thank you so much! What's your favorite subject?",
+  "who": "lucy",
+  "region": "school"
+ },
+ {
+  "key": "lucy|English? Me too! I like English because I can talk to people from other countries.",
+  "text": "English? Me too! I like English because I can talk to people from other countries.",
+  "who": "lucy",
+  "region": "school"
+ },
+ {
+  "key": "|My favorite subject is English.",
+  "text": "My favorite subject is English.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|My favorite subject are English.",
+  "text": "My favorite subject are English.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I favorite subject is English.",
+  "text": "I favorite subject is English.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "silva|Lucy is so happy. Thank you! Here, take this paintbrush. Come to my art class any time!",
+  "text": "Lucy is so happy. Thank you! Here, take this paintbrush. Come to my art class any time!",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "silva|Lucy left her things around the school, and she needs them today. Can you find them?",
+  "text": "Lucy left her things around the school, and she needs them today. Can you find them?",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "|I like science because it's interesting.",
+  "text": "I like science because it's interesting.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I'm good at math.",
+  "text": "I'm good at math.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|My favorite subject is history.",
+  "text": "My favorite subject is history.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|My favorite subject is music.",
+  "text": "My favorite subject is music.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Oak School",
+  "text": "Oak School",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Office",
+  "text": "Office",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Classroom 1A",
+  "text": "Classroom 1A",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Library: Quiet, please!",
+  "text": "Library: Quiet, please!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Please walk. Do not run.",
+  "text": "Please walk. Do not run.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Lunch: 12:00 – 1:00",
+  "text": "Lunch: 12:00 – 1:00",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Football field",
+  "text": "Football field",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|oak tree",
+  "text": "oak tree",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|flag",
+  "text": "flag",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|school bell",
+  "text": "school bell",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|bicycle",
+  "text": "bicycle",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|globe",
+  "text": "globe",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|slide and swings",
+  "text": "slide and swings",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|computer",
+  "text": "computer",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "adams|Hello! I'm Mr. Adams, the head teacher of Oak School.",
+  "text": "Hello! I'm Mr. Adams, the head teacher of Oak School.",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "adams|Pass this test, and you can take the bus to Riverside Park.",
+  "text": "Pass this test, and you can take the bus to Riverside Park.",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "hall|The science class is at quarter past nine.",
+  "text": "The science class is at quarter past nine.",
+  "who": "hall",
+  "region": "school"
+ },
+ {
+  "key": "kai|What are these?",
+  "text": "What are these?",
+  "who": "kai",
+  "region": "school"
+ },
+ {
+  "key": "zoe|They're scissors.",
+  "text": "They're scissors.",
+  "who": "zoe",
+  "region": "school"
+ },
+ {
+  "key": "tom|I get up at seven. I have breakfast, and I go to school by bus.",
+  "text": "I get up at seven. I have breakfast, and I go to school by bus.",
+  "who": "tom",
+  "region": "school"
+ },
+ {
+  "key": "silva|What's your favorite subject, Max?",
+  "text": "What's your favorite subject, Max?",
+  "who": "silva",
+  "region": "school"
+ },
+ {
+  "key": "max|My favorite subject is music, because I love the guitar.",
+  "text": "My favorite subject is music, because I love the guitar.",
+  "who": "max",
+  "region": "school"
+ },
+ {
+  "key": "|TIMETABLE · CLASS 1A. Monday: Math, English. Tuesday: Science, Art. Wednesday: History, Music. Thursday: Geography, P.E.. Friday: English, Computer science",
+  "text": "TIMETABLE · CLASS 1A. Monday: Math, English. Tuesday: Science, Art. Wednesday: History, Music. Thursday: Geography, P.E.. Friday: English, Computer science",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Hi, I'm Lucy. I usually get up at six o'clock. I go to school by bike. I have lunch at school. After school, I play football. I never watch TV in the morning.",
+  "text": "Hi, I'm Lucy. I usually get up at six o'clock. I go to school by bike. I have lunch at school. After school, I play football. I never watch TV in the morning.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|They're pencils.",
+  "text": "They're pencils.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Can I borrow your pen?",
+  "text": "Can I borrow your pen?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "adams|What's your favorite subject?",
+  "text": "What's your favorite subject?",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "adams|Excellent work! You passed. The bus to Riverside Park is ready for you.",
+  "text": "Excellent work! You passed. The bus to Riverside Park is ready for you.",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "adams|Good try! Practice a little more and come back.",
+  "text": "Good try! Practice a little more and come back.",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "adams|Now tell me about your day. What time do you get up?",
+  "text": "Now tell me about your day. What time do you get up?",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "lucy|I love this book. I read every day under this tree.",
+  "text": "I love this book. I read every day under this tree.",
+  "who": "lucy",
+  "region": "school"
+ },
+ {
+  "key": "kai|I like drawing. My favorite color is green.",
+  "text": "I like drawing. My favorite color is green.",
+  "who": "kai",
+  "region": "school"
+ },
+ {
+  "key": "zoe|Shh! Mr. Brown says: open your book, please.",
+  "text": "Shh! Mr. Brown says: open your book, please.",
+  "who": "zoe",
+  "region": "school"
+ },
+ {
+  "key": "max|I play the guitar on Monday and Thursday.",
+  "text": "I play the guitar on Monday and Thursday.",
+  "who": "max",
+  "region": "school"
+ },
+ {
+  "key": "nora|I always bring my crayons to school.",
+  "text": "I always bring my crayons to school.",
+  "who": "nora",
+  "region": "school"
+ },
+ {
+  "key": "grey|I open the school gate at seven o’clock every morning.",
+  "text": "I open the school gate at seven o’clock every morning.",
+  "who": "grey",
+  "region": "school"
+ },
+ {
+  "key": "adams|Please learn the four topics at the school first. Then come back for the test.",
+  "text": "Please learn the four topics at the school first. Then come back for the test.",
+  "who": "adams",
+  "region": "school"
+ },
+ {
+  "key": "|Welcome to Oak School!",
+  "text": "Welcome to Oak School!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Music class: Monday, 10:30",
+  "text": "Music class: Monday, 10:30",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Art club: Wednesday, 3:00",
+  "text": "Art club: Wednesday, 3:00",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Football: Friday, 4:00",
+  "text": "Football: Friday, 4:00",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|football boots",
+  "text": "football boots",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|paint box",
+  "text": "paint box",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|science book",
+  "text": "science book",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|sunflowers",
+  "text": "sunflowers",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the flagpole.",
+  "text": "The bus leaves after you pass the test at the flagpole.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "school"
  }
 ]

@@ -48,8 +48,13 @@ export function speakBlock(el, target, o = {}) {
 }
 
 // ---------- thẻ từ ----------
+export function clockSvg(t) {
+  const [h, m] = t.split(':').map(Number), ma = m * 6, ha = (h % 12) * 30 + m * .5;
+  const ticks = Array.from({ length: 12 }, (_, i) => `<line x1="50" y1="9" x2="50" y2="${i % 3 ? 14 : 18}" transform="rotate(${i * 30} 50 50)" stroke="#1e2a32" stroke-width="${i % 3 ? 2 : 4}" stroke-linecap="round"/>`).join('');
+  return `<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="45" fill="#fffdf6" stroke="#0f4c5c" stroke-width="6"/>${ticks}<line x1="50" y1="50" x2="50" y2="28" stroke="#1e2a32" stroke-width="6.5" stroke-linecap="round" transform="rotate(${ha} 50 50)"/><line x1="50" y1="50" x2="50" y2="15" stroke="#e8743b" stroke-width="4" stroke-linecap="round" transform="rotate(${ma} 50 50)"/><circle cx="50" cy="50" r="4.5" fill="#1e2a32"/></svg>`;
+}
 function cardHtml(it) {
-  const pic = it.img ? `<div class="pic" style="background-image:url(${imgUrl(it.img)})"></div>` : it.sw ? `<div class="pic sw" style="background:${it.sw}"></div>` : '';
+  const pic = it.clock ? `<div class="pic clock">${clockSvg(it.clock)}</div>` : it.img ? `<div class="pic" style="background-image:url(${imgUrl(it.img)})"></div>` : it.sw ? `<div class="pic sw" style="background:${it.sw}"></div>` : '';
   return `<div class="card ${pic ? '' : 'noimg'}">${pic}<div>
     <div class="word">${esc(fill(it.en))}</div><div class="mean">${esc(it.vi)}</div>${it.note ? `<div class="note">${esc(it.note)}</div>` : ''}
     <div class="row"><button class="btn" data-p>${ICON.play}Nghe</button><button class="btn" data-s>${ICON.slow}Chậm</button></div>
@@ -59,8 +64,19 @@ function wireCard(root, it, onSpoke) {
   const t = fill(it.en);
   root.querySelector('[data-p]').onclick = () => say(t, it.who || '');
   root.querySelector('[data-s]').onclick = () => say(t, it.who || '', true);
-  speakBlock(root.querySelector('.sp'), it.en, { onResult: onSpoke, center: !it.img && !it.sw });
+  speakBlock(root.querySelector('.sp'), it.en, { onResult: onSpoke, center: !it.img && !it.sw && !it.clock });
   say(t, it.who || '');
+}
+// thẻ ngữ pháp: G = {title, vi, rule, ex:[{en,vi}], quiz:[{q,a,bad,vi}]}
+export function grammarHtml(G) {
+  return `<div class="gram"><div class="qk">NGỮ PHÁP</div><h3>${esc(G.title)}</h3><p>${esc(G.vi)}</p>${G.rule ? `<div class="rule">${G.rule.split(' · ').map(r => `<span>${esc(r)}</span>`).join('')}</div>` : ''}<div class="gx">${G.ex.map((e, i) => `<button class="gxr" data-x="${i}">${ICON.play}<span><b>${esc(e.en)}</b><span>${esc(e.vi)}</span></span></button>`).join('')}</div></div>`;
+}
+export function wireGrammar(root, G) { root.querySelectorAll('[data-x]').forEach(b => b.onclick = () => { sfx.click(); say(G.ex[+b.dataset.x].en); }); }
+export async function grammarCard(G, sub) {
+  const c = open(`<div class="hd"><div><h2>${esc(sub || 'Ngữ pháp')}</h2><p>Bấm vào câu ví dụ để nghe</p></div></div>`);
+  const v = c.view(grammarHtml(G) + '<div class="row"><button class="btn pri grow" data-ok>Xong</button></div>');
+  wireGrammar(v, G); v.querySelector('[data-ok]').onclick = () => { sfx.click(); c.done(true); };
+  return c.end;
 }
 export async function wordCard(it, sub) {
   const c = open(`<div class="hd"><div><h2>${esc(sub || 'Từ mới')}</h2><p>Nghe, đọc và nói theo</p></div></div>`);
@@ -71,12 +87,14 @@ export async function wordCard(it, sub) {
 
 // ---------- học thẻ của một chủ đề ----------
 export async function learn(T) {
-  const c = open(head(T.npc, `${T.vi} · ${T.en}`, `Học ${T.items.length} từ và câu · nghe, đọc, nói`));
-  for (let i = 0; i < T.items.length && c.alive; i++) {
-    const it = T.items[i];
+  const G = T.grammar, N = T.items.length + (G ? 1 : 0);
+  const c = open(head(T.npc, `${T.vi} · ${T.en}`, `Học ${T.items.length} từ và câu${G ? ' · 1 điểm ngữ pháp' : ''} · nghe, đọc, nói`));
+  for (let i = 0; i < N && c.alive; i++) {
+    const it = T.items[i], last = i === N - 1;
     await c.wait(new Promise(res => {
-      const v = c.view(dots(T.items.length, i) + cardHtml(it) + `<div class="row"><button class="btn" data-b ${i ? '' : 'disabled'}>Lùi</button><button class="btn pri grow" data-n>${i === T.items.length - 1 ? 'Luyện tập' : 'Tiếp'}${ICON.next}</button></div>`);
-      wireCard(v, it);
+      const nav = `<div class="row"><button class="btn" data-b ${i ? '' : 'disabled'}>Lùi</button><button class="btn pri grow" data-n>${last ? 'Luyện tập' : 'Tiếp'}${ICON.next}</button></div>`;
+      const v = c.view(dots(N, i) + (it ? cardHtml(it) : grammarHtml(G)) + nav);
+      it ? wireCard(v, it) : wireGrammar(v, G);
       v.querySelector('[data-n]').onclick = () => { sfx.click(); res(); };
       v.querySelector('[data-b]').onclick = () => { sfx.click(); i -= 2; res(); };
     }));
@@ -100,6 +118,7 @@ function makeQs(T) {
   const longS = Sn.filter(s => s.en.split(' ').length >= 3);
   if (longS.length) { const it = pick(longS, 1)[0]; qs.push({ k: 'order', it, ask: 'Xếp lại thành câu đúng' }); }
   if (T.pairs?.length) { const p = pick(T.pairs, 1)[0]; const others = shuffle(T.pairs.filter(x => x !== p).map(x => x.a)).slice(0, 2); const extra = shuffle(its.filter(x => isSent(x.en) && x.en !== p.a && !others.includes(x.en))).slice(0, 3 - others.length).map(x => x.en); qs.push({ k: 'reply', p, who: T.npc, ask: 'Nghe câu hỏi và chọn câu trả lời', opts: [p.a, ...others, ...extra] }); }
+  if (T.grammar?.quiz?.length) { const g = pick(T.grammar.quiz, 1)[0]; qs.push({ k: 'gram', g, ask: 'Chọn từ đúng cho chỗ trống', opts: [g.a, ...g.bad] }); }
   { const it = T.speakFree ? T.speakFree : pick(Sn.length ? Sn : its, 1)[0]; qs.push({ k: 'speak', it, ask: 'Nói câu này thật rõ' }); }
   return qs;
 }
@@ -122,12 +141,13 @@ export async function practice(T, c) {
 // một câu hỏi; trả về true/false
 function ask(c, q, top = '') {
   return new Promise(res => {
-    const it = q.it, audio = () => q.k === 'reply' ? say(q.p.q, q.who) : say(fill(it.en), it.who || '');
-    let body = '', kind = { listen: 'NGHE', pic: 'NGHE', 'listen-en': 'NGHE', read: 'ĐỌC', 'read-vi': 'ĐỌC', order: 'ĐỌC', reply: 'NGHE · HỘI THOẠI', speak: 'NÓI' }[q.k];
+    const it = q.it || (q.g && { en: q.g.q.replace('___', q.g.a), vi: q.g.vi }), audio = () => q.k === 'reply' ? say(q.p.q, q.who) : say(fill(it.en), it.who || '');
+    let body = '', kind = { listen: 'NGHE', pic: 'NGHE', 'listen-en': 'NGHE', read: 'ĐỌC', 'read-vi': 'ĐỌC', order: 'ĐỌC', reply: 'NGHE · HỘI THOẠI', speak: 'NÓI', gram: 'NGỮ PHÁP' }[q.k];
     const lis = ['listen', 'pic', 'listen-en', 'reply'].includes(q.k);
     if (lis) body = `<div class="row" style="margin:0 0 14px"><button class="btn teal" data-p>${ICON.play}Nghe lại</button><button class="btn" data-s>${ICON.slow}Chậm</button></div>`;
     if (q.k === 'read') body = `<div class="qt"><span class="en">${esc(it.en)}</span></div>`;
     if (q.k === 'read-vi') body = `<div class="qt">${esc(it.vi)}</div>`;
+    if (q.k === 'gram') body = `<div class="qt"><span class="en">${esc(q.g.q).replace('___', '<u class="gap">&nbsp;?&nbsp;</u>')}</span>${esc(q.g.vi)}</div>`;
     let optsHtml = '';
     if (q.opts) {
       const o = shuffle(q.opts.map((t, i) => ({ t, ok: i === 0 })));

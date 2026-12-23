@@ -130,7 +130,7 @@ const TENS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 
 const numWords = n => n < 20 ? NUM[n] : n < 100 ? TENS[n / 10 | 0] + (n % 10 ? ' ' + NUM[n % 10] : '') : n < 1000 ? NUM[n / 100 | 0] + ' hundred' + (n % 100 ? ' ' + numWords(n % 100) : '') : String(n);
 const CONTR = { "i'm": 'i am', "it's": 'it is', "what's": 'what is', "don't": 'do not', "you're": 'you are', "he's": 'he is', "she's": 'she is', "that's": 'that is', "there's": 'there is', "i'd": 'i would', "let's": 'let us', "can't": 'cannot', "isn't": 'is not', "we're": 'we are', "they're": 'they are', 'mom': 'mother', 'dad': 'father', 'grandma': 'grandmother', 'grandpa': 'grandfather', 'ok': 'okay', 'hey': 'hi', "i'll": 'i will', "here's": 'here is', "they'll": 'they will' };
 export function words(s) {
-  return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘`]/g, "'").replace(/\$\s?(\d+)/g, '$1 dollars').replace(/(\d+)\s?%/g, '$1 percent').replace(/[^a-z0-9'*\s-]/g, ' ').replace(/-/g, ' ').split(/\s+/).filter(Boolean)
+  return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘`]/g, "'").replace(/\b(\d{1,2}):(\d\d)\b/g, (_, h, m) => m === '00' ? `${h} o'clock` : m === '30' ? `half past ${h}` : m === '15' ? `quarter past ${h}` : m === '45' ? `quarter to ${+h % 12 + 1}` : `${h} ${+m}`).replace(/\bp\.\s?e\b\.?/g, 'pe').replace(/\$\s?(\d+)/g, '$1 dollars').replace(/(\d+)\s?%/g, '$1 percent').replace(/[^a-z0-9'*\s-]/g, ' ').replace(/-/g, ' ').split(/\s+/).filter(Boolean)
     .flatMap(w => (CONTR[w] || (/^\d+$/.test(w) && numWords(+w)) || w.replace(/'/g, '')).split(' '));
 }
 // trả về { score 0..1, marks: [{w, ok}] } theo câu mẫu; '*' khớp 1–3 từ bất kỳ

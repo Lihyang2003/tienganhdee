@@ -52,6 +52,21 @@ export const TOPICS = [
       { q: 'Thank you.', a: "You're welcome." },
       { q: 'Goodbye!', a: 'See you later.' },
     ],
+    grammar: {
+      title: 'Động từ to be rút gọn',
+      vi: 'Khi nói, người bản xứ gộp chủ ngữ với am / are / is thành một từ có dấu phẩy trên (’).',
+      rule: "I am → I'm · you are → you're · it is → it's · How are you? → I'm fine.",
+      ex: [
+        { en: "I'm fine, thank you.", vi: 'Tôi khoẻ, cảm ơn.' },
+        { en: "You're welcome.", vi: 'Không có gì.' },
+        { en: "It's nice to meet you.", vi: 'Rất vui được gặp bạn.' },
+      ],
+      quiz: [
+        { q: 'How ___ you?', a: 'are', bad: ['is', 'am'], vi: 'Bạn có khoẻ không?' },
+        { q: '___ fine, thank you.', a: "I'm", bad: ['I', "You're"], vi: 'Tôi khoẻ, cảm ơn.' },
+        { q: "You're ___.", a: 'welcome', bad: ['fine', 'thank'], vi: 'Không có gì.' },
+      ],
+    },
     quest: {
       vi: 'Chào 3 người hàng xóm trên phố', en: 'Say hello to 3 neighbors',
       start: { who: 'rose', en: 'Now go and say hello to three neighbors!', vi: 'Giờ cháu đi chào ba người hàng xóm nhé!' },
@@ -101,6 +116,21 @@ export const TOPICS = [
       { q: 'Are you a student?', a: "Yes, I'm a student." },
     ],
     speakFree: { en: 'My name is *.', vi: 'Tên tôi là … (nói tên của bạn)' },
+    grammar: {
+      title: 'Câu hỏi What · Where · How old',
+      vi: 'Câu hỏi thông tin bắt đầu bằng từ để hỏi, sau đó là is / are, rồi chủ ngữ.',
+      rule: 'What = cái gì · Where = ở đâu · How old = bao nhiêu tuổi · I am / you are / he is',
+      ex: [
+        { en: "What's your name? My name is Leo.", vi: 'Bạn tên là gì? Mình tên là Leo.' },
+        { en: "Where are you from? I'm from Vietnam.", vi: 'Bạn đến từ đâu? Mình đến từ Việt Nam.' },
+        { en: "How old are you? I'm twenty.", vi: 'Bạn bao nhiêu tuổi? Mình hai mươi tuổi.' },
+      ],
+      quiz: [
+        { q: '___ are you from?', a: 'Where', bad: ['What', 'How old'], vi: 'Bạn đến từ đâu?' },
+        { q: '___ are you? I am sixteen.', a: 'How old', bad: ['Where', 'What'], vi: 'Bạn bao nhiêu tuổi? Mình mười sáu.' },
+        { q: 'I ___ a student.', a: 'am', bad: ['is', 'are'], vi: 'Tôi là học sinh.' },
+      ],
+    },
     quest: {
       vi: 'Tìm quả bóng của Leo', en: "Find Leo's ball",
       steps: [
@@ -143,6 +173,21 @@ export const TOPICS = [
       { q: 'Do you have a sister?', a: 'Yes, I do.' },
       { q: 'Do you have a brother?', a: "No, I don't." },
     ],
+    grammar: {
+      title: 'my / your · he / she',
+      vi: 'Nói về người trong gia đình: dùng he cho nam, she cho nữ. my = của tôi, your = của bạn.',
+      rule: 'he = anh ấy, ông ấy · she = chị ấy, bà ấy · my mother · your father · I have… / Do you have…?',
+      ex: [
+        { en: 'This is my mother. She is a teacher.', vi: 'Đây là mẹ tôi. Mẹ là giáo viên.' },
+        { en: 'He is my grandfather.', vi: 'Đây là ông tôi.' },
+        { en: "Do you have a sister? Yes, I do.", vi: 'Bạn có chị em gái không? Có.' },
+      ],
+      quiz: [
+        { q: 'This is my father. ___ is a doctor.', a: 'He', bad: ['She', 'It'], vi: 'Đây là bố tôi. Bố là bác sĩ.' },
+        { q: 'This is my sister. ___ is ten.', a: 'She', bad: ['He', 'I'], vi: 'Đây là em gái tôi. Em ấy mười tuổi.' },
+        { q: 'Do you have a brother? No, I ___.', a: "don't", bad: ['do', "am not"], vi: 'Bạn có anh em trai không? Không.' },
+      ],
+    },
     quest: {
       vi: 'Tìm anh trai của Emma', en: "Find Emma's brother",
       steps: [
@@ -185,6 +230,21 @@ export const TOPICS = [
       { q: 'Where is the bed?', a: "It's in the bedroom." },
       { q: 'Is there a sofa?', a: 'Yes, there is a sofa in the living room.' },
     ],
+    grammar: {
+      title: 'There is / There are · in, on, under',
+      vi: 'Nói “có cái gì ở đâu” dùng There is (một vật) và There are (nhiều vật). Nói vị trí dùng giới từ.',
+      rule: 'There is + 1 vật · There are + nhiều vật · in = trong · on = trên · under = dưới · next to = cạnh',
+      ex: [
+        { en: 'There is a bed in my room.', vi: 'Có một cái giường trong phòng tôi.' },
+        { en: 'There are two chairs in the kitchen.', vi: 'Có hai cái ghế trong bếp.' },
+        { en: "The cat is under the table.", vi: 'Con mèo ở dưới cái bàn.' },
+      ],
+      quiz: [
+        { q: 'There ___ a lamp on the table.', a: 'is', bad: ['are', 'am'], vi: 'Có một cái đèn trên bàn.' },
+        { q: 'There ___ three bedrooms.', a: 'are', bad: ['is', 'am'], vi: 'Có ba phòng ngủ.' },
+        { q: 'The ball is ___ the bed.', a: 'under', bad: ['on', 'in'], vi: 'Quả bóng ở DƯỚI cái giường.' },
+      ],
+    },
     quest: {
       vi: 'Vào nhà vàng, làm theo lời ông Patel', en: "Help Mr. Patel in the yellow house",
       steps: [

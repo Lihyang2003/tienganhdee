@@ -62,6 +62,20 @@ export const TOPICS = [
       { q: 'Here you are.', a: 'Thank you!' },
       { q: 'Is it expensive?', a: "No, it's cheap!" },
     ],
+    grammar: {
+      title: 'How much is / How much are',
+      vi: 'Hỏi giá một vật dùng is, trả lời It’s… Hỏi giá nhiều vật dùng are, trả lời They’re…',
+      rule: "1 vật: How much is…? → It's… · nhiều vật: How much are…? → They're… · 1 dollar, 2 dollars",
+      ex: [
+        { en: 'How much is the kite? It is eight dollars.', vi: 'Con diều giá bao nhiêu? Tám đô-la.' },
+        { en: "How much are the balloons? They're two dollars.", vi: 'Bóng bay giá bao nhiêu? Hai đô-la.' },
+      ],
+      quiz: [
+        { q: 'How much ___ the balloons?', a: 'are', bad: ['is', 'am'], vi: 'Bóng bay giá bao nhiêu?' },
+        { q: 'How much is the hat? ___ ten dollars.', a: "It's", bad: ["They're", "I'm"], vi: 'Cái mũ giá bao nhiêu? Mười đô-la.' },
+        { q: "It's five ___.", a: 'dollars', bad: ['dollar', 'dollares'], vi: 'Nó giá năm đô-la.' },
+      ],
+    },
     quest: {
       vi: 'Giúp ông Owen bán hàng', en: 'Help Mr. Owen at his stall',
       start: { who: 'owen', en: 'Can you help me? Read the price tags and answer my customers.', vi: 'Cháu giúp ông nhé? Đọc bảng giá rồi trả lời khách giúp ông.' },
@@ -113,6 +127,21 @@ export const TOPICS = [
       { q: 'What would you like?', a: 'Can I have two apples, please?' },
       { q: 'Do you like onions?', a: "No, I don't like onions." },
     ],
+    grammar: {
+      title: "like / don't like · số nhiều",
+      vi: 'Nói thích hay không thích một loại đồ ăn: dùng số nhiều khi nói chung về loại đó (I like apples).',
+      rule: "I like… · I don't like… · Do you like…? → Yes, I do. / No, I don't. · tomato → tomatoes",
+      ex: [
+        { en: 'I like apples.', vi: 'Tôi thích táo.' },
+        { en: "I don't like onions.", vi: 'Tôi không thích hành tây.' },
+        { en: 'Do you like bananas? Yes, I do.', vi: 'Bạn có thích chuối không? Có.' },
+      ],
+      quiz: [
+        { q: 'I ___ like onions.', a: "don't", bad: ["doesn't", 'not'], vi: 'Tôi không thích hành tây.' },
+        { q: 'Do you like grapes? Yes, I ___.', a: 'do', bad: ['like', 'am'], vi: 'Bạn có thích nho không? Có.' },
+        { q: 'I like ___.', a: 'tomatoes', bad: ['tomatos', 'tomato'], vi: 'Tôi thích cà chua.' },
+      ],
+    },
     quest: {
       vi: 'Mang hàng về quầy cho cô Ivy', en: "Bring Ms. Ivy's fruit and vegetables",
       steps: [
@@ -164,6 +193,21 @@ export const TOPICS = [
       { q: 'What are you wearing?', a: "I'm wearing a blue T-shirt." },
       { q: 'Can I try it on?', a: 'Yes, of course.' },
     ],
+    grammar: {
+      title: 'Màu trước đồ vật · đang mặc',
+      vi: 'Tính từ (màu sắc) đứng TRƯỚC danh từ. Nói ai đang mặc gì dùng am / is + wearing.',
+      rule: "a red hat (không nói a hat red) · I'm wearing… · She's wearing… · What color is it?",
+      ex: [
+        { en: "I'm wearing a blue T-shirt.", vi: 'Tôi đang mặc áo phông xanh dương.' },
+        { en: "She's wearing a yellow dress.", vi: 'Cô ấy đang mặc váy vàng.' },
+        { en: "What color is it? It's green.", vi: 'Nó màu gì? Màu xanh lá.' },
+      ],
+      quiz: [
+        { q: 'She is wearing a ___.', a: 'red dress', bad: ['dress red', 'reds dress'], vi: 'Cô ấy đang mặc váy đỏ.' },
+        { q: '___ wearing a black jacket.', a: "I'm", bad: ['I', 'Me'], vi: 'Tôi đang mặc áo khoác đen.' },
+        { q: 'What ___ is your hat?', a: 'color', bad: ['colors', 'much'], vi: 'Mũ của bạn màu gì?' },
+      ],
+    },
     quest: {
       vi: 'Tìm em gái của chị Nina', en: "Find Nina's little sister",
       steps: [
@@ -208,6 +252,21 @@ export const TOPICS = [
       { q: 'For here or to go?', a: 'For here, please.' },
       { q: 'Hot or cold?', a: 'Cold, please.' },
     ],
+    grammar: {
+      title: "I'd like · a cup of / a glass of",
+      vi: "Gọi món lịch sự dùng I'd like… hoặc Can I have…? Đồ uống, bánh dùng đơn vị đi kèm.",
+      rule: "I'd like = I would like · a cup of tea (tách) · a glass of milk (cốc) · a piece of cake (miếng)",
+      ex: [
+        { en: "I'd like a cup of tea, please.", vi: 'Cho tôi một tách trà.' },
+        { en: 'Can I have a glass of milk?', vi: 'Cho tôi một cốc sữa nhé?' },
+        { en: 'A piece of cake, please.', vi: 'Cho tôi một miếng bánh.' },
+      ],
+      quiz: [
+        { q: "I'd like a ___ of orange juice.", a: 'glass', bad: ['piece', 'bag'], vi: 'Cho tôi một cốc nước cam.' },
+        { q: 'A ___ of chocolate cake, please.', a: 'piece', bad: ['glass', 'cup'], vi: 'Cho tôi một miếng bánh sô-cô-la.' },
+        { q: "I'd ___ a coffee, please.", a: 'like', bad: ['likes', 'liking'], vi: 'Cho tôi một cà phê.' },
+      ],
+    },
     quest: {
       vi: 'Giúp anh Lucas phục vụ ông Joe', en: 'Help Lucas serve Grandpa Joe',
       steps: [
@@ -294,7 +353,6 @@ export const AMBIENT = {
   joe: { who: 'joe', en: 'I come to this café every morning. The tea is very good.', vi: 'Sáng nào ông cũng đến quán này. Trà ở đây ngon lắm.' },
   park_locked: { who: 'park', en: 'Please learn the four topics in the market first. Then come back for the test.', vi: 'Cháu học xong bốn chủ đề trong chợ trước nhé. Sau đó quay lại đây thi.' },
   welcome: { who: '', en: 'Welcome to Sunny Market!', vi: 'Chào mừng bạn đến Chợ Nắng!' },
-  gate_next: { who: '', en: 'Oak School is coming soon!', vi: 'Trường Cây Sồi (Vùng 3) sắp mở!' },
   bus: { who: '', en: 'Where do you want to go?', vi: 'Bạn muốn đi đâu?' },
 };
 

@@ -141,6 +141,8 @@ svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
 .reg h3 { margin: 0 34px 2px 0; font: 800 17px/1.15 var(--f1); color: var(--tl); }
 .reg .vi { font-size: 13px; color: var(--mut); margin-bottom: 6px; }
 .reg ul { margin: 0; padding-left: 18px; font-size: 13px; color: var(--ink); }
+.reg li { margin-bottom: 3px; }
+.reg li small { display: block; color: var(--mut); font-size: 11.5px; line-height: 1.3; }
 .reg.lock { opacity: .72; }
 .reg.lock::after { content: 'Sắp mở'; position: absolute; right: 10px; bottom: 10px; font: 700 11px var(--f2); color: var(--mut); }
 .reg.here { box-shadow: 0 0 0 3px var(--or) inset; }
@@ -232,3 +234,18 @@ svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
 #fade i { display: block; width: 46px; height: 46px; margin: 22px auto 0; border-radius: 50%; border: 5px solid rgba(90,42,16,.2); border-top-color: #5a2a10; animation: spin 1s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .pic.sw { box-shadow: 0 0 0 1px rgba(0,0,0,.12), 0 6px 20px rgba(0,0,0,.12); }
+
+/* ---------- thẻ ngữ pháp ---------- */
+.gram h3 { margin: 6px 0 4px; font: 800 26px/1.15 var(--f1); color: var(--tl); }
+.gram > p { margin: 0 0 10px; color: var(--ink); }
+.gram .rule { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.gram .rule span { background: #fff3c4; border: 1.5px solid #f2d27a; color: #6b4a00; font-weight: 700; font-size: 14px; padding: 5px 10px; border-radius: 10px; }
+.gram .gx { display: grid; gap: 8px; margin-bottom: 12px; }
+.gxr { display: flex; gap: 10px; align-items: center; text-align: left; background: #fff; border: 2px solid var(--line); border-radius: 14px; padding: 9px 12px; }
+.gxr:hover { border-color: var(--bl); }
+.gxr svg { color: var(--bl); }
+.gxr b { display: block; font: 800 18px/1.2 var(--f1); color: var(--tl); }
+.gxr span span { font-size: 14px; color: var(--mut); }
+u.gap { text-decoration: none; display: inline-block; min-width: 54px; border-bottom: 3px solid var(--yl); color: var(--yl); text-align: center; }
+.clock { display: grid; place-items: center; background: #fff; }
+.clock svg { width: 82%; height: 82%; }

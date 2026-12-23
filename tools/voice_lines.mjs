@@ -3,7 +3,7 @@
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
 const D = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'game', 'js');
-const REG = ['street', 'market'];
+const REG = ['street', 'market', 'school'];
 const out = new Map();
 const norm = t => String(t).replace(/\s+/g, ' ').trim();
 function add(text, who, region) {
@@ -20,6 +20,7 @@ for (const R of REG) {
     for (const p of T.pairs) { add(p.q, T.npc, R); add(p.a, '', R); }
     for (const s of T.quest.steps) { L(s.line); L(s.end); if (s.ok) { add(s.ok, '', R); s.bad.forEach(b => add(b, '', R)); } }
     L(T.quest.done); L(T.quest.start);
+    if (T.grammar) { T.grammar.ex.forEach(e => add(e.en, '', R)); T.grammar.quiz.forEach(q => add(q.q.replace('___', q.a), '', R)); }
   }
   for (const e of M.EXPLORE) add(e.en, '', R);
   M.TEST.intro.forEach(L);

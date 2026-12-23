@@ -57,7 +57,7 @@ export async function talk(lines, o) { for (const l of lines) if (l) await line(
 // Bảng nổi. Trả về phần tử sheet; close() để đóng.
 let modalRes = null;
 export function modal(html, o = {}) {
-  hold();
+  if ($('modal').hidden) hold(); // mở đè lên bảng đang mở thì không giữ thêm
   const m = $('modal'), sh = $('sheet');
   sh.className = 'sheet' + (o.wide ? ' wide' : ''); sh.innerHTML = (o.close === false ? '' : '<button class="x" data-close aria-label="Đóng">×</button>') + html;
   m.hidden = false; sh.scrollTop = 0;

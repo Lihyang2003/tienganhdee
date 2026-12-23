@@ -29,6 +29,13 @@ VOICES = {
     'mia': ('en-IE-EmilyNeural', 0, 2), 'ford': ('en-US-SteffanNeural', -6, -6),
     'lily': ('en-US-AnaNeural', 0, 6), 'ellie': ('en-NZ-MollyNeural', 4, 18),
     'ava': ('en-US-AnaNeural', 2, -6),
+    # Vùng 3 · Oak School
+    'brown': ('en-US-AndrewNeural', -4, -4), 'hall': ('en-ZA-LeahNeural', -8, -6),
+    'tom': ('en-NZ-MitchellNeural', 6, 8), 'silva': ('en-CA-ClaraNeural', 2, 2),
+    'adams': ('en-US-GuyNeural', -8, -10), 'lucy': ('en-SG-LunaNeural', 2, 10),
+    'kai': ('en-PH-JamesNeural', 6, 18), 'zoe': ('en-US-AnaNeural', 4, 8),
+    'max': ('en-ZA-LukeNeural', 6, 16), 'nora': ('en-NZ-MollyNeural', 2, 12),
+    'grey': ('en-IE-ConnorNeural', -10, -10),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 

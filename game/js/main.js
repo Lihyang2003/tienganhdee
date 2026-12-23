@@ -15,6 +15,7 @@ if (touch) document.body.classList.add('touch');
 const REG = {
   street: { data: () => import('./data_street.js'), world: () => import('./world_street.js').then(m => m.buildStreet), topics: ['greet', 'intro', 'family', 'home'] },
   market: { data: () => import('./data_market.js'), world: () => import('./world_market.js').then(m => m.buildMarket), topics: ['money', 'fruit', 'clothes', 'cafe'] },
+  school: { data: () => import('./data_school.js'), world: () => import('./world_school.js').then(m => m.buildSchool), topics: ['supplies', 'time', 'routine', 'subjects'] },
 };
 const regInfo = id => REGIONS.find(r => r.id === id);
 const built = id => !!REG[id];
@@ -242,16 +243,25 @@ function openMap() {
   const sh = modal(`<div class="mapart"><b>Thế giới Maple Bay</b></div>
     <p style="margin:0 0 4px;color:var(--mut)">15 vùng · 60 chủ đề · đi từ A1 lên B1. Mỗi vùng có 4 chủ đề, khám phá và thi thử để mở vùng sau. Bấm vào vùng đã mở để đi xe buýt tới.</p>` +
     LEVELS.map(lv => `<div class="lv"><span>${lv.id}</span>${esc(lv.vi)} · ${esc(lv.en)}</div><div class="regs">` +
-      REGIONS.filter(r => r.lv === lv.id).map(r => { const open = built(r.id) && unlocked(r.id); return `<div class="reg ${r.id === R ? 'here' : open ? 'open' : 'lock'}" ${open && r.id !== R ? `data-go="${r.id}" role="button" tabindex="0"` : ''}><span class="n" style="background:${r.color}">${r.n}</span><h3>${esc(r.en)}</h3><div class="vi">${esc(r.vi)}${r.id === R ? ' · bạn ở đây' : open ? ' · bấm để đi' : built(r.id) ? ' · đỗ vùng trước để mở' : ''}</div><ul>${r.topics.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${built(r.id) ? `<div class="pg"><i style="width:${regionProgress(r.id) * 100}%"></i></div>` : ''}</div>`; }).join('') + '</div>').join(''), { wide: true });
+      REGIONS.filter(r => r.lv === lv.id).map(r => { const open = built(r.id) && unlocked(r.id); return `<div class="reg ${r.id === R ? 'here' : open ? 'open' : 'lock'}" ${open && r.id !== R ? `data-go="${r.id}" role="button" tabindex="0"` : ''}><span class="n" style="background:${r.color}">${r.n}</span><h3>${esc(r.en)}</h3><div class="vi">${esc(r.vi)}${r.id === R ? ' · bạn ở đây' : open ? ' · bấm để đi' : built(r.id) ? ' · đỗ vùng trước để mở' : ''}</div><ul>${r.plan.map(p => `<li>${esc(p.t)}<small>${esc(p.g)}</small></li>`).join('')}</ul>${built(r.id) ? `<div class="pg"><i style="width:${regionProgress(r.id) * 100}%"></i></div>` : ''}</div>`; }).join('') + '</div>').join(''), { wide: true });
   sh.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { sfx.click(); closeModal(); travel(b.dataset.go); });
 }
 function openBook() {
   const list = Object.values(save.words);
   const sh = modal(`<div class="hd"><div><h2>Sổ từ · ${list.length} từ và câu</h2><p>Bấm để nghe. Ôn tập để nhớ lâu.</p></div></div>
-    <div class="tabs"><button class="btn pri" data-rv>Ôn tập nhanh</button></div>
+    <div class="tabs"><button class="btn pri" data-rv>Ôn tập nhanh</button><button class="btn teal" data-gr>Ngữ pháp đã học</button></div>
     <div class="nb">${list.map((w, i) => `<button class="nw" data-i="${i}"><span class="th" style="${w.img ? `background-image:url(${imgUrl(w.img)})` : w.sw ? `background:${w.sw}` : ''}"></span><span><b>${esc(w.en)}</b><span>${esc(w.vi)}</span></span></button>`).join('') || '<p>Chưa có từ nào. Nói chuyện với người có dấu ! để học.</p>'}</div>`);
   sh.querySelectorAll('.nw').forEach(b => b.onclick = () => import('./audio.js').then(a => a.say(list[+b.dataset.i].en)));
   sh.querySelector('[data-rv]').onclick = async () => { closeModal(); await L.review(list); persist(); };
+  sh.querySelector('[data-gr]').onclick = async () => {
+    sfx.click();
+    const ds = await Promise.all(Object.values(REG).map(r => r.data()));
+    const ts = ds.flatMap(d => d.TOPICS.map(t => ({ t, r: d.META }))).filter(x => x.t.grammar && save.topics[x.t.id] && save.topics[x.t.id].stage !== 'new');
+    if (!ts.length) return toast('Học xong phần thẻ của một chủ đề để mở ngữ pháp');
+    closeModal();
+    const g = modal(`<div class="hd"><div><h2>Ngữ pháp đã học · ${ts.length}</h2><p>Bấm để xem lại cách dùng và nghe câu ví dụ</p></div></div><div class="opts" style="grid-template-columns:1fr">${ts.map((x, i) => `<button class="opt" data-g="${i}"><b>${esc(x.t.grammar.title)}</b><br><small style="color:var(--mut)">Vùng ${x.r.n} · ${esc(x.t.vi)}</small></button>`).join('')}</div>`);
+    g.querySelectorAll('[data-g]').forEach(b => b.onclick = async () => { const x = ts[+b.dataset.g]; closeModal(); await L.grammarCard(x.t.grammar, `${x.t.vi} · Ngữ pháp`); });
+  };
 }
 function openSettings() {
   const sh = modal(`<div class="hd"><div><h2>Cài đặt</h2><p>Âm thanh, phụ đề và tiến trình</p></div></div>

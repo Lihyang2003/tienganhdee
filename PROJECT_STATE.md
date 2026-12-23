@@ -5,9 +5,9 @@
 - **Dự án:** game học tiếng Anh cho người Việt. Thế giới mở, góc nhìn thứ nhất (3D). Luyện nghe, đọc và nói. Mỗi vùng có nhiều chủ đề.
 - **Ngày khởi tạo:** 2026-12-22.
 - **Loại dự án:** Mới (Track A, theo nhịp game: dựng vùng → chủ dự án chơi duyệt).
-- **Giai đoạn hiện tại:** bản 0.2 = Vùng 1 + Vùng 2 Sunny Market, chờ **Duyệt 2**.
-- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 2"). Duyệt 2 = bản 0.2 Vùng 2. Không tự duyệt.
-- **Artifact (CÔNG KHAI, chủ dự án tự chia sẻ):** slug 8b18e253-8d6b-44be-a95a-e70be5abef3c · https://claude.ai/artifact/JBE8JmdSzgJxjwyCSQNAuR · v0.1 = 1797933364-b02e · v0.2 = 1797992731-4906. Đăng lại phải kèm shared_live public + artifact_title. Khai báo năng lực: speech, sample, ui (claims all).
+- **Giai đoạn hiện tại:** bản 0.3 = Vùng 1–3 (thêm Oak School) + thẻ ngữ pháp cho mọi chủ đề, chờ **Duyệt 3**.
+- **Cổng:** Duyệt 1 = bản 0.1 Vùng 1 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 2"). Duyệt 2 = bản 0.2 Vùng 2 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 3 Trường Cây Sồi"). Duyệt 3 = bản 0.3 Vùng 3. Không tự duyệt.
+- **Artifact (CÔNG KHAI, chủ dự án tự chia sẻ):** slug 8b18e253-8d6b-44be-a95a-e70be5abef3c · https://claude.ai/artifact/JBE8JmdSzgJxjwyCSQNAuR · v0.1 = 1797933364-b02e · v0.2 = 1797992731-4906 · v0.3 = 1797995743-14aa. Đăng lại phải kèm shared_live public + artifact_title. Khai báo năng lực: speech, sample, ui (claims all).
 - **GitHub:** https://github.com/Lihyang2003/tienganhdee (nhánh main, công khai). Chơi trên GitHub Pages: https://lihyang2003.github.io/tienganhdee/ (Deploy from branch main, trang gốc chuyển vào game/; trò chuyện Claude không chạy ở đây). Chủ dự án yêu cầu đẩy lên sau mỗi lần xong việc.
 
 ## Quyết định của chủ dự án (2026-12-22)
@@ -26,6 +26,7 @@
 - Lưu tiến trình bằng localStorage + claude.hot.
 
 ## Lộ trình 15 vùng (`game/js/data_regions.js`)
+Mỗi vùng có `plan`: 4 chủ đề, mỗi chủ đề có từ vựng chính (w) và điểm ngữ pháp (g); Bản đồ trong game hiện ngữ pháp dưới tên chủ đề.
 A1: 1 Maple Street · 2 Sunny Market · 3 Oak School · 4 Riverside Park · 5 Downtown · 6 Harbor Beach
 A2: 7 Airport · 8 Clinic · 9 Central Station · 10 Office Tower · 11 Pine Mountain Camp
 B1: 12 University · 13 Radio Maple · 14 Lighthouse Museum · 15 Tech Valley
@@ -50,6 +51,18 @@ B1: 12 University · 13 Radio Maple · 14 Lighthouse Museum · 15 Tech Valley
 | Khám phá | 7 biển, 7 đồ vật | 14 | — |
 | Thi thử | Ms. Park, văn phòng chợ | 10 câu, đạt 7 | Mở đường sang Vùng 3 (chưa dựng) |
 
+## Nội dung Vùng 3 · Oak School (A1)
+| Chủ đề | Nhân vật | Từ và câu | Ngữ pháp | Nhiệm vụ trong thế giới |
+|---|---|---|---|---|
+| Đồ dùng học tập | Mr. Brown, lớp 1A vào được | 21 | this/these, It's/They're, a/an, mệnh lệnh | Lấy thước trên giá sách cạnh quả địa cầu, trả lời Kai (They're crayons), Zoe (Yes, it is) |
+| Giờ và ngày | Mrs. Hall, bàn trực cửa trường | 18 (thẻ đồng hồ vẽ SVG) | What time…, at + giờ, on + thứ | Đọc bảng thời khoá biểu, trả lời Max, Nora; nhìn đồng hồ tháp (2 giờ) trả lời ông Grey |
+| Một ngày của tôi | Tom, sân bóng | 19 | hiện tại đơn, he/she thêm -s, always/never | Nghe Lucy kể dưới cây sồi, kể lại cho Tom (She gets up…, She goes…) |
+| Môn học | Ms. Silva, góc vẽ cạnh vườn | 20 | favorite, because, good at | Tìm giày (ghế sân bóng), hộp màu (cạnh cột cờ), sách khoa học (dưới hoa hướng dương), trả lời Lucy |
+| Khám phá | 7 biển, 7 đồ vật | 14 | — | — |
+| Thi thử | Mr. Adams, cột cờ | 10 câu, đạt 7 | — | Mở đường sang Vùng 4 (chưa dựng) |
+
+Ngữ pháp (từ v0.3): mỗi chủ đề có `grammar` {title, vi, rule, ex, quiz}. Thẻ ngữ pháp hiện sau thẻ từ; luyện tập có thêm 1 câu điền chỗ trống; Sổ từ có nút "Ngữ pháp đã học". Vùng 1–2 đã được thêm ngữ pháp.
+
 Đi lại: xe buýt ở cổng mỗi vùng, hoặc bấm vùng đã mở trên Bản đồ. Bản lưu v2 (tự chuyển từ v1): tiến trình chủ đề chung, thi và vị trí theo vùng.
 Thêm vùng mới: `data_<vùng>.js` (META, NPCS, TOPICS, EXPLORE, TEST, FREE_TALK, AMBIENT, EXTRA_WORDS), `world_<vùng>.js` (W.found, W.sync, W.house nếu có nhà vào được), khai báo trong `REG` ở main.js, thêm vùng vào `tools/voice_lines.mjs` và giọng mới vào `tools/gen_voice.py`.
 
@@ -57,9 +70,10 @@ Thêm vùng mới: `data_<vùng>.js` (META, NPCS, TOPICS, EXPLORE, TEST, FREE_TA
 - Chạy thử: `node tools/serve.mjs 8731` rồi mở http://127.0.0.1:8731/?dev (window.__mb).
 - Giọng: `node tools/voice_lines.mjs > tools/voice_lines.json` rồi `python tools/gen_voice.py`.
 - Ảnh: `python tools/slice.py`.
-- Chụp kiểm tra: `OUT=<thư mục> node D:/Design/Game/tools/shots.mjs tools/dev/bot.mjs 844 390` (bot chơi trọn chủ đề Chào hỏi + làm bài thi). Vùng 2: `tools/dev/bot2.mjs` (xe buýt sang chợ, trọn 4 chủ đề, thi, tải lại, về Vùng 1); `tools/dev/shot_market.mjs` chụp nhanh.
+- Chụp kiểm tra: `OUT=<thư mục> node D:/Design/Game/tools/shots.mjs tools/dev/bot.mjs 844 390` (bot chơi trọn chủ đề Chào hỏi + làm bài thi). Vùng 2: `tools/dev/bot2.mjs` (xe buýt sang chợ, trọn 4 chủ đề, thi, tải lại, về Vùng 1); `tools/dev/shot_market.mjs` chụp nhanh. Vùng 3: `tools/dev/bot3.mjs` (xe buýt từ chợ sang trường, trọn 4 chủ đề, thẻ đồng hồ, ngữ pháp, thi, tải lại, về chợ).
 - Đăng: thư mục không gắn vào phiên, nên chép `game/` (trừ vendor) sang scratchpad rồi publish_files.
 
 ## Nhật ký
 - 2026-12-22: v0.1 Vùng 1. Bot chơi trọn chủ đề Chào hỏi (học → luyện → 3 bước nhiệm vụ) và làm hết 10 câu thi không lỗi. Chưa thử nhận dạng giọng nói thật (máy kiểm tra không có micro) và chưa thử hội thoại Claude trên claude.ai.
 - 2026-12-23: Duyệt 1 đồng ý. v0.2 Vùng 2 Sunny Market: 4 chủ đề, 80 từ và câu, quán cà phê vào được, 5 bộ ảnh mới (6 chân dung + 48 thẻ, Codex), 198 câu giọng mới (11 giọng), đổi vùng bằng xe buýt/bản đồ. Bot chơi trọn 4 chủ đề Vùng 2 + thi + tải lại + quay về Vùng 1 không lỗi; bot Vùng 1 vẫn chạy. Đăng lên artifact (đã công khai) và đẩy lên GitHub.
+- 2026-12-23: Duyệt 2 đồng ý. v0.3 Vùng 3 Oak School: 4 chủ đề 78 từ và câu, lớp 1A vào được, tháp đồng hồ, sân bóng, cây sồi, vườn trường; 4 bộ ảnh mới (6 chân dung + 36 thẻ, Codex); 11 giọng mới. Thêm ngữ pháp cho cả 12 chủ đề (thẻ + câu điền), lộ trình từ vựng/ngữ pháp 15 vùng hiện trên Bản đồ, chấm giọng hiểu giờ dạng 10:30. Sửa lỗi bảng mở đè làm kẹt game. Bot Vùng 3 chơi trọn không lỗi; bot Vùng 1 và 2 vẫn chạy. Đăng artifact v0.3 và đẩy GitHub.
