@@ -8,7 +8,7 @@
 - **Giai đoạn hiện tại:** bản 0.2 = Vùng 1 + Vùng 2 Sunny Market, chờ **Duyệt 2**.
 - **Cổng:** Duyệt 1 = bản 0.1 Vùng 1 → chủ dự án đồng ý (2026-12-23, "oke, làm tiếp vùng 2"). Duyệt 2 = bản 0.2 Vùng 2. Không tự duyệt.
 - **Artifact (CÔNG KHAI, chủ dự án tự chia sẻ):** slug 8b18e253-8d6b-44be-a95a-e70be5abef3c · https://claude.ai/artifact/JBE8JmdSzgJxjwyCSQNAuR · v0.1 = 1797933364-b02e · v0.2 = 1797992731-4906. Đăng lại phải kèm shared_live public + artifact_title. Khai báo năng lực: speech, sample, ui (claims all).
-- **GitHub:** https://github.com/Lihyang2003/tienganhdee (nhánh main). Chủ dự án yêu cầu đẩy lên sau mỗi lần xong việc.
+- **GitHub:** https://github.com/Lihyang2003/tienganhdee (nhánh main, công khai). Chơi trên GitHub Pages: https://lihyang2003.github.io/tienganhdee/ (Deploy from branch main, trang gốc chuyển vào game/; trò chuyện Claude không chạy ở đây). Chủ dự án yêu cầu đẩy lên sau mỗi lần xong việc.
 
 ## Quyết định của chủ dự án (2026-12-22)
 - Người học: người lớn mới học, CEFR A1 → B1/B2.
