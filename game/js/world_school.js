@@ -331,5 +331,9 @@ export function buildSchool(scene, Q) {
       if (n.marker) n.marker.position.y = (n.obj.userData.rig.k * 1.7) + .55 + Math.sin(t * 3 + n.ph) * .06;
     }
   };
+  for (const [x, z] of [[0, -4.6], [20, 2.4]]) { add(B.bin(0x2f6fd0), x, z); round(x, z, .35); }
+  add(B.birdHouse(), -28, -15); round(-28, -15, .2);
+  // từ dọc đường: chỗ lấp lánh, đi ngang là học được từ (data_road.js)
+  W.spots = [['bus', -37, 2.2, 2.4, 3.6], ['path', -18.7, 3.4, .7], ['bin', 0, -4.6, 1.2, 2.6], ['tower', -2, -11.6, 3.2, 3.2], ['roof', -11.4, 7, 3.6, 3], ['goal', 12.8, 12, 2.2, 3], ['football', 10.9, 9.9, .6, 2.6], ['birdhouse', -28, -14.4, 2.2, 3], ['flowers', -24, -12, 1, 3], ['mountain', 30, -2, 3]].map(([id, x, z, y, r]) => ({ id, x, z, y, r }));
   return W;
 }

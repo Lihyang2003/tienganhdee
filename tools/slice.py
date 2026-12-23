@@ -7,7 +7,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A, OUT = os.path.join(ROOT, 'art'), os.path.join(ROOT, 'game', 'img')
 SHEETS = {'portraits': (3, 2, 384), 'family': (4, 3, 320), 'home': (4, 3, 320), 'street': (4, 3, 320),
           'mportraits': (3, 2, 384), 'fruit': (4, 3, 320), 'clothes': (4, 3, 320), 'cafe': (4, 3, 320), 'shop': (4, 3, 320),
-          'sportraits': (3, 2, 384), 'school': (4, 3, 320), 'routine': (4, 3, 320), 'subject': (4, 3, 320)}
+          'sportraits': (3, 2, 384), 'school': (4, 3, 320), 'routine': (4, 3, 320), 'subject': (4, 3, 320),
+          'pportraits': (3, 2, 384), 'weather': (4, 3, 320), 'hobby': (4, 3, 320), 'body': (4, 3, 320), 'animal': (4, 3, 320), 'road': (4, 3, 320), 'road2': (4, 3, 320)}
 
 def bbox(im, bg):
     px = im.load(); w, h = im.size; x0, y0, x1, y1 = w, h, -1, -1

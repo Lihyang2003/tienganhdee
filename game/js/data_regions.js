@@ -26,10 +26,10 @@ export const REGIONS = [
     T('Một ngày của tôi', 'get up, have breakfast, go to school, do homework, go to bed', 'Hiện tại đơn; he / she thêm -s; always, usually, never'),
     T('Môn học', 'math, science, history, geography, art, music, P.E.', 'My favorite subject is…; because; easy / difficult'),
   ] },
-  { n: 4, id: 'park', lv: 'A1', en: 'Riverside Park', vi: 'Công viên Bờ Sông', color: '#3fa34d', plan: [
+  { n: 4, id: 'park', lv: 'A1', en: 'Riverside Park', vi: 'Công viên Bờ Sông', built: true, color: '#3fa34d', plan: [
     T('Thời tiết và mùa', 'sunny, rainy, windy, hot, cold, spring, summer, autumn, winter', 'It’s + tính từ; What’s the weather like?'),
     T('Sở thích và thể thao', 'swim, ride a bike, dance, play chess, tennis', 'can / can’t; like + V-ing'),
-    T('Cơ thể và sức khoẻ', 'head, arm, leg, stomach, headache, tired', 'have / has got; What’s the matter? I have a…'),
+    T('Cơ thể và sức khoẻ', 'head, arm, leg, stomach, headache, tired', 'What’s the matter?; I have / he has a…; My… hurts'),
     T('Động vật', 'duck, rabbit, squirrel, bird, fish, big, small, fast', 'So sánh hơn: bigger than, faster than'),
   ] },
   { n: 5, id: 'downtown', lv: 'A1', en: 'Downtown', vi: 'Trung tâm thị trấn', color: '#8a63d2', plan: [

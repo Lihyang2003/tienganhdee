@@ -55,6 +55,7 @@ export function makePlayer(camera, canvas, W, hooks) {
   P.goTo = (e, done) => {
     const pts = [], H = W.house, inT = W.insideHouse(e.x, e.z), inP = W.insideHouse(P.x, P.z);
     if (H && inT && !inP) pts.push(H.out, H.in); if (H && !inT && inP) pts.push(H.in, H.out);
+    const via = W.via?.(P.x, P.z, e.x, e.z); if (via) pts.push(...via);
     pts.push({ x: e.x, z: e.z, last: true, stop: Math.max(1.5, e.r * .55) });
     P.auto = { pts, done, best: 1e9, stuck: 0 };
   };

@@ -1062,6 +1062,138 @@
   "region": "street"
  },
  {
+  "key": "|road",
+  "text": "road",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Look left and right before you cross the road.",
+  "text": "Look left and right before you cross the road.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|sidewalk",
+  "text": "sidewalk",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Walk on the sidewalk.",
+  "text": "Walk on the sidewalk.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|street lamp",
+  "text": "street lamp",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The street lamp is on at night.",
+  "text": "The street lamp is on at night.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|fire hydrant",
+  "text": "fire hydrant",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The fire hydrant is red.",
+  "text": "The fire hydrant is red.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|fence",
+  "text": "fence",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|There is a white fence around the garden.",
+  "text": "There is a white fence around the garden.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|pond",
+  "text": "pond",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|There are ducks in the pond.",
+  "text": "There are ducks in the pond.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|duck",
+  "text": "duck",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The duck can swim.",
+  "text": "The duck can swim.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|leaves",
+  "text": "leaves",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The leaves are red and orange.",
+  "text": "The leaves are red and orange.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|grass",
+  "text": "grass",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|The grass is green.",
+  "text": "The grass is green.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|cloud",
+  "text": "cloud",
+  "who": "",
+  "region": "street"
+ },
+ {
+  "key": "|Look at that white cloud.",
+  "text": "Look at that white cloud.",
+  "who": "",
+  "region": "street"
+ },
+ {
   "key": "owen|Hello there! Welcome to Sunny Market!",
   "text": "Hello there! Welcome to Sunny Market!",
   "who": "owen",
@@ -2336,6 +2468,120 @@
  {
   "key": "|This part of town is coming soon!",
   "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|cloud",
+  "text": "cloud",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Look at that white cloud.",
+  "text": "Look at that white cloud.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|stall",
+  "text": "stall",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|This stall sells toys.",
+  "text": "This stall sells toys.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|flags",
+  "text": "flags",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The flags are very colorful.",
+  "text": "The flags are very colorful.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|wooden box",
+  "text": "wooden box",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The apples are in a wooden box.",
+  "text": "The apples are in a wooden box.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The truck is blue.",
+  "text": "The truck is blue.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|trash can",
+  "text": "trash can",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Put it in the trash can, please.",
+  "text": "Put it in the trash can, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|plant",
+  "text": "plant",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Water the plant, please.",
+  "text": "Water the plant, please.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|cat",
+  "text": "cat",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The cat is sleeping.",
+  "text": "The cat is sleeping.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|dog",
+  "text": "dog",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|The dog is very friendly.",
+  "text": "The dog is very friendly.",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "market"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
   "who": "",
   "region": "market"
  },
@@ -3706,5 +3952,1661 @@
   "text": "This part of town is coming soon!",
   "who": "",
   "region": "school"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|path",
+  "text": "path",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Follow the path to the river.",
+  "text": "Follow the path to the river.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|trash can",
+  "text": "trash can",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Put it in the trash can, please.",
+  "text": "Put it in the trash can, please.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|clock tower",
+  "text": "clock tower",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The clock tower is very old.",
+  "text": "The clock tower is very old.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|roof",
+  "text": "roof",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The roof is blue.",
+  "text": "The roof is blue.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|goal",
+  "text": "goal",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Kick the ball into the goal!",
+  "text": "Kick the ball into the goal!",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|football",
+  "text": "football",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|Can you kick the football?",
+  "text": "Can you kick the football?",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|bird house",
+  "text": "bird house",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|A bird lives in the bird house.",
+  "text": "A bird lives in the bird house.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|flowers",
+  "text": "flowers",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The flowers smell nice.",
+  "text": "The flowers smell nice.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|mountain",
+  "text": "mountain",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "|The mountains are very big.",
+  "text": "The mountains are very big.",
+  "who": "",
+  "region": "school"
+ },
+ {
+  "key": "june|Hi! I'm Ms. June, the park ranger. I watch the weather every day.",
+  "text": "Hi! I'm Ms. June, the park ranger. I watch the weather every day.",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "june|Look at the sky! Let's learn the words for weather and seasons.",
+  "text": "Look at the sky! Let's learn the words for weather and seasons.",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "|weather",
+  "text": "weather",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|sunny",
+  "text": "sunny",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|cloudy",
+  "text": "cloudy",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|rainy",
+  "text": "rainy",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|windy",
+  "text": "windy",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|snowy",
+  "text": "snowy",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|stormy",
+  "text": "stormy",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|hot",
+  "text": "hot",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|cold",
+  "text": "cold",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|warm",
+  "text": "warm",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|spring",
+  "text": "spring",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|summer",
+  "text": "summer",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|autumn",
+  "text": "autumn",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|winter",
+  "text": "winter",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|What's the weather like?",
+  "text": "What's the weather like?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's sunny and windy.",
+  "text": "It's sunny and windy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's cold today.",
+  "text": "It's cold today.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Take an umbrella. It's rainy.",
+  "text": "Take an umbrella. It's rainy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|What's your favorite season?",
+  "text": "What's your favorite season?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I like summer because it's hot.",
+  "text": "I like summer because it's hot.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "june|What's the weather like?",
+  "text": "What's the weather like?",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "|It's sunny.",
+  "text": "It's sunny.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "june|Is it cold today?",
+  "text": "Is it cold today?",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "|No, it isn't. It's warm.",
+  "text": "No, it isn't. It's warm.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "june|What's your favorite season?",
+  "text": "What's your favorite season?",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "|My favorite season is spring.",
+  "text": "My favorite season is spring.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "jack|Excuse me, what's the weather like today?",
+  "text": "Excuse me, what's the weather like today?",
+  "who": "jack",
+  "region": "park"
+ },
+ {
+  "key": "jack|Sunny and windy. A good day for kites!",
+  "text": "Sunny and windy. A good day for kites!",
+  "who": "jack",
+  "region": "park"
+ },
+ {
+  "key": "|It's rainy and cold.",
+  "text": "It's rainy and cold.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's snowy.",
+  "text": "It's snowy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "rita|I want to run tomorrow. What's the weather like tomorrow?",
+  "text": "I want to run tomorrow. What's the weather like tomorrow?",
+  "who": "rita",
+  "region": "park"
+ },
+ {
+  "key": "rita|Rainy and cold? Then I can run today!",
+  "text": "Rainy and cold? Then I can run today!",
+  "who": "rita",
+  "region": "park"
+ },
+ {
+  "key": "|It's sunny and hot.",
+  "text": "It's sunny and hot.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's windy and warm.",
+  "text": "It's windy and warm.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "sue|My eyes are not very good, dear. What season is it now?",
+  "text": "My eyes are not very good, dear. What season is it now?",
+  "who": "sue",
+  "region": "park"
+ },
+ {
+  "key": "sue|Autumn, of course! I love the red and yellow leaves.",
+  "text": "Autumn, of course! I love the red and yellow leaves.",
+  "who": "sue",
+  "region": "park"
+ },
+ {
+  "key": "|It's autumn.",
+  "text": "It's autumn.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's spring.",
+  "text": "It's spring.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's summer.",
+  "text": "It's summer.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "june|Great job! You are a weather expert now. Have a nice day!",
+  "text": "Great job! You are a weather expert now. Have a nice day!",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "june|People in the park always ask me about the weather. Please help them! Look at the sky, the trees and my weather board.",
+  "text": "People in the park always ask me about the weather. Please help them! Look at the sky, the trees and my weather board.",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "|What's the weather like? It's cloudy.",
+  "text": "What's the weather like? It's cloudy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Is it hot today? No, it isn't. It's cold.",
+  "text": "Is it hot today? No, it isn't. It's cold.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's windy. Let's fly a kite!",
+  "text": "It's windy. Let's fly a kite!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Is it cold? No, it isn't.",
+  "text": "Is it cold? No, it isn't.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|There is a lot of wind. It's windy.",
+  "text": "There is a lot of wind. It's windy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "rob|Hey there! I'm Coach Rob. I love sports!",
+  "text": "Hey there! I'm Coach Rob. I love sports!",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "rob|What can you do? Let me teach you some hobbies and sports.",
+  "text": "What can you do? Let me teach you some hobbies and sports.",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "|hobby",
+  "text": "hobby",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|swim",
+  "text": "swim",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|ride a bike",
+  "text": "ride a bike",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|dance",
+  "text": "dance",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|sing",
+  "text": "sing",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|play chess",
+  "text": "play chess",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|play tennis",
+  "text": "play tennis",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|play basketball",
+  "text": "play basketball",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|go fishing",
+  "text": "go fishing",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|draw",
+  "text": "draw",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|cook",
+  "text": "cook",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|take photos",
+  "text": "take photos",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|run",
+  "text": "run",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I can swim.",
+  "text": "I can swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I can't dance.",
+  "text": "I can't dance.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Can you play tennis?",
+  "text": "Can you play tennis?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Yes, I can.",
+  "text": "Yes, I can.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I like riding my bike.",
+  "text": "I like riding my bike.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|What do you do in your free time?",
+  "text": "What do you do in your free time?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "rob|Can you swim?",
+  "text": "Can you swim?",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "rob|Can you play chess?",
+  "text": "Can you play chess?",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "|No, I can't.",
+  "text": "No, I can't.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "rob|What do you do in your free time?",
+  "text": "What do you do in your free time?",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "rob|First, ask Mr. Lee. He is playing chess at the tables under the trees.",
+  "text": "First, ask Mr. Lee. He is playing chess at the tables under the trees.",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "lee|Swim? No, I can't swim. But I can play chess very well!",
+  "text": "Swim? No, I can't swim. But I can play chess very well!",
+  "who": "lee",
+  "region": "park"
+ },
+ {
+  "key": "rob|Hmm. Then ask Pia. She is dancing next to the music stage.",
+  "text": "Hmm. Then ask Pia. She is dancing next to the music stage.",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "pia|Sorry, I can't swim. I like dancing and singing!",
+  "text": "Sorry, I can't swim. I like dancing and singing!",
+  "who": "pia",
+  "region": "park"
+ },
+ {
+  "key": "rob|OK, ask Ned. He is with his bike on the path by the river, near the boats.",
+  "text": "OK, ask Ned. He is with his bike on the path by the river, near the boats.",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "ned|Yes, I can swim! I love swimming. I can ride a bike, too.",
+  "text": "Yes, I can swim! I love swimming. I can ride a bike, too.",
+  "who": "ned",
+  "region": "park"
+ },
+ {
+  "key": "rob|So, who can swim?",
+  "text": "So, who can swim?",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "rob|Ned! Perfect. He can swim in the race.",
+  "text": "Ned! Perfect. He can swim in the race.",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "|Ned can swim.",
+  "text": "Ned can swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Pia can swim.",
+  "text": "Pia can swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Mr. Lee can swim.",
+  "text": "Mr. Lee can swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "rob|Thank you! Come and watch the race on Sunday. And come and play tennis with me any time!",
+  "text": "Thank you! Come and watch the race on Sunday. And come and play tennis with me any time!",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "rob|I need a swimmer for the river race on Sunday. Can you find one? Ask people in the park.",
+  "text": "I need a swimmer for the river race on Sunday. Can you find one? Ask people in the park.",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "|I can ride a bike, but I can't swim.",
+  "text": "I can ride a bike, but I can't swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Can you play tennis? Yes, I can.",
+  "text": "Can you play tennis? Yes, I can.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|She likes dancing.",
+  "text": "She likes dancing.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|She can swim.",
+  "text": "She can swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Can you play chess? No, I can't.",
+  "text": "Can you play chess? No, I can't.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Can you sing?",
+  "text": "Can you sing?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "amy|Hello! I'm Nurse Amy. I help people when they feel ill in the park.",
+  "text": "Hello! I'm Nurse Amy. I help people when they feel ill in the park.",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "amy|Let's learn the parts of the body, and how to say what's wrong.",
+  "text": "Let's learn the parts of the body, and how to say what's wrong.",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "|body",
+  "text": "body",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|head",
+  "text": "head",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|eyes, nose, mouth",
+  "text": "eyes, nose, mouth",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|ear",
+  "text": "ear",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|hand",
+  "text": "hand",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|arm",
+  "text": "arm",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|leg",
+  "text": "leg",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|foot",
+  "text": "foot",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|stomach",
+  "text": "stomach",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|back",
+  "text": "back",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|headache",
+  "text": "headache",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|stomachache",
+  "text": "stomachache",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|a cold",
+  "text": "a cold",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|tired",
+  "text": "tired",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|What's the matter?",
+  "text": "What's the matter?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I have a headache.",
+  "text": "I have a headache.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|She has a cold.",
+  "text": "She has a cold.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|My leg hurts.",
+  "text": "My leg hurts.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I'm tired.",
+  "text": "I'm tired.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Get well soon!",
+  "text": "Get well soon!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "amy|What's the matter?",
+  "text": "What's the matter?",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "amy|Are you OK?",
+  "text": "Are you OK?",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "|No, I'm not. My leg hurts.",
+  "text": "No, I'm not. My leg hurts.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "amy|I have a cold.",
+  "text": "I have a cold.",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "|Oh no! Get well soon!",
+  "text": "Oh no! Get well soon!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "amy|A man is sitting on the bench near the bridge. He doesn't look well. Please ask him: What's the matter?",
+  "text": "A man is sitting on the bench near the bridge. He doesn't look well. Please ask him: What's the matter?",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "dan|Oh, thank you. I have a headache, and I'm very tired.",
+  "text": "Oh, thank you. I have a headache, and I'm very tired.",
+  "who": "dan",
+  "region": "park"
+ },
+ {
+  "key": "amy|So, what's the matter with him?",
+  "text": "So, what's the matter with him?",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "amy|A headache. OK, please take this bottle of water to him.",
+  "text": "A headache. OK, please take this bottle of water to him.",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "|He has a headache.",
+  "text": "He has a headache.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|He have a headache.",
+  "text": "He have a headache.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|He has a stomachache.",
+  "text": "He has a stomachache.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "dan|Water! Thank you. I feel better now.",
+  "text": "Water! Thank you. I feel better now.",
+  "who": "dan",
+  "region": "park"
+ },
+ {
+  "key": "amy|Well done! You are very kind. Maybe you can be a nurse one day!",
+  "text": "Well done! You are very kind. Maybe you can be a nurse one day!",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "amy|Can you help me today? Someone in the park needs help.",
+  "text": "Can you help me today? Someone in the park needs help.",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "|What's the matter? I have a stomachache.",
+  "text": "What's the matter? I have a stomachache.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|My back hurts.",
+  "text": "My back hurts.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I have a cold.",
+  "text": "I have a cold.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I'm very tired. I want to sleep.",
+  "text": "I'm very tired. I want to sleep.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|Hello, young friend! I'm Mr. Finn. I come here every day to feed the ducks.",
+  "text": "Hello, young friend! I'm Mr. Finn. I come here every day to feed the ducks.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "finn|There are many animals in this park. Let me tell you their names.",
+  "text": "There are many animals in this park. Let me tell you their names.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|animal",
+  "text": "animal",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|duck",
+  "text": "duck",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|swan",
+  "text": "swan",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|fish",
+  "text": "fish",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|frog",
+  "text": "frog",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|turtle",
+  "text": "turtle",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|rabbit",
+  "text": "rabbit",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|squirrel",
+  "text": "squirrel",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|bird",
+  "text": "bird",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|butterfly",
+  "text": "butterfly",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|bee",
+  "text": "bee",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|big / small",
+  "text": "big / small",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|fast / slow",
+  "text": "fast / slow",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The swan is bigger than the duck.",
+  "text": "The swan is bigger than the duck.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|A rabbit is faster than a turtle.",
+  "text": "A rabbit is faster than a turtle.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The turtle is very slow.",
+  "text": "The turtle is very slow.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Which is bigger?",
+  "text": "Which is bigger?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I like rabbits.",
+  "text": "I like rabbits.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|Which is bigger, the duck or the swan?",
+  "text": "Which is bigger, the duck or the swan?",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|The swan is bigger.",
+  "text": "The swan is bigger.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|Is the turtle fast?",
+  "text": "Is the turtle fast?",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|No, it isn't. It's slow.",
+  "text": "No, it isn't. It's slow.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|What animal do you like?",
+  "text": "What animal do you like?",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "finn|First, the rabbit. It is under the bushes, next to the picnic blanket.",
+  "text": "First, the rabbit. It is under the bushes, next to the picnic blanket.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|You found the rabbit!",
+  "text": "You found the rabbit!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|Next, the squirrel. It is in the big tree next to the chess tables.",
+  "text": "Next, the squirrel. It is in the big tree next to the chess tables.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|You found the squirrel!",
+  "text": "You found the squirrel!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|And the turtle. It is on a rock in the river, near the bridge.",
+  "text": "And the turtle. It is on a rock in the river, near the bridge.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|You found the turtle!",
+  "text": "You found the turtle!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|You found them all! Now tell me: which is faster, the rabbit or the turtle?",
+  "text": "You found them all! Now tell me: which is faster, the rabbit or the turtle?",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "finn|Right! But the turtle never stops. Slow and steady!",
+  "text": "Right! But the turtle never stops. Slow and steady!",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|The rabbit is faster than the turtle.",
+  "text": "The rabbit is faster than the turtle.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The turtle is faster than the rabbit.",
+  "text": "The turtle is faster than the rabbit.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The rabbit is fast than the turtle.",
+  "text": "The rabbit is fast than the turtle.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "finn|Thank you, my friend. Come and feed the ducks with me any time.",
+  "text": "Thank you, my friend. Come and feed the ducks with me any time.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "finn|I have three animal friends in this park. Can you find them for me?",
+  "text": "I have three animal friends in this park. Can you find them for me?",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|The bee is smaller than the bird.",
+  "text": "The bee is smaller than the bird.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Which is faster, the rabbit or the turtle?",
+  "text": "Which is faster, the rabbit or the turtle?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Riverside Park",
+  "text": "Riverside Park",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Please keep the park clean.",
+  "text": "Please keep the park clean.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Please keep dogs on a leash.",
+  "text": "Please keep dogs on a leash.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|No swimming in the river.",
+  "text": "No swimming in the river.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Tennis court",
+  "text": "Tennis court",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|First aid",
+  "text": "First aid",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Park office",
+  "text": "Park office",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|weather station",
+  "text": "weather station",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|wind vane",
+  "text": "wind vane",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|chess table",
+  "text": "chess table",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|basketball hoop",
+  "text": "basketball hoop",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|tent",
+  "text": "tent",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|music stage",
+  "text": "music stage",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "willow|Good afternoon! I'm Mrs. Willow. I take care of Riverside Park.",
+  "text": "Good afternoon! I'm Mrs. Willow. I take care of Riverside Park.",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "willow|Pass this test, and the bus to Downtown is yours.",
+  "text": "Pass this test, and the bus to Downtown is yours.",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "june|Tomorrow morning it's cloudy and cold. In the afternoon, it's sunny.",
+  "text": "Tomorrow morning it's cloudy and cold. In the afternoon, it's sunny.",
+  "who": "june",
+  "region": "park"
+ },
+ {
+  "key": "rob|Can you play basketball, Ned?",
+  "text": "Can you play basketball, Ned?",
+  "who": "rob",
+  "region": "park"
+ },
+ {
+  "key": "ned|No, I can't. But I can play tennis.",
+  "text": "No, I can't. But I can play tennis.",
+  "who": "ned",
+  "region": "park"
+ },
+ {
+  "key": "amy|What's the matter, Pia?",
+  "text": "What's the matter, Pia?",
+  "who": "amy",
+  "region": "park"
+ },
+ {
+  "key": "pia|My foot hurts, and I have a cold.",
+  "text": "My foot hurts, and I have a cold.",
+  "who": "pia",
+  "region": "park"
+ },
+ {
+  "key": "finn|Look! The frog is bigger than the fish, but the fish is faster.",
+  "text": "Look! The frog is bigger than the fish, but the fish is faster.",
+  "who": "finn",
+  "region": "park"
+ },
+ {
+  "key": "|RIVERSIDE PARK. Open: 6 a.m. – 10 p.m.. Tennis court: Monday – Friday. River race: Sunday, 9:00. Please keep dogs on a leash.",
+  "text": "RIVERSIDE PARK. Open: 6 a.m. – 10 p.m.. Tennis court: Monday – Friday. River race: Sunday, 9:00. Please keep dogs on a leash.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Hi, I'm Ned. I like riding my bike and swimming. I can swim very fast. I can't play chess, but my grandpa can. My favorite season is summer because it's hot.",
+  "text": "Hi, I'm Ned. I like riding my bike and swimming. I can swim very fast. I can't play chess, but my grandpa can. My favorite season is summer because it's hot.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's windy.",
+  "text": "It's windy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|It's Monday.",
+  "text": "It's Monday.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|He has a cold.",
+  "text": "He has a cold.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I can ride a bike.",
+  "text": "I can ride a bike.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "willow|What's the weather like today?",
+  "text": "What's the weather like today?",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "|It's rainy.",
+  "text": "It's rainy.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "willow|Wonderful! You passed. Enjoy your trip to Downtown!",
+  "text": "Wonderful! You passed. Enjoy your trip to Downtown!",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "willow|Nearly there! Practice a little more and come back.",
+  "text": "Nearly there! Practice a little more and come back.",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "willow|Tell me about your free time. What can you do? What do you like doing?",
+  "text": "Tell me about your free time. What can you do? What do you like doing?",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "jack|I come here to go fishing every Saturday.",
+  "text": "I come here to go fishing every Saturday.",
+  "who": "jack",
+  "region": "park"
+ },
+ {
+  "key": "rita|I run in the park every morning. It is good for my body.",
+  "text": "I run in the park every morning. It is good for my body.",
+  "who": "rita",
+  "region": "park"
+ },
+ {
+  "key": "sue|I love autumn. The park is so beautiful.",
+  "text": "I love autumn. The park is so beautiful.",
+  "who": "sue",
+  "region": "park"
+ },
+ {
+  "key": "lee|Can you play chess? Come and play with me one day.",
+  "text": "Can you play chess? Come and play with me one day.",
+  "who": "lee",
+  "region": "park"
+ },
+ {
+  "key": "pia|I like dancing. Can you dance?",
+  "text": "I like dancing. Can you dance?",
+  "who": "pia",
+  "region": "park"
+ },
+ {
+  "key": "dan|I feel much better now. Thank you!",
+  "text": "I feel much better now. Thank you!",
+  "who": "dan",
+  "region": "park"
+ },
+ {
+  "key": "ned|My bike is faster than my brother's bike!",
+  "text": "My bike is faster than my brother's bike!",
+  "who": "ned",
+  "region": "park"
+ },
+ {
+  "key": "willow|Please learn the four topics in the park first. Then come back for the test.",
+  "text": "Please learn the four topics in the park first. Then come back for the test.",
+  "who": "willow",
+  "region": "park"
+ },
+ {
+  "key": "|Welcome to Riverside Park!",
+  "text": "Welcome to Riverside Park!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Today: sunny and windy",
+  "text": "Today: sunny and windy",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Tomorrow: rainy and cold",
+  "text": "Tomorrow: rainy and cold",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|bottle of water",
+  "text": "bottle of water",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the park office.",
+  "text": "The bus leaves after you pass the test at the park office.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|river",
+  "text": "river",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The river is long and blue.",
+  "text": "The river is long and blue.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|bridge",
+  "text": "bridge",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Walk over the bridge.",
+  "text": "Walk over the bridge.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|boat",
+  "text": "boat",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|There is a boat on the river.",
+  "text": "There is a boat on the river.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|rock",
+  "text": "rock",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The turtle is on the rock.",
+  "text": "The turtle is on the rock.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|kite",
+  "text": "kite",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The kite is high in the sky.",
+  "text": "The kite is high in the sky.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|picnic basket",
+  "text": "picnic basket",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Let's have a picnic!",
+  "text": "Let's have a picnic!",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The butterfly is beautiful.",
+  "text": "The butterfly is beautiful.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The bee is on a flower.",
+  "text": "The bee is on a flower.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The bird is singing.",
+  "text": "The bird is singing.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|leaves",
+  "text": "leaves",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The leaves are red and orange.",
+  "text": "The leaves are red and orange.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|grass",
+  "text": "grass",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The grass is green.",
+  "text": "The grass is green.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|mountain",
+  "text": "mountain",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The mountains are very big.",
+  "text": "The mountains are very big.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|cloud",
+  "text": "cloud",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Look at that white cloud.",
+  "text": "Look at that white cloud.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|sun",
+  "text": "sun",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The sun is hot today.",
+  "text": "The sun is hot today.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The duck can swim.",
+  "text": "The duck can swim.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|flowers",
+  "text": "flowers",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The flowers smell nice.",
+  "text": "The flowers smell nice.",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|street lamp",
+  "text": "street lamp",
+  "who": "",
+  "region": "park"
+ },
+ {
+  "key": "|The street lamp is on at night.",
+  "text": "The street lamp is on at night.",
+  "who": "",
+  "region": "park"
  }
 ]

@@ -230,5 +230,7 @@ export function buildStreet(scene, Q) {
       if (n.marker) n.marker.position.y = (n.obj.userData.rig.k * 1.7) + .55 + Math.sin(t * 3 + n.ph) * .06;
     }
   };
+  // từ dọc đường: chỗ lấp lánh, đi ngang là học được từ (data_road.js)
+  W.spots = [['road', -52, 0, 1, 2.6], ['sidewalk', -46, -5, .9], ['lamp', -18, -6.3, 2.6], ['lamp', 18, -6.3, 2.6], ['hydrant', -30, -6, 1.2], ['fence', -12.4, -7.2, 1.3], ['pond', -28, 16.2, .9, 3.4], ['duck', -23.2, 19, .8, 3.2], ['leaves', -35.6, 14.2, .7], ['grass', -12, 14, .6], ['bus', 53.5, -2.1, 2.2, 3.4], ['cloud', 30, 12, 3.2]].map(([id, x, z, y, r]) => ({ id, x, z, y, r }));
   return W;
 }

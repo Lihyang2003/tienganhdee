@@ -312,5 +312,8 @@ export function buildMarket(scene, Q) {
       if (n.marker) n.marker.position.y = (n.obj.userData.rig.k * 1.7) + .55 + Math.sin(t * 3 + n.ph) * .06;
     }
   };
+  for (const [x, z] of [[-23.2, -6.2], [23.2, 6.6]]) { add(B.bin(), x, z); round(x, z, .35); }
+  // từ dọc đường: chỗ lấp lánh, đi ngang là học được từ (data_road.js)
+  W.spots = [['cloud', -33, -3, 3.4], ['stall', 16, -8.8, 2.4], ['flags', -20, 4, 3.4], ['box', -15.6, 12.8, 1.1, 2.6], ['truck', 6.6, -18.6, 2], ['bin', -23.2, -6.2, 1.2, 2.6], ['plant', -24, -3.2, 1.7], ['cat', 17.2, 9.2, .6, 2.6], ['dog', -16.9, -6.7, .9, 2.6], ['bench', -5, 1, 1.2, 2.6]].map(([id, x, z, y, r]) => ({ id, x, z, y, r }));
   return W;
 }

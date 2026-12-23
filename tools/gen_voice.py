@@ -36,6 +36,13 @@ VOICES = {
     'kai': ('en-PH-JamesNeural', 6, 18), 'zoe': ('en-US-AnaNeural', 4, 8),
     'max': ('en-ZA-LukeNeural', 6, 16), 'nora': ('en-NZ-MollyNeural', 2, 12),
     'grey': ('en-IE-ConnorNeural', -10, -10),
+    # Vùng 4 · Riverside Park
+    'june': ('en-KE-AsiliaNeural', -4, 0), 'rob': ('en-NG-AbeoNeural', 0, -4),
+    'amy': ('en-PH-RosaNeural', 0, 4), 'finn': ('en-GB-OliverNeural', -14, -18),
+    'willow': ('en-IN-NeerjaNeural', -6, -6), 'ned': ('en-SG-WayneNeural', 8, 20),
+    'jack': ('en-HK-SamNeural', -4, -6), 'rita': ('en-US-EmmaNeural', 4, 4),
+    'sue': ('en-NG-EzinneNeural', -14, -6), 'lee': ('en-TZ-ElimuNeural', -10, -12),
+    'pia': ('en-US-AnaNeural', 4, 14), 'dan': ('en-KE-ChilembaNeural', -4, -4),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 

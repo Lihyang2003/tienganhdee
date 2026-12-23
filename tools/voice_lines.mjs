@@ -3,7 +3,9 @@
 import { pathToFileURL } from 'node:url';
 import path from 'node:path';
 const D = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/(\w:)/, '$1')), '..', 'game', 'js');
-const REG = ['street', 'market', 'school'];
+const REG = ['street', 'market', 'school', 'park'];
+const { ROAD } = await import(pathToFileURL(path.join(D, 'data_road.js')).href);
+import fs from 'node:fs';
 const out = new Map();
 const norm = t => String(t).replace(/\s+/g, ' ').trim();
 function add(text, who, region) {
@@ -30,5 +32,8 @@ for (const R of REG) {
   if (R === 'street') add('My name is Mai. I\'m from Vietnam.', '', R);
   add(`The bus leaves after you pass the test at ${M.META.testPlaceEn}.`, '', R);
   add('This part of town is coming soon!', '', R);
+  // từ dọc đường: chỉ những chỗ lấp lánh có trong bản đồ vùng này
+  const sp = (fs.readFileSync(path.join(D, `world_${R}.js`), 'utf8').match(/W\.spots = \[(.*)\]\.map/) || [])[1] || '';
+  for (const [, id] of sp.matchAll(/\['(\w+)'/g)) { const w = ROAD[id]; if (w) { add(w.en, '', R); if (w.ex) add(w.ex, '', R); } }
 }
 process.stdout.write(JSON.stringify([...out.values()], null, 1));

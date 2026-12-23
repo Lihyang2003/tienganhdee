@@ -249,3 +249,14 @@ svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
 u.gap { text-decoration: none; display: inline-block; min-width: 54px; border-bottom: 3px solid var(--yl); color: var(--yl); text-align: center; }
 .clock { display: grid; place-items: center; background: #fff; }
 .clock svg { width: 82%; height: 82%; }
+
+/* ---------- từ dọc đường ---------- */
+#roadw { position: absolute; right: max(12px, env(safe-area-inset-right)); top: 66px; display: flex; gap: 10px; align-items: center; text-align: left; max-width: min(300px, 40vw); padding: 8px 14px 8px 8px; border-radius: 16px; background: rgba(255, 248, 238, .97); border: 2px solid #f2c230; box-shadow: 0 6px 18px rgba(0,0,0,.18); z-index: 6; }
+#roadw.go { animation: roadIn .35s cubic-bezier(.2,1.4,.4,1), roadOut .5s ease-in 4.7s forwards; }
+#roadw .th { width: 54px; height: 54px; flex: none; border-radius: 12px; background: #fff center / cover; }
+#roadw .tx { display: grid; line-height: 1.2; }
+#roadw i { font: 800 11px/1.2 var(--f1); font-style: normal; color: #c98a00; letter-spacing: .02em; }
+#roadw b { font: 800 20px/1.15 var(--f1); color: var(--tl); }
+#roadw .tx > span { font-size: 13px; color: var(--mut); }
+@keyframes roadIn { from { transform: translateX(30px) scale(.85); opacity: 0; } }
+@keyframes roadOut { to { transform: translateX(20px); opacity: 0; } }

@@ -407,18 +407,18 @@ export function cloud() {
   for (let i = 0; i < n; i++) { const b = new THREE.Mesh(new THREE.IcosahedronGeometry(2 + Math.random() * 2.2, 1), m); b.position.set(i * 2.6 - n * 1.3, Math.random() * 1.2, (Math.random() - .5) * 2.5); b.scale.y = .65; g.add(b); }
   return g;
 }
-export function water(w, d) {
+export function water(w, d, strip = false) {
   const m = new THREE.ShaderMaterial({
     transparent: true, fog: true,
     uniforms: THREE.UniformsUtils.merge([THREE.UniformsLib.fog, { t: { value: 0 }, deep: { value: new THREE.Color(0x1f7fa6) }, light: { value: new THREE.Color(0x7fd6e8) } }]),
     vertexShader: `uniform float t; varying vec2 vU; varying vec3 vW; #include <fog_pars_vertex>
       void main(){ vU = uv; vec3 p = position; p.z += sin(p.x*1.3+t*1.6)*.03 + cos(p.y*1.7+t*1.2)*.03; vec4 wp = modelMatrix*vec4(p,1.); vW = wp.xyz; vec4 mvPosition = viewMatrix*wp; gl_Position = projectionMatrix*mvPosition; #include <fog_vertex> }`.replace(/#include <(\w+)>/g, '\n#include <$1>\n'),
     fragmentShader: `uniform float t; uniform vec3 deep, light; varying vec2 vU; varying vec3 vW; #include <fog_pars_fragment>
-      void main(){ vec2 c = vU - .5; float e = smoothstep(.5, .36, length(c)); vec3 col = mix(light, deep, e*.8);
+      void main(){ vec2 c = vU - .5; float e = ${strip ? 'smoothstep(.5, .18, abs(c.y))' : 'smoothstep(.5, .36, length(c))'}; vec3 col = mix(light, deep, e*.8);
         float r = sin(vW.x*3.1 + t*1.8) * sin(vW.z*2.7 - t*1.4); col += vec3(.9) * smoothstep(.86, .99, r) * .55;
         gl_FragColor = vec4(col, .9); #include <fog_fragment> }`.replace(/#include <(\w+)>/g, '\n#include <$1>\n'),
   });
-  const p = new THREE.Mesh(new THREE.CircleGeometry(.5, 40), m); p.scale.set(w, d, 1); p.rotation.x = -Math.PI / 2; p.receiveShadow = true;
+  const p = new THREE.Mesh(strip ? new THREE.PlaneGeometry(1, 1, 80, 4) : new THREE.CircleGeometry(.5, 40), m); p.scale.set(w, d, 1); p.rotation.x = -Math.PI / 2; p.receiveShadow = true;
   // CircleGeometry uv: 0..1 nên tâm ở .5
   return p;
 }
@@ -641,3 +641,6 @@ export function priceTag(text, o = {}) {
   return p;
 }
 export function cup(color = 0xffffff) { const g = new THREE.Group(); g.add(at(cyl(.05, .04, .09, color, 10), 0, .045, 0)); g.add(at(cyl(.08, .08, .01, color, 12), 0, .005, 0)); return g; }
+// thùng rác và nhà chim (từ dọc đường)
+export function bin(color = 0x3f7a4a) { const g = new THREE.Group(); g.add(at(cyl(.28, .24, .8, color, 12), 0, .4, 0)); g.add(at(cyl(.31, .31, .06, shade(color, -.08), 12), 0, .83, 0)); g.add(at(box(.18, .05, .05, 0x2d3a3a), 0, .88, 0)); return g; }
+export function birdHouse() { const g = new THREE.Group(); g.add(at(cyl(.05, .06, 2.2, 0x6b4a2e, 6), 0, 1.1, 0)); g.add(at(box(.42, .46, .38, 0xf2c230), 0, 2.4, 0)); const r = new THREE.Mesh(new THREE.ConeGeometry(.38, .3, 4), mat(0xd9302b)); r.rotation.y = Math.PI / 4; r.position.y = 2.78; g.add(sh(r)); g.add(at(cyl(.07, .07, .03, 0x2a1d18, 10).rotateX(Math.PI / 2), 0, 2.45, .2)); return g; }

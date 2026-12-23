@@ -3,7 +3,8 @@ import * as THREE from 'three';
 import { makePlayer } from './player.js';
 import { REGIONS, LEVELS } from './data_regions.js';
 import { sky as makeSky } from './build.js';
-import { ctx, loadVoice, music, sfx, speech } from './audio.js';
+import { ctx, loadVoice, music, sfx, speech, say } from './audio.js';
+import { ROAD } from './data_road.js';
 import { $, esc, S, toast, line, talk, modal, closeModal, isBusy, imgUrl, ICON, hold, release } from './ui.js';
 import * as L from './lesson.js';
 
@@ -16,13 +17,14 @@ const REG = {
   street: { data: () => import('./data_street.js'), world: () => import('./world_street.js').then(m => m.buildStreet), topics: ['greet', 'intro', 'family', 'home'] },
   market: { data: () => import('./data_market.js'), world: () => import('./world_market.js').then(m => m.buildMarket), topics: ['money', 'fruit', 'clothes', 'cafe'] },
   school: { data: () => import('./data_school.js'), world: () => import('./world_school.js').then(m => m.buildSchool), topics: ['supplies', 'time', 'routine', 'subjects'] },
+  park: { data: () => import('./data_park.js'), world: () => import('./world_park.js').then(m => m.buildPark), topics: ['weather', 'hobbies', 'health', 'animals'] },
 };
 const regInfo = id => REGIONS.find(r => r.id === id);
 const built = id => !!REG[id];
 
 // ---------- lưu tiến trình ----------
 const KEY = 'maplebay.v1';
-const fresh = () => ({ v: 2, name: '', region: 'street', topics: {}, explore: {}, words: {}, tests: {}, pos: {}, opts: { vi: true, music: true }, cur: null });
+const fresh = () => ({ v: 2, name: '', region: 'street', topics: {}, explore: {}, road: {}, words: {}, tests: {}, pos: {}, opts: { vi: true, music: true }, cur: null });
 function migrate(s) {
   if (!s || typeof s !== 'object') return null;
   if (s.v === 1) { s.tests = { street: s.test || { passed: false, best: 0 } }; s.pos = s.pos ? { street: s.pos } : {}; s.region = 'street'; delete s.test; s.v = 2; }
@@ -65,7 +67,7 @@ function clearScene() {
   for (const o of [...scene.children]) {
     if (KEEP.has(o)) continue;
     scene.remove(o);
-    o.traverse(m => { m.geometry?.dispose?.(); const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []; ms.forEach(x => { x.map?.dispose?.(); x.dispose?.(); }); });
+    o.traverse(m => { m.geometry?.dispose?.(); const ms = Array.isArray(m.material) ? m.material : m.material ? [m.material] : []; ms.forEach(x => { if (!m.userData.keep) x.map?.dispose?.(); x.dispose?.(); }); });
   }
 }
 async function loadRegion(id, onProg) {
@@ -77,6 +79,7 @@ async function loadRegion(id, onProg) {
   for (const k of Object.keys(W)) delete W[k];
   Object.assign(W, nw);
   scene.add(makeSky());
+  setupSpots(); $('roadw').hidden = true;
   onProg?.(.5);
   if (!P) P = makePlayer(camera, canvas, W, { interact: () => interact(aimed), tap: tapAt, blocked: () => toast('Đường bị chắn, đi vòng nhé') });
   Object.assign(P, { x: W.spawn.x, z: W.spawn.z, yaw: W.spawn.yaw, pitch: -.05, auto: null, frozen: false }, save.pos[id] || {});
@@ -121,6 +124,45 @@ function refresh() {
   $('bookN').textContent = Object.keys(save.words).length;
   persist();
 }
+// ---------- từ dọc đường: đi ngang chỗ lấp lánh là học được từ ----------
+let sparkTex = null;
+function setupSpots() {
+  if (!sparkTex) {
+    const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+    const gr = g.createRadialGradient(32, 32, 0, 32, 32, 30); gr.addColorStop(0, 'rgba(255,255,230,1)'); gr.addColorStop(.25, 'rgba(255,214,90,.9)'); gr.addColorStop(1, 'rgba(255,190,40,0)');
+    g.fillStyle = gr; g.fillRect(0, 0, 64, 64); g.fillStyle = '#fff';
+    g.beginPath(); for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2, r = i % 2 ? 7 : 30; g.lineTo(32 + Math.cos(a) * r, 32 + Math.sin(a) * r); } g.fill();
+    sparkTex = new THREE.CanvasTexture(c); sparkTex.colorSpace = THREE.SRGBColorSpace;
+  }
+  for (const s of W.spots || []) {
+    if (!ROAD[s.id]) continue;
+    s.sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: sparkTex, transparent: true, depthWrite: false, fog: false }));
+    s.sp.userData.keep = true; s.sp.scale.setScalar(.6); s.sp.position.set(s.x, s.y ?? 1.5, s.z); s.sp.visible = !save.road[s.id]; s.ph = Math.random() * 6; scene.add(s.sp);
+  }
+}
+const roadIds = () => [...new Set((W.spots || []).map(s => s.id).filter(id => ROAD[id]))];
+function checkSpots() {
+  if (isBusy() || !W.spots) return;
+  for (const s of W.spots) {
+    if (save.road[s.id] || !ROAD[s.id]) continue;
+    if (Math.hypot(s.x - P.x, s.z - P.z) < (s.r || 3) && W.insideHouse(s.x, s.z) === W.insideHouse(P.x, P.z)) { discover(s.id); break; }
+  }
+}
+let roadT = 0;
+function discover(id) {
+  const w = ROAD[id]; save.road[id] = 1; addWords([w], 'road');
+  for (const s of W.spots) if (s.id === id && s.sp) s.sp.visible = false;
+  sfx.pop(); say(w.en);
+  const ids = roadIds(), n = ids.filter(i => save.road[i]).length, el = $('roadw');
+  el.innerHTML = `${w.img ? `<span class="th" style="background-image:url(${imgUrl(w.img)})"></span>` : ''}<span class="tx"><i>TỪ DỌC ĐƯỜNG · ${n}/${ids.length}</i><b>${esc(w.en)}</b><span>${esc(w.vi)}</span></span>`;
+  el.hidden = false; el.classList.remove('go'); void el.offsetWidth; el.classList.add('go'); el.dataset.id = id;
+  clearTimeout(roadT); roadT = setTimeout(() => (el.hidden = true), 5200);
+  $('bookN').textContent = Object.keys(save.words).length; persist();
+}
+$('roadw').onclick = async () => {
+  const w = ROAD[$('roadw').dataset.id]; $('roadw').hidden = true; if (!w || isBusy()) return;
+  sfx.click(); P.frozen = true; await L.wordCard({ ...w, note: w.ex ? `Ví dụ: ${w.ex} · ${w.exVi}` : '' }, 'Từ dọc đường'); P.frozen = false;
+};
 function addWords(items, t) { for (const it of items) if (!save.words[it.en]) save.words[it.en] = { en: it.en, vi: it.vi, img: it.img || '', sw: it.sw || '', t, box: 0 }; }
 
 // ---------- tương tác ----------
@@ -322,7 +364,7 @@ function tapAt(x, y) {
 }
 
 // ---------- khởi động ----------
-let started = false, last = performance.now(), saveT = 0;
+let started = false, last = performance.now(), saveT = 0, spotT = 0;
 async function boot(hotData) {
   const hs = migrate(hotData?.save); if (hs) save = hs;
   if (!built(save.region) || !unlocked(save.region)) save.region = 'street';
@@ -354,6 +396,8 @@ function frame(now) {
   if (started) { P.update(dt); aim(); }
   else { P.yaw += dt * .04; camera.position.set(P.x, 1.62, P.z); camera.rotation.set(-.02, P.yaw, 0, 'YXZ'); }
   W.update(dt, t, P);
+  for (const s of W.spots || []) if (s.sp?.visible) { s.sp.position.y = (s.y ?? 1.5) + Math.sin(t * 2.4 + s.ph) * .12; s.sp.material.rotation = t * .8 + s.ph; s.sp.scale.setScalar(.55 + Math.sin(t * 4 + s.ph) * .08); }
+  if (started && (spotT += dt) > .2) { spotT = 0; checkSpots(); }
   sun.target.position.set(P.x, 0, P.z); sun.position.copy(sun.target.position).addScaledVector(SUN, 70);
   renderer.render(scene, camera);
   if (started && (saveT += dt) > 3) { saveT = 0; save.pos[R] = { x: +P.x.toFixed(2), z: +P.z.toFixed(2), yaw: +P.yaw.toFixed(3) }; persist(); }
