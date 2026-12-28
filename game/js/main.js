@@ -43,7 +43,10 @@ const hot = window.claude?.hot;
 hot?.snapshot?.(() => ({ save }));
 const TS = id => (save.topics[id] ||= { stage: 'new', step: 0, stars: 0 });
 const TST = (r = R) => (save.tests[r] ||= { passed: false, best: 0 });
-const unlocked = id => { const n = regInfo(id)?.n; if (n === 1) return true; const prev = REGIONS.find(r => r.n === n - 1); return !!prev && !!save.tests[prev.id]?.passed; };
+// Đi tự do: mọi vùng đã dựng đều mở ngay (chủ dự án 2026-12-28). Thi thử chỉ còn là dấu hoàn thành vùng.
+const unlocked = id => built(id);
+// gợi ý thứ tự học: vùng trước đã đỗ thi chưa
+const prevDone = id => { const n = regInfo(id)?.n; if (n === 1) return true; const prev = REGIONS.find(r => r.n === n - 1); return !!prev && !!save.tests[prev.id]?.passed; };
 
 // ---------- cảnh 3D ----------
 const canvas = $('c');
@@ -252,7 +255,7 @@ async function mayor() {
     await talk(D.TEST.intro);
     const r = await L.runTest(D.TEST, D.META.title); if (!r) return;
     test.best = Math.max(test.best, r.score);
-    if (r.passed) { test.passed = true; refresh(); await line(D.TEST.pass_line); const nx = REGIONS.find(x => x.n === D.META.n + 1); toast(nx && built(nx.id) ? `Đã mở xe buýt sang ${esc(nx.vi)}` : 'Bạn đã hoàn thành vùng này!', true); }
+    if (r.passed) { test.passed = true; refresh(); await line(D.TEST.pass_line); const nx = REGIONS.find(x => x.n === D.META.n + 1); toast(nx && built(nx.id) ? `Hoàn thành Vùng ${D.META.n}! Gợi ý: đi tiếp ${esc(nx.vi)}` : 'Bạn đã hoàn thành vùng này!', true); }
     else await line(D.TEST.fail_line);
     return;
   }
@@ -260,17 +263,16 @@ async function mayor() {
   if (v === 'chat') await L.freeTalk(D.FREE_TALK);
   if (v === 'test') { const r = await L.runTest(D.TEST, D.META.title); if (r) test.best = Math.max(test.best, r.score); }
 }
-// xe buýt: đi tới các vùng kề bên đã mở
+// xe buýt: đi thẳng tới vùng kề bên, hoặc mở bản đồ để chọn bất kỳ vùng nào đã dựng
 async function gate() {
   const n = D.META.n, opts = [];
   for (const r of REGIONS.filter(r => Math.abs(r.n - n) === 1)) {
-    if (!unlocked(r.id)) continue;
     opts.push(built(r.id) ? { t: `Đi ${r.vi}`, v: r.id, cls: 'pri' } : { t: `${r.vi} (sắp mở)`, v: 'soon' });
   }
-  if (!opts.length) return line({ who: '', en: `The bus leaves after you pass the test at ${D.META.testPlaceEn}.`, vi: `Xe buýt chỉ chạy khi bạn đã đỗ bài thi ở ${D.META.testPlace}.` });
   opts.sort((a, b) => (b.cls ? 1 : 0) - (a.cls ? 1 : 0));
-  const v = await line(D.AMBIENT.bus, { buttons: [...opts, { t: 'Ở lại', v: 'stay' }] });
+  const v = await line(D.AMBIENT.bus, { buttons: [...opts, { t: 'Chọn vùng khác trên bản đồ', v: 'map', cls: 'teal' }, { t: 'Ở lại', v: 'stay' }] });
   if (v === 'soon') return line({ who: '', en: 'This part of town is coming soon!', vi: 'Vùng này sắp mở, bạn chờ bản sau nhé!' });
+  if (v === 'map') return openMap();
   if (REG[v]) await travel(v);
 }
 async function travel(id) {
@@ -289,9 +291,9 @@ async function travel(id) {
 function regionProgress(id) { const ts = REG[id]?.topics || []; return (ts.filter(t => save.topics[t]?.stage === 'done').length + (save.tests[id]?.passed ? 1 : 0)) / 5; }
 function openMap() {
   const sh = modal(`<div class="mapart"><b>Thế giới Maple Bay</b></div>
-    <p style="margin:0 0 4px;color:var(--mut)">15 vùng · 60 chủ đề · đi từ A1 lên B1. Mỗi vùng có 4 chủ đề, khám phá và thi thử để mở vùng sau. Bấm vào vùng đã mở để đi xe buýt tới.</p>` +
+    <p style="margin:0 0 4px;color:var(--mut)">15 vùng · 60 chủ đề · đi từ A1 lên B1. Mỗi vùng có 4 chủ đề, khám phá và thi thử. Đi vùng nào cũng được: bấm vào vùng để đi xe buýt tới. Đỗ thi thử thì vùng có dấu ✓.</p>` +
     LEVELS.map(lv => `<div class="lv"><span>${lv.id}</span>${esc(lv.vi)} · ${esc(lv.en)}</div><div class="regs">` +
-      REGIONS.filter(r => r.lv === lv.id).map(r => { const open = built(r.id) && unlocked(r.id); return `<div class="reg ${r.id === R ? 'here' : open ? 'open' : 'lock'}" ${open && r.id !== R ? `data-go="${r.id}" role="button" tabindex="0"` : ''}><span class="n" style="background:${r.color}">${r.n}</span><h3>${esc(r.en)}</h3><div class="vi">${esc(r.vi)}${r.id === R ? ' · bạn ở đây' : open ? ' · bấm để đi' : built(r.id) ? ' · đỗ vùng trước để mở' : ''}</div><ul>${r.plan.map(p => `<li>${esc(p.t)}<small>${esc(p.g)}</small></li>`).join('')}</ul>${built(r.id) ? `<div class="pg"><i style="width:${regionProgress(r.id) * 100}%"></i></div>` : ''}</div>`; }).join('') + '</div>').join(''), { wide: true });
+      REGIONS.filter(r => r.lv === lv.id).map(r => { const open = built(r.id) && unlocked(r.id), done = !!save.tests[r.id]?.passed; return `<div class="reg ${r.id === R ? 'here' : open ? 'open' : 'lock'}" ${open && r.id !== R ? `data-go="${r.id}" role="button" tabindex="0"` : ''}><span class="n" style="background:${r.color}">${done ? '✓' : r.n}</span><h3>${esc(r.en)}</h3><div class="vi">${esc(r.vi)}${r.id === R ? ' · bạn ở đây' : open ? (done ? ' · đã xong · bấm để đi' : prevDone(r.id) ? ' · bấm để đi' : ' · bấm để đi (nên học xong vùng trước)') : ' · sắp mở'}</div><ul>${r.plan.map(p => `<li>${esc(p.t)}<small>${esc(p.g)}</small></li>`).join('')}</ul>${built(r.id) ? `<div class="pg"><i style="width:${regionProgress(r.id) * 100}%"></i></div>` : ''}</div>`; }).join('') + '</div>').join(''), { wide: true });
   sh.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { sfx.click(); closeModal(); travel(b.dataset.go); });
 }
 function openBook() {
