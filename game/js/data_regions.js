@@ -74,25 +74,25 @@ export const REGIONS = [
     T('Kế hoạch tương lai', 'plan, hope, maybe, next year', 'will, might, be going to'),
     T('An toàn khi đi rừng', 'danger, careful, map, lost, signal', 'must / mustn’t; câu điều kiện loại 1'),
   ] },
-  { n: 12, id: 'uni', lv: 'B1', en: 'Bayview University', vi: 'Đại học Bayview', color: '#7a4fb0', plan: [
+  { n: 12, id: 'uni', lv: 'B1', built: true, en: 'Bayview University', vi: 'Đại học Bayview', color: '#7a4fb0', plan: [
     T('Nghe giảng', 'lecture, notes, topic, main idea, example', 'Từ nối: however, therefore, for example'),
     T('Nêu ý kiến', 'opinion, agree, disagree, point, reason', 'In my opinion…; I agree because…'),
     T('Làm việc nhóm', 'task, role, suggest, share', 'Why don’t we…? / How about + V-ing?'),
     T('Thuyết trình', 'slide, introduce, conclude, question', 'Hiện tại hoàn thành và quá khứ đơn'),
   ] },
-  { n: 13, id: 'radio', lv: 'B1', en: 'Radio Maple', vi: 'Đài phát thanh Maple', color: '#d24d6b', plan: [
+  { n: 13, id: 'radio', lv: 'B1', built: true, en: 'Radio Maple', vi: 'Đài phát thanh Maple', color: '#d24d6b', plan: [
     T('Nghe tin tức', 'news, report, weather, traffic, local', 'Câu bị động: was built, is expected'),
     T('Phỏng vấn', 'guest, question, answer, experience', 'Câu tường thuật: She said that…'),
     T('Quảng cáo', 'offer, discount, best, new, limited', 'So sánh và tính từ thuyết phục'),
     T('Làm podcast', 'episode, story, listener, record', 'used to; các thì quá khứ khi kể chuyện'),
   ] },
-  { n: 14, id: 'museum', lv: 'B1', en: 'Lighthouse Museum', vi: 'Bảo tàng Hải Đăng', color: '#b8863b', plan: [
+  { n: 14, id: 'museum', lv: 'B1', built: true, en: 'Lighthouse Museum', vi: 'Bảo tàng Hải Đăng', color: '#b8863b', plan: [
     T('Lịch sử thị trấn', 'century, founder, ship, lighthouse', 'Quá khứ hoàn thành; bị động quá khứ'),
     T('Nghệ thuật', 'painting, artist, colorful, modern, portrait', 'Mệnh đề quan hệ who / which / that'),
     T('Kể lại sự kiện', 'storm, rescue, suddenly, afterwards', 'Kết hợp các thì khi kể chuyện'),
     T('Làm hướng dẫn viên', 'tour, visitors, on your left, famous for', 'Mệnh đề quan hệ where; lời mời và chỉ dẫn'),
   ] },
-  { n: 15, id: 'tech', lv: 'B1', en: 'Tech Valley', vi: 'Thung lũng Công nghệ', color: '#2a9df4', plan: [
+  { n: 15, id: 'tech', lv: 'B1', built: true, en: 'Tech Valley', vi: 'Thung lũng Công nghệ', color: '#2a9df4', plan: [
     T('Công nghệ', 'app, device, update, battery, online', 'Hiện tại hoàn thành với for / since'),
     T('Mạng xã hội', 'post, share, follower, privacy, comment', 'Câu điều kiện loại 0 và 1'),
     T('Giải quyết vấn đề', 'problem, solution, try, fix, restart', 'Câu điều kiện loại 2; must be / might be (phỏng đoán)'),

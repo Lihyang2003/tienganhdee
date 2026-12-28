@@ -25,6 +25,10 @@ const REG = {
   station: { data: () => import('./data_station.js'), world: () => import('./world_station.js').then(m => m.buildStation), topics: ['st_tickets', 'st_times', 'st_city', 'st_story'] },
   office: { data: () => import('./data_office.js'), world: () => import('./world_office.js').then(m => m.buildOffice), topics: ['of_work', 'of_phone', 'of_email', 'of_meeting'] },
   camp: { data: () => import('./data_camp.js'), world: () => import('./world_camp.js').then(m => m.buildCamp), topics: ['ca_nature', 'ca_camping', 'ca_plans', 'ca_safety'] },
+  uni: { data: () => import('./data_uni.js'), world: () => import('./world_uni.js').then(m => m.buildUni), topics: ['un_lecture', 'un_opinion', 'un_team', 'un_present'] },
+  radio: { data: () => import('./data_radio.js'), world: () => import('./world_radio.js').then(m => m.buildRadio), topics: ['ra_news', 'ra_interview', 'ra_advert', 'ra_podcast'] },
+  museum: { data: () => import('./data_museum.js'), world: () => import('./world_museum.js').then(m => m.buildMuseum), topics: ['mu_history', 'mu_art', 'mu_storm', 'mu_tour'] },
+  tech: { data: () => import('./data_tech.js'), world: () => import('./world_tech.js').then(m => m.buildTech), topics: ['te_tech', 'te_social', 'te_fix', 'te_job'] },
 };
 const regInfo = id => REGIONS.find(r => r.id === id);
 const built = id => !!REG[id];

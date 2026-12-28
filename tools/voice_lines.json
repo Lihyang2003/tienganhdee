@@ -17944,5 +17944,7373 @@
   "text": "The mountains are very big.",
   "who": "",
   "region": "camp"
+ },
+ {
+  "key": "un_okafor|Welcome to Bayview University. I'm Professor Okafor, and I teach biology in this lecture hall.",
+  "text": "Welcome to Bayview University. I'm Professor Okafor, and I teach biology in this lecture hall.",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|A lecture is long, so you need to find the main idea and take good notes. Let me show you how.",
+  "text": "A lecture is long, so you need to find the main idea and take good notes. Let me show you how.",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "|lecture hall",
+  "text": "lecture hall",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|professor",
+  "text": "professor",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|microscope",
+  "text": "microscope",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|pollen",
+  "text": "pollen",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|textbook",
+  "text": "textbook",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|highlighter",
+  "text": "highlighter",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|take notes",
+  "text": "take notes",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|laptop",
+  "text": "laptop",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|student card",
+  "text": "student card",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bar chart",
+  "text": "bar chart",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|raise your hand",
+  "text": "raise your hand",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|lectern",
+  "text": "lectern",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|lecture",
+  "text": "lecture",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|topic",
+  "text": "topic",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|main idea",
+  "text": "main idea",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|example",
+  "text": "example",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|summary",
+  "text": "summary",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|however",
+  "text": "however",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|therefore",
+  "text": "therefore",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Today's lecture is about bees.",
+  "text": "Today's lecture is about bees.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The main idea is that bees help farms grow food.",
+  "text": "The main idea is that bees help farms grow food.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|For example, they carry pollen from flower to flower.",
+  "text": "For example, they carry pollen from flower to flower.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Bees are small. However, they do a very important job.",
+  "text": "Bees are small. However, they do a very important job.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|There are fewer bees every year. Therefore, farmers are worried.",
+  "text": "There are fewer bees every year. Therefore, farmers are worried.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Could you repeat that, please?",
+  "text": "Could you repeat that, please?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Don't forget to take notes during the lecture.",
+  "text": "Don't forget to take notes during the lecture.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|What is the topic of the lecture?",
+  "text": "What is the topic of the lecture?",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "|It's about bees and farms.",
+  "text": "It's about bees and farms.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|Can you give me an example?",
+  "text": "Can you give me an example?",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes. For example, bees carry pollen.",
+  "text": "Yes. For example, bees carry pollen.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|Did you take notes?",
+  "text": "Did you take notes?",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes, I did. You can borrow them.",
+  "text": "Yes, I did. You can borrow them.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|I have one copy of my handout left. It's on the projector table, at the front of the hall. Please take it to Milo.",
+  "text": "I have one copy of my handout left. It's on the projector table, at the front of the hall. Please take it to Milo.",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "|You have the lecture handout!",
+  "text": "You have the lecture handout!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_milo|The handout! Thanks. I overslept, so I missed almost everything.",
+  "text": "The handout! Thanks. I overslept, so I missed almost everything.",
+  "who": "un_milo",
+  "region": "uni"
+ },
+ {
+  "key": "un_milo|So what was the main idea of the lecture?",
+  "text": "So what was the main idea of the lecture?",
+  "who": "un_milo",
+  "region": "uni"
+ },
+ {
+  "key": "un_milo|Bees help farms. Got it. I'll write that down.",
+  "text": "Bees help farms. Got it. I'll write that down.",
+  "who": "un_milo",
+  "region": "uni"
+ },
+ {
+  "key": "|The main idea was that bees help farms grow food.",
+  "text": "The main idea was that bees help farms grow food.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The main idea was that bees are dangerous for farms.",
+  "text": "The main idea was that bees are dangerous for farms.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The main idea were that bees helps farms grow food.",
+  "text": "The main idea were that bees helps farms grow food.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_milo|The professor said bees are small, but they do a big job. How can I write that in two sentences?",
+  "text": "The professor said bees are small, but they do a big job. How can I write that in two sentences?",
+  "who": "un_milo",
+  "region": "uni"
+ },
+ {
+  "key": "un_milo|However… perfect. Next time I'll set two alarms!",
+  "text": "However… perfect. Next time I'll set two alarms!",
+  "who": "un_milo",
+  "region": "uni"
+ },
+ {
+  "key": "|Bees are small. However, they do a very big job.",
+  "text": "Bees are small. However, they do a very big job.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Bees are small. Therefore, they do a very big job.",
+  "text": "Bees are small. Therefore, they do a very big job.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Bees are small. However, they does a very big job.",
+  "text": "Bees are small. However, they does a very big job.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|Excellent. You explained the main idea clearly. Therefore, you get top marks today!",
+  "text": "Excellent. You explained the main idea clearly. Therefore, you get top marks today!",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|Milo came late again and missed most of my lecture. Can you help him catch up? Read the big screen first.",
+  "text": "Milo came late again and missed most of my lecture. Can you help him catch up? Read the big screen first.",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "|The lecture was long. However, it was really interesting.",
+  "text": "The lecture was long. However, it was really interesting.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I missed the bus. Therefore, I was late for class.",
+  "text": "I missed the bus. Therefore, I was late for class.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Many animals help farmers. For example, cats catch mice.",
+  "text": "Many animals help farmers. For example, cats catch mice.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The topic is difficult, but the professor explains it well.",
+  "text": "The topic is difficult, but the professor explains it well.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The lecture was long. However, it was very interesting.",
+  "text": "The lecture was long. However, it was very interesting.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|There are fewer bees. Therefore, farmers are worried.",
+  "text": "There are fewer bees. Therefore, farmers are worried.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Some insects help farms. For example, bees carry pollen.",
+  "text": "Some insects help farms. For example, bees carry pollen.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Bees are small, but they are important.",
+  "text": "Bees are small, but they are important.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|Hi there! I'm Lena. I run the debate club, so I love hearing people's opinions.",
+  "text": "Hi there! I'm Lena. I run the debate club, so I love hearing people's opinions.",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|In a debate, you can't just say yes or no. You have to give a reason. Let's practise.",
+  "text": "In a debate, you can't just say yes or no. You have to give a reason. Let's practise.",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "|debate",
+  "text": "debate",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|agree",
+  "text": "agree",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|disagree",
+  "text": "disagree",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|vote",
+  "text": "vote",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|survey",
+  "text": "survey",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|pros and cons",
+  "text": "pros and cons",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|reusable cup",
+  "text": "reusable cup",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|recycling bin",
+  "text": "recycling bin",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|paper straw",
+  "text": "paper straw",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bike lane",
+  "text": "bike lane",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|megaphone",
+  "text": "megaphone",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|poster",
+  "text": "poster",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|opinion",
+  "text": "opinion",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|point",
+  "text": "point",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|reason",
+  "text": "reason",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|fact",
+  "text": "fact",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|believe",
+  "text": "believe",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|on the other hand",
+  "text": "on the other hand",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, the café should stop using plastic cups.",
+  "text": "In my opinion, the café should stop using plastic cups.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I agree with you because plastic is bad for the sea.",
+  "text": "I agree with you because plastic is bad for the sea.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I'm afraid I disagree. Paper cups are more expensive.",
+  "text": "I'm afraid I disagree. Paper cups are more expensive.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|That's a good point, but I see it differently.",
+  "text": "That's a good point, but I see it differently.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|What do you think about it?",
+  "text": "What do you think about it?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|On the other hand, reusable cups save money.",
+  "text": "On the other hand, reusable cups save money.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|What do you think about plastic cups?",
+  "text": "What do you think about plastic cups?",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, we should stop using them.",
+  "text": "In my opinion, we should stop using them.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|I think the library should open at night.",
+  "text": "I think the library should open at night.",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "|I agree, because many students study late.",
+  "text": "I agree, because many students study late.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|Why do you disagree?",
+  "text": "Why do you disagree?",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "|Because reusable cups are too expensive for students.",
+  "text": "Because reusable cups are too expensive for students.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_jake|In my opinion, nobody cares about plastic cups. Most students don't want reusable cups.",
+  "text": "In my opinion, nobody cares about plastic cups. Most students don't want reusable cups.",
+  "who": "un_jake",
+  "region": "uni"
+ },
+ {
+  "key": "un_jake|Seventy percent? Really? OK, that's a good point.",
+  "text": "Seventy percent? Really? OK, that's a good point.",
+  "who": "un_jake",
+  "region": "uni"
+ },
+ {
+  "key": "|I'm afraid I disagree, because the survey says seventy percent want them.",
+  "text": "I'm afraid I disagree, because the survey says seventy percent want them.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I'm afraid I disagree, because the survey says twenty percent want them.",
+  "text": "I'm afraid I disagree, because the survey says twenty percent want them.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I am disagree, because the survey says seventy percent want them.",
+  "text": "I am disagree, because the survey says seventy percent want them.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|Amara is making our poster for the debate. She's sitting at the table under the yellow umbrella, outside the café.",
+  "text": "Amara is making our poster for the debate. She's sitting at the table under the yellow umbrella, outside the café.",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "un_amara|Hi! Did Lena send you? Great, I need one more opinion for my poster.",
+  "text": "Hi! Did Lena send you? Great, I need one more opinion for my poster.",
+  "who": "un_amara",
+  "region": "uni"
+ },
+ {
+  "key": "un_amara|What's your opinion? Should the café stop using plastic cups?",
+  "text": "What's your opinion? Should the café stop using plastic cups?",
+  "who": "un_amara",
+  "region": "uni"
+ },
+ {
+  "key": "un_amara|Perfect! I'll put that on the poster.",
+  "text": "Perfect! I'll put that on the poster.",
+  "who": "un_amara",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, yes, because plastic cups make a lot of rubbish.",
+  "text": "In my opinion, yes, because plastic cups make a lot of rubbish.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|On my opinion, yes, because plastic cups make a lot of rubbish.",
+  "text": "On my opinion, yes, because plastic cups make a lot of rubbish.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, yes, because of plastic cups make a lot of rubbish.",
+  "text": "In my opinion, yes, because of plastic cups make a lot of rubbish.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|Now everyone can vote. The voting cards are in a small green box on the café counter, next to the coffee machine.",
+  "text": "Now everyone can vote. The voting cards are in a small green box on the café counter, next to the coffee machine.",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "|You have a voting card!",
+  "text": "You have a voting card!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|You put your vote in the ballot box. Your opinion counts!",
+  "text": "You put your vote in the ballot box. Your opinion counts!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|Thank you! You gave clear opinions and good reasons. You should join our debate club!",
+  "text": "Thank you! You gave clear opinions and good reasons. You should join our debate club!",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "un_lena|Our debate club has a big question this week: should the café stop using plastic cups? First, read the survey on the notice board next to the café.",
+  "text": "Our debate club has a big question this week: should the café stop using plastic cups? First, read the survey on the notice board next to the café.",
+  "who": "un_lena",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, students need more time to rest.",
+  "text": "In my opinion, students need more time to rest.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I agree with Lena because plastic cups make a lot of rubbish.",
+  "text": "I agree with Lena because plastic cups make a lot of rubbish.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I'm afraid I disagree. The survey says something different.",
+  "text": "I'm afraid I disagree. The survey says something different.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|We stayed inside because of the rain.",
+  "text": "We stayed inside because of the rain.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, the lecture was too long.",
+  "text": "In my opinion, the lecture was too long.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I agree with you.",
+  "text": "I agree with you.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I disagree because reusable cups are expensive.",
+  "text": "I disagree because reusable cups are expensive.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The match was cancelled because of the rain.",
+  "text": "The match was cancelled because of the rain.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Hey, I'm Ravi. I'm the team leader of a group project, and honestly, teamwork isn't always easy.",
+  "text": "Hey, I'm Ravi. I'm the team leader of a group project, and honestly, teamwork isn't always easy.",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|A good team shares the work and listens to suggestions. Here are the words and phrases you need.",
+  "text": "A good team shares the work and listens to suggestions. Here are the words and phrases you need.",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|group work",
+  "text": "group work",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|team leader",
+  "text": "team leader",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|brainstorm",
+  "text": "brainstorm",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|teammate",
+  "text": "teammate",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|mind map",
+  "text": "mind map",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|to-do list",
+  "text": "to-do list",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|group photo",
+  "text": "group photo",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|group chat",
+  "text": "group chat",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|study room",
+  "text": "study room",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|jigsaw puzzle",
+  "text": "jigsaw puzzle",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|high five",
+  "text": "high five",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|share",
+  "text": "share",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|take turns",
+  "text": "take turns",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|role",
+  "text": "role",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|suggest",
+  "text": "suggest",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|idea",
+  "text": "idea",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|be in charge of",
+  "text": "be in charge of",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|divide",
+  "text": "divide",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't we divide the work into four parts?",
+  "text": "Why don't we divide the work into four parts?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|How about meeting in the library on Monday?",
+  "text": "How about meeting in the library on Monday?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Let's brainstorm some ideas first.",
+  "text": "Let's brainstorm some ideas first.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Who is in charge of the slides?",
+  "text": "Who is in charge of the slides?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I suggest using a mind map.",
+  "text": "I suggest using a mind map.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Could you share the file with the group?",
+  "text": "Could you share the file with the group?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Why don't we meet on Monday?",
+  "text": "Why don't we meet on Monday?",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|Good idea. Let's meet at ten.",
+  "text": "Good idea. Let's meet at ten.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|How about making a poster?",
+  "text": "How about making a poster?",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|Sure. I can draw it.",
+  "text": "Sure. I can draw it.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|What's your role in the group?",
+  "text": "What's your role in the group?",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|I'm in charge of the report.",
+  "text": "I'm in charge of the report.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_hiro|I'm good at drawing, but Nadia wants me to write the report. What do you suggest?",
+  "text": "I'm good at drawing, but Nadia wants me to write the report. What do you suggest?",
+  "who": "un_hiro",
+  "region": "uni"
+ },
+ {
+  "key": "un_hiro|The posters! Yes, that's a great idea.",
+  "text": "The posters! Yes, that's a great idea.",
+  "who": "un_hiro",
+  "region": "uni"
+ },
+ {
+  "key": "|How about making the posters? You're good at drawing.",
+  "text": "How about making the posters? You're good at drawing.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|How about make the posters? You're good at drawing.",
+  "text": "How about make the posters? You're good at drawing.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't you writing the report? You're good at drawing.",
+  "text": "Why don't you writing the report? You're good at drawing.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_nadia|And me? I love talking to people, but I hate writing.",
+  "text": "And me? I love talking to people, but I hate writing.",
+  "who": "un_nadia",
+  "region": "uni"
+ },
+ {
+  "key": "un_nadia|Interviews! Perfect. I'll talk to the old fishermen at the harbor.",
+  "text": "Interviews! Perfect. I'll talk to the old fishermen at the harbor.",
+  "who": "un_nadia",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't you do the interviews? You love talking to people.",
+  "text": "Why don't you do the interviews? You love talking to people.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't you write the report? You love writing.",
+  "text": "Why don't you write the report? You love writing.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't you to do the interviews? You love talking to people.",
+  "text": "Why don't you to do the interviews? You love talking to people.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Now we need sticky notes for our mind map. I think I left them on the photocopier, near the library entrance.",
+  "text": "Now we need sticky notes for our mind map. I think I left them on the photocopier, near the library entrance.",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|You found the sticky notes!",
+  "text": "You found the sticky notes!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Great, thanks! Now we can start our mind map.",
+  "text": "Great, thanks! Now we can start our mind map.",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|When do we have to finish the project? Check the whiteboard.",
+  "text": "When do we have to finish the project? Check the whiteboard.",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Wednesday is perfect. Let's shake hands on it!",
+  "text": "Wednesday is perfect. Let's shake hands on it!",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|On Friday. Why don't we meet again on Wednesday to check our work?",
+  "text": "On Friday. Why don't we meet again on Wednesday to check our work?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|On Monday. Why don't we meet again on Wednesday to check our work?",
+  "text": "On Monday. Why don't we meet again on Wednesday to check our work?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|On Friday. Why don't we to meet again on Wednesday?",
+  "text": "On Friday. Why don't we to meet again on Wednesday?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Thanks to you, everyone has a role and we have a plan. You're a great team player!",
+  "text": "Thanks to you, everyone has a role and we have a plan. You're a great team player!",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Our group project is about the history of Maple Bay, and we have to finish it by Friday. However, Hiro and Nadia can't agree on their tasks. Can you help us?",
+  "text": "Our group project is about the history of Maple Bay, and we have to finish it by Friday. However, Hiro and Nadia can't agree on their tasks. Can you help us?",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't we start with a mind map?",
+  "text": "Why don't we start with a mind map?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|How about asking the professor for help?",
+  "text": "How about asking the professor for help?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Let's take a short break.",
+  "text": "Let's take a short break.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I suggest meeting again on Wednesday.",
+  "text": "I suggest meeting again on Wednesday.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Why don't we share the work?",
+  "text": "Why don't we share the work?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|How about meeting in the library?",
+  "text": "How about meeting in the library?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Let's start with the posters.",
+  "text": "Let's start with the posters.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|Good afternoon. I'm Dr. Chen. I help students become confident speakers.",
+  "text": "Good afternoon. I'm Dr. Chen. I help students become confident speakers.",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|A good presentation has a clear start, a middle and an end. And you have to talk about what you've done. Let's begin.",
+  "text": "A good presentation has a clear start, a middle and an end. And you have to talk about what you've done. Let's begin.",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "|presenter",
+  "text": "presenter",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|slide",
+  "text": "slide",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|audience",
+  "text": "audience",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|laser pointer",
+  "text": "laser pointer",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|clicker",
+  "text": "clicker",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|index cards",
+  "text": "index cards",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|applause",
+  "text": "applause",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|nervous",
+  "text": "nervous",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|confident",
+  "text": "confident",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|rehearse",
+  "text": "rehearse",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|stopwatch",
+  "text": "stopwatch",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|award",
+  "text": "award",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|introduce",
+  "text": "introduce",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|conclude",
+  "text": "conclude",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|question",
+  "text": "question",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|in conclusion",
+  "text": "in conclusion",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|ever",
+  "text": "ever",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|never",
+  "text": "never",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Good afternoon, everyone. Let me introduce myself.",
+  "text": "Good afternoon, everyone. Let me introduce myself.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Today I'm going to talk about the Maple Bay ferry.",
+  "text": "Today I'm going to talk about the Maple Bay ferry.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Please look at this slide.",
+  "text": "Please look at this slide.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|In conclusion, the ferry is an important part of our town.",
+  "text": "In conclusion, the ferry is an important part of our town.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Does anyone have any questions?",
+  "text": "Does anyone have any questions?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I've never spoken in front of so many people.",
+  "text": "I've never spoken in front of so many people.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|Have you ever given a presentation?",
+  "text": "Have you ever given a presentation?",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes, I have. I gave one last year.",
+  "text": "Yes, I have. I gave one last year.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|When did you give your first presentation?",
+  "text": "When did you give your first presentation?",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "|I gave it two years ago.",
+  "text": "I gave it two years ago.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|Does anyone have any questions?",
+  "text": "Does anyone have any questions?",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes. How old is the ferry?",
+  "text": "Yes. How old is the ferry?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|Oh dear, Theo has lost his clicker. I saw it on a chair in the front row, next to the window.",
+  "text": "Oh dear, Theo has lost his clicker. I saw it on a chair in the front row, next to the window.",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "|You found Theo's clicker!",
+  "text": "You found Theo's clicker!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|My clicker! Thank you. Now I can change my slides.",
+  "text": "My clicker! Thank you. Now I can change my slides.",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|Have you ever given a presentation?",
+  "text": "Have you ever given a presentation?",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|Last year? Then you know how I feel right now!",
+  "text": "Last year? Then you know how I feel right now!",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes, I have. I have given one last year.",
+  "text": "Yes, I have. I have given one last year.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes, I did. I give one last year.",
+  "text": "Yes, I did. I give one last year.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|I've forgotten my first line! What's my talk about? Look at the screen.",
+  "text": "I've forgotten my first line! What's my talk about? Look at the screen.",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|The ferry! Of course. OK, I'm ready now.",
+  "text": "The ferry! Of course. OK, I'm ready now.",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "|Today I'm going to talk about the history of the Maple Bay ferry.",
+  "text": "Today I'm going to talk about the history of the Maple Bay ferry.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Today I'm going to talk about the history of the Maple Bay airport.",
+  "text": "Today I'm going to talk about the history of the Maple Bay airport.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Today I going to talk about the history of the Maple Bay ferry.",
+  "text": "Today I going to talk about the history of the Maple Bay ferry.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|Listen to that applause! Theo has just finished his presentation, and he did a great job. Thank you!",
+  "text": "Listen to that applause! Theo has just finished his presentation, and he did a great job. Thank you!",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "un_chen|Theo is giving his first presentation in ten minutes, and he's very nervous. Let's help him get ready.",
+  "text": "Theo is giving his first presentation in ten minutes, and he's very nervous. Let's help him get ready.",
+  "who": "un_chen",
+  "region": "uni"
+ },
+ {
+  "key": "|I've given three presentations this year.",
+  "text": "I've given three presentations this year.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I gave my first presentation two years ago.",
+  "text": "I gave my first presentation two years ago.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Have you ever met a famous speaker? Yes, I have. I met one in 2023.",
+  "text": "Have you ever met a famous speaker? Yes, I have. I met one in 2023.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Theo has never been on stage before.",
+  "text": "Theo has never been on stage before.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I have finished my slides.",
+  "text": "I have finished my slides.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|She gave a talk last year.",
+  "text": "She gave a talk last year.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Have you ever given a presentation?",
+  "text": "Have you ever given a presentation?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|BAYVIEW UNIVERSITY · Since 1921",
+  "text": "BAYVIEW UNIVERSITY · Since 1921",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|WHY ARE BEES IMPORTANT? · Main idea: bees help farms grow food. · For example: they carry pollen from flower to flower. · However: there are fewer bees every year.",
+  "text": "WHY ARE BEES IMPORTANT? · Main idea: bees help farms grow food. · For example: they carry pollen from flower to flower. · However: there are fewer bees every year.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|CAFÉ SURVEY · Should we stop using plastic cups? · Yes 70% · No 20% · Don’t know 10%",
+  "text": "CAFÉ SURVEY · Should we stop using plastic cups? · Yes 70% · No 20% · Don’t know 10%",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|STUDENT CAFÉ · Bring your own cup: 10% off",
+  "text": "STUDENT CAFÉ · Bring your own cup: 10% off",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|LIBRARY · Please be quiet · Open 8 am – 10 pm · Group study rooms: book at the front desk",
+  "text": "LIBRARY · Please be quiet · Open 8 am – 10 pm · Group study rooms: book at the front desk",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|GROUP PROJECT: The history of Maple Bay · Finish by: FRIDAY · Tasks: posters · interviews · report · slides",
+  "text": "GROUP PROJECT: The history of Maple Bay · Finish by: FRIDAY · Tasks: posters · interviews · report · slides",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The History of the Maple Bay Ferry · Theo Walsh",
+  "text": "The History of the Maple Bay Ferry · Theo Walsh",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|projector",
+  "text": "projector",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|clock",
+  "text": "clock",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|solar panels",
+  "text": "solar panels",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|recycling bins",
+  "text": "recycling bins",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bookshelves",
+  "text": "bookshelves",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|reading lamps",
+  "text": "reading lamps",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|Hello. I'm Dean Harper. I've worked at Bayview University for thirty years.",
+  "text": "Hello. I'm Dean Harper. I've worked at Bayview University for thirty years.",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|If you pass this test, you'll be ready for the studios of Radio Maple.",
+  "text": "If you pass this test, you'll be ready for the studios of Radio Maple.",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "un_okafor|Today's lecture is about rivers. For example, we will look at the Maple River.",
+  "text": "Today's lecture is about rivers. For example, we will look at the Maple River.",
+  "who": "un_okafor",
+  "region": "uni"
+ },
+ {
+  "key": "un_jake|I don't agree. In my opinion, the café is too expensive for students.",
+  "text": "I don't agree. In my opinion, the café is too expensive for students.",
+  "who": "un_jake",
+  "region": "uni"
+ },
+ {
+  "key": "un_ravi|Why don't we meet in the library on Thursday at three?",
+  "text": "Why don't we meet in the library on Thursday at three?",
+  "who": "un_ravi",
+  "region": "uni"
+ },
+ {
+  "key": "un_nadia|Good idea. I'll bring the sticky notes.",
+  "text": "Good idea. I'll bring the sticky notes.",
+  "who": "un_nadia",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|I've rehearsed my talk twice, but I've never spoken to such a big audience.",
+  "text": "I've rehearsed my talk twice, but I've never spoken to such a big audience.",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "|CAFÉ SURVEY. Should we stop using plastic cups?. Yes: 70%. No: 20%. Don't know: 10%",
+  "text": "CAFÉ SURVEY. Should we stop using plastic cups?. Yes: 70%. No: 20%. Don't know: 10%",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|LIBRARY. Please be quiet.. Open 8 am – 10 pm.. Group study rooms: book at the front desk.",
+  "text": "LIBRARY. Please be quiet.. Open 8 am – 10 pm.. Group study rooms: book at the front desk.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I agree, because we can share ideas.",
+  "text": "I agree, because we can share ideas.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I am agree with you.",
+  "text": "I am agree with you.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Yes, I did it yesterday.",
+  "text": "Yes, I did it yesterday.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|How about to share ideas?",
+  "text": "How about to share ideas?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, students should do more group work. What do you think?",
+  "text": "In my opinion, students should do more group work. What do you think?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|In my opinion, the lecture was very interesting.",
+  "text": "In my opinion, the lecture was very interesting.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|Have you ever given a presentation?",
+  "text": "Have you ever given a presentation?",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|Congratulations! You passed. Your next stop is Radio Maple!",
+  "text": "Congratulations! You passed. Your next stop is Radio Maple!",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|A good try. However, you need a little more practice. Review the four topics and come back.",
+  "text": "A good try. However, you need a little more practice. Review the four topics and come back.",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|Tell me about your studies. What have you learned this year, and what is your opinion about group work?",
+  "text": "Tell me about your studies. What have you learned this year, and what is your opinion about group work?",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "un_milo|I've been late three times this week. However, today I brought coffee!",
+  "text": "I've been late three times this week. However, today I brought coffee!",
+  "who": "un_milo",
+  "region": "uni"
+ },
+ {
+  "key": "un_sara|I always sit in the front row, so I can hear every word.",
+  "text": "I always sit in the front row, so I can hear every word.",
+  "who": "un_sara",
+  "region": "uni"
+ },
+ {
+  "key": "un_jake|I like debates. Sometimes I disagree just for fun!",
+  "text": "I like debates. Sometimes I disagree just for fun!",
+  "who": "un_jake",
+  "region": "uni"
+ },
+ {
+  "key": "un_amara|I've made three posters this week. This one is my favourite.",
+  "text": "I've made three posters this week. This one is my favourite.",
+  "who": "un_amara",
+  "region": "uni"
+ },
+ {
+  "key": "un_hiro|Why don't we draw the old lighthouse on the poster?",
+  "text": "Why don't we draw the old lighthouse on the poster?",
+  "who": "un_hiro",
+  "region": "uni"
+ },
+ {
+  "key": "un_nadia|How about interviewing the ferry captain too?",
+  "text": "How about interviewing the ferry captain too?",
+  "who": "un_nadia",
+  "region": "uni"
+ },
+ {
+  "key": "un_pilar|Bring your own cup and you get ten percent off!",
+  "text": "Bring your own cup and you get ten percent off!",
+  "who": "un_pilar",
+  "region": "uni"
+ },
+ {
+  "key": "un_abbott|Shh! This is a library. Please speak quietly.",
+  "text": "Shh! This is a library. Please speak quietly.",
+  "who": "un_abbott",
+  "region": "uni"
+ },
+ {
+  "key": "un_theo|I've never spoken in front of so many people before!",
+  "text": "I've never spoken in front of so many people before!",
+  "who": "un_theo",
+  "region": "uni"
+ },
+ {
+  "key": "un_harper|Please finish the four topics on campus first. Then come back to the clock for your test.",
+  "text": "Please finish the four topics on campus first. Then come back to the clock for your test.",
+  "who": "un_harper",
+  "region": "uni"
+ },
+ {
+  "key": "|Welcome to Bayview University!",
+  "text": "Welcome to Bayview University!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|voting cards",
+  "text": "voting cards",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|ballot box",
+  "text": "ballot box",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|handout",
+  "text": "handout",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|sticky notes",
+  "text": "sticky notes",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the clock on the quad.",
+  "text": "The bus leaves after you pass the test at the clock on the quad.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bell tower",
+  "text": "bell tower",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The bell in the bell tower rings at nine every morning.",
+  "text": "The bell in the bell tower rings at nine every morning.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|lawn",
+  "text": "lawn",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Students often sit on the lawn after class.",
+  "text": "Students often sit on the lawn after class.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|wheelbarrow",
+  "text": "wheelbarrow",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The gardener is pushing a wheelbarrow full of soil.",
+  "text": "The gardener is pushing a wheelbarrow full of soil.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|sundial",
+  "text": "sundial",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|A sundial tells the time with a shadow.",
+  "text": "A sundial tells the time with a shadow.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|birdbath",
+  "text": "birdbath",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|A small bird is drinking from the birdbath.",
+  "text": "A small bird is drinking from the birdbath.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|flowerbed",
+  "text": "flowerbed",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Please do not walk on the flowerbed.",
+  "text": "Please do not walk on the flowerbed.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|ivy",
+  "text": "ivy",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Green ivy covers the old brick wall.",
+  "text": "Green ivy covers the old brick wall.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|dormitory",
+  "text": "dormitory",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Many first-year students live in the dormitory.",
+  "text": "Many first-year students live in the dormitory.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|gazebo",
+  "text": "gazebo",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|We can study in the gazebo when it rains.",
+  "text": "We can study in the gazebo when it rains.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|stepping stones",
+  "text": "stepping stones",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Follow the stepping stones to the gazebo.",
+  "text": "Follow the stepping stones to the gazebo.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bird feeder",
+  "text": "bird feeder",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Someone fills the bird feeder with seeds every day.",
+  "text": "Someone fills the bird feeder with seeds every day.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|skateboard",
+  "text": "skateboard",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|He rides his skateboard to every class.",
+  "text": "He rides his skateboard to every class.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|street lamp",
+  "text": "street lamp",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|The street lamp is on at night.",
+  "text": "The street lamp is on at night.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|umbrella",
+  "text": "umbrella",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Take an umbrella. It is rainy.",
+  "text": "Take an umbrella. It is rainy.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|trash can",
+  "text": "trash can",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "|Put it in the trash can, please.",
+  "text": "Put it in the trash can, please.",
+  "who": "",
+  "region": "uni"
+ },
+ {
+  "key": "ra_dana|Good morning! I'm Dana, and I read the news here at Radio Maple, every hour from seven until noon.",
+  "text": "Good morning! I'm Dana, and I read the news here at Radio Maple, every hour from seven until noon.",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|News reports often say what happened, not who did it. So we use the passive: the bridge was built, the road is closed.",
+  "text": "News reports often say what happened, not who did it. So we use the passive: the bridge was built, the road is closed.",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "|newsreader",
+  "text": "newsreader",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|news van",
+  "text": "news van",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|reporter",
+  "text": "reporter",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|traffic jam",
+  "text": "traffic jam",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|weather forecast",
+  "text": "weather forecast",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|roadworks",
+  "text": "roadworks",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|flood",
+  "text": "flood",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|power cut",
+  "text": "power cut",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|newsroom",
+  "text": "newsroom",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|opening ceremony",
+  "text": "opening ceremony",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|crowd",
+  "text": "crowd",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|fallen tree",
+  "text": "fallen tree",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|news",
+  "text": "news",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|local",
+  "text": "local",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|headline",
+  "text": "headline",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|warning",
+  "text": "warning",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|expected",
+  "text": "expected",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|according to",
+  "text": "according to",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Here are today's local headlines.",
+  "text": "Here are today's local headlines.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Main Street is closed because of roadworks.",
+  "text": "Main Street is closed because of roadworks.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The old bridge was built in 1890.",
+  "text": "The old bridge was built in 1890.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Two trees were blown down by the wind last night.",
+  "text": "Two trees were blown down by the wind last night.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Nobody was hurt.",
+  "text": "Nobody was hurt.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Heavy rain is expected this evening.",
+  "text": "Heavy rain is expected this evening.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|Is Main Street open today?",
+  "text": "Is Main Street open today?",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "|No, it isn't. It's closed because of roadworks.",
+  "text": "No, it isn't. It's closed because of roadworks.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|When was the old bridge built?",
+  "text": "When was the old bridge built?",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "|It was built in 1890.",
+  "text": "It was built in 1890.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|Was anybody hurt?",
+  "text": "Was anybody hurt?",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "|No, nobody was hurt.",
+  "text": "No, nobody was hurt.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ollie|Hi! I deliver parcels on Main Street every day. Is Main Street open this week?",
+  "text": "Hi! I deliver parcels on Main Street every day. Is Main Street open this week?",
+  "who": "ra_ollie",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ollie|Until Friday! Then I'll take Park Road. Thanks a lot.",
+  "text": "Until Friday! Then I'll take Park Road. Thanks a lot.",
+  "who": "ra_ollie",
+  "region": "radio"
+ },
+ {
+  "key": "|No, it isn't. It is closed for roadworks until Friday.",
+  "text": "No, it isn't. It is closed for roadworks until Friday.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Yes, it is. The roadworks were finished yesterday.",
+  "text": "Yes, it is. The roadworks were finished yesterday.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|No, it isn't. It is close for roadworks until Friday.",
+  "text": "No, it isn't. It is close for roadworks until Friday.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|Oh dear, Lena needs the weather report for the next programme. It was printed this morning, but it was left in the kitchen, next to the coffee machine. Could you get it?",
+  "text": "Oh dear, Lena needs the weather report for the next programme. It was printed this morning, but it was left in the kitchen, next to the coffee machine. Could you get it?",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "|You have the weather report!",
+  "text": "You have the weather report!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_lena|The weather report! Thank you. But coffee was spilled on it, and I can't read the last line.",
+  "text": "The weather report! Thank you. But coffee was spilled on it, and I can't read the last line.",
+  "who": "ra_lena",
+  "region": "radio"
+ },
+ {
+  "key": "ra_lena|What is expected tonight? Is it going to be dry?",
+  "text": "What is expected tonight? Is it going to be dry?",
+  "who": "ra_lena",
+  "region": "radio"
+ },
+ {
+  "key": "ra_lena|Heavy rain and strong wind. I'll tell our listeners to take an umbrella!",
+  "text": "Heavy rain and strong wind. I'll tell our listeners to take an umbrella!",
+  "who": "ra_lena",
+  "region": "radio"
+ },
+ {
+  "key": "|No. Heavy rain and strong wind are expected tonight.",
+  "text": "No. Heavy rain and strong wind are expected tonight.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Yes. Sunny weather is expected tonight.",
+  "text": "Yes. Sunny weather is expected tonight.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|No. Heavy rain and strong wind are expect tonight.",
+  "text": "No. Heavy rain and strong wind are expect tonight.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|Great job! Our listeners got the right information, and nobody was confused.",
+  "text": "Great job! Our listeners got the right information, and nobody was confused.",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|The phones haven't stopped ringing all morning! Listeners want to know what's happening in town. Read the news board first, then help them.",
+  "text": "The phones haven't stopped ringing all morning! Listeners want to know what's happening in town. Read the news board first, then help them.",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "|The new library was opened by the mayor.",
+  "text": "The new library was opened by the mayor.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Many streets were flooded after the storm.",
+  "text": "Many streets were flooded after the storm.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The match is expected to start at seven.",
+  "text": "The match is expected to start at seven.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|This programme is made in Maple Bay.",
+  "text": "This programme is made in Maple Bay.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Two trees were blown down by the wind.",
+  "text": "Two trees were blown down by the wind.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Main Street is closed today.",
+  "text": "Main Street is closed today.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Heavy rain is expected to fall tonight.",
+  "text": "Heavy rain is expected to fall tonight.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Hi there, I'm Milo! I host Maple Mornings, a talk show. Every day an interesting guest comes into Studio 1.",
+  "text": "Hi there, I'm Milo! I host Maple Mornings, a talk show. Every day an interesting guest comes into Studio 1.",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|After an interview, people often ask: what did the guest say? So you need reported speech: she said that she was nervous.",
+  "text": "After an interview, people often ask: what did the guest say? So you need reported speech: she said that she was nervous.",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "|interview",
+  "text": "interview",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|talk show",
+  "text": "talk show",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|live broadcast",
+  "text": "live broadcast",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|spotlight",
+  "text": "spotlight",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|clapping",
+  "text": "clapping",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|stage fright",
+  "text": "stage fright",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|celebrity",
+  "text": "celebrity",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|autograph",
+  "text": "autograph",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|studio",
+  "text": "studio",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|cue card",
+  "text": "cue card",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|bow",
+  "text": "bow",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|trophy",
+  "text": "trophy",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|invite",
+  "text": "invite",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|host",
+  "text": "host",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|answer",
+  "text": "answer",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|career",
+  "text": "career",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|childhood",
+  "text": "childhood",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|follow-up question",
+  "text": "follow-up question",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Thank you for coming on the show.",
+  "text": "Thank you for coming on the show.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Can you tell us about your childhood?",
+  "text": "Can you tell us about your childhood?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|What was the hardest part?",
+  "text": "What was the hardest part?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|She said that she was nervous.",
+  "text": "She said that she was nervous.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|He told me that he would come back next year.",
+  "text": "He told me that he would come back next year.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|That's a great question.",
+  "text": "That's a great question.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|What did she say?",
+  "text": "What did she say?",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "|She said that she was a little nervous.",
+  "text": "She said that she was a little nervous.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Thank you for coming on the show.",
+  "text": "Thank you for coming on the show.",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "|Thank you for inviting me. It's a pleasure.",
+  "text": "Thank you for inviting me. It's a pleasure.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|What did he tell you?",
+  "text": "What did he tell you?",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Bea said that Tess was waiting in reception. She is probably sitting on the green sofa, next to the big plant. Can you find her?",
+  "text": "Bea said that Tess was waiting in reception. She is probably sitting on the green sofa, next to the big plant. Can you find her?",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_tess|Oh, hello! Is it time? Please tell Milo that I'm ready, but I'm a little nervous. I've never been on the radio!",
+  "text": "Oh, hello! Is it time? Please tell Milo that I'm ready, but I'm a little nervous. I've never been on the radio!",
+  "who": "ra_tess",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Did you find her? What did she say?",
+  "text": "Did you find her? What did she say?",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Nervous? Don't worry, I'll make her feel at home.",
+  "text": "Nervous? Don't worry, I'll make her feel at home.",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "|She said that she was ready, but she was a little nervous.",
+  "text": "She said that she was ready, but she was a little nervous.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|She said that she wasn't ready and she wanted to go home.",
+  "text": "She said that she wasn't ready and she wanted to go home.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|She said me that she was ready, but she was a little nervous.",
+  "text": "She said me that she was ready, but she was a little nervous.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Oh, one more thing. Tess needs headphones. There is a spare pair on the shelf in the control room, next to the small plant.",
+  "text": "Oh, one more thing. Tess needs headphones. There is a spare pair on the shelf in the control room, next to the small plant.",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "|You have the headphones!",
+  "text": "You have the headphones!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_tess|Thank you! Now I feel much better. I'll tell Milo all about Mount Kilmer. I climbed it last spring!",
+  "text": "Thank you! Now I feel much better. I'll tell Milo all about Mount Kilmer. I climbed it last spring!",
+  "who": "ra_tess",
+  "region": "radio"
+ },
+ {
+  "key": "ra_bea|I'm writing the notes for the show. What did Tess tell you about the mountain?",
+  "text": "I'm writing the notes for the show. What did Tess tell you about the mountain?",
+  "who": "ra_bea",
+  "region": "radio"
+ },
+ {
+  "key": "ra_bea|Last spring. Perfect, that's a great story for the show!",
+  "text": "Last spring. Perfect, that's a great story for the show!",
+  "who": "ra_bea",
+  "region": "radio"
+ },
+ {
+  "key": "|She told me that she had climbed Mount Kilmer last spring.",
+  "text": "She told me that she had climbed Mount Kilmer last spring.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|She told me that she had climbed Mount Kilmer last winter.",
+  "text": "She told me that she had climbed Mount Kilmer last winter.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|She told that she had climbed Mount Kilmer last spring.",
+  "text": "She told that she had climbed Mount Kilmer last spring.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|What a great show! You could be a radio host one day, you know.",
+  "text": "What a great show! You could be a radio host one day, you know.",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|Today's guest is Tess Harlow, the mountain climber. But the show starts in five minutes, and she isn't in the studio!",
+  "text": "Today's guest is Tess Harlow, the mountain climber. But the show starts in five minutes, and she isn't in the studio!",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "|Tess said that she loved mountains.",
+  "text": "Tess said that she loved mountains.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Milo told us that the show would start at nine.",
+  "text": "Milo told us that the show would start at nine.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The guest said he could speak three languages.",
+  "text": "The guest said he could speak three languages.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|She told me that she had won an award.",
+  "text": "She told me that she had won an award.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|“I am tired.” → He said that he was tired.",
+  "text": "“I am tired.” → He said that he was tired.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|“I will call you.” → She said she would call me.",
+  "text": "“I will call you.” → She said she would call me.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|He told me that he was a pilot.",
+  "text": "He told me that he was a pilot.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|“I can swim.” → She said that she could swim.",
+  "text": "“I can swim.” → She said that she could swim.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Hello! I'm Gemma. I write and record the adverts you hear between the programmes.",
+  "text": "Hello! I'm Gemma. I write and record the adverts you hear between the programmes.",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|A good advert compares things: cheaper, lighter, the best, the most comfortable. Let's learn how to sell!",
+  "text": "A good advert compares things: cheaper, lighter, the best, the most comfortable. Let's learn how to sell!",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|billboard",
+  "text": "billboard",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|leaflet",
+  "text": "leaflet",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|price cut",
+  "text": "price cut",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|two for one",
+  "text": "two for one",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|brand-new",
+  "text": "brand-new",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|customer",
+  "text": "customer",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|jingle",
+  "text": "jingle",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|coupon",
+  "text": "coupon",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|free sample",
+  "text": "free sample",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|comfortable",
+  "text": "comfortable",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|waterproof",
+  "text": "waterproof",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|free delivery",
+  "text": "free delivery",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|advert",
+  "text": "advert",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|special offer",
+  "text": "special offer",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|limited time",
+  "text": "limited time",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|bargain",
+  "text": "bargain",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|quality",
+  "text": "quality",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|guarantee",
+  "text": "guarantee",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|It's cheaper than ever!",
+  "text": "It's cheaper than ever!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|This is the most comfortable sofa in town.",
+  "text": "This is the most comfortable sofa in town.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Our new bikes are much lighter than the old ones.",
+  "text": "Our new bikes are much lighter than the old ones.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Nothing is as fresh as our bread.",
+  "text": "Nothing is as fresh as our bread.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Hurry! The offer ends on Sunday.",
+  "text": "Hurry! The offer ends on Sunday.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Buy now and get twenty percent off.",
+  "text": "Buy now and get twenty percent off.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Which bike is lighter?",
+  "text": "Which bike is lighter?",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is lighter than the City Bike.",
+  "text": "The Sky Bike is lighter than the City Bike.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|When does the offer end?",
+  "text": "When does the offer end?",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|It ends on Sunday, so hurry!",
+  "text": "It ends on Sunday, so hurry!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Is it the best price in town?",
+  "text": "Is it the best price in town?",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|Yes. Nothing is cheaper than this.",
+  "text": "Yes. Nothing is cheaper than this.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|So, which bike is lighter, the City Bike or the Sky Bike?",
+  "text": "So, which bike is lighter, the City Bike or the Sky Bike?",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Only nine kilos! That's our main point, then.",
+  "text": "Only nine kilos! That's our main point, then.",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is lighter than the City Bike. It's only nine kilos.",
+  "text": "The Sky Bike is lighter than the City Bike. It's only nine kilos.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The City Bike is lighter than the Sky Bike. It's only nine kilos.",
+  "text": "The City Bike is lighter than the Sky Bike. It's only nine kilos.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is more light than the City Bike.",
+  "text": "The Sky Bike is more light than the City Bike.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Mr. Hugo owns Bayside Bikes. He's waiting outside his shop across the street, next to the bike rack. Please go and talk to him.",
+  "text": "Mr. Hugo owns Bayside Bikes. He's waiting outside his shop across the street, next to the bike rack. Please go and talk to him.",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "ra_hugo|Hello! You're from Radio Maple? Wonderful. I have a question about our advert.",
+  "text": "Hello! You're from Radio Maple? Wonderful. I have a question about our advert.",
+  "who": "ra_hugo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_hugo|Which line should we use for the Sky Bike?",
+  "text": "Which line should we use for the Sky Bike?",
+  "who": "ra_hugo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_hugo|The lightest! Yes, I love it. It isn't the cheapest, that's true, but it's the best.",
+  "text": "The lightest! Yes, I love it. It isn't the cheapest, that's true, but it's the best.",
+  "who": "ra_hugo",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is the lightest bike in Maple Bay!",
+  "text": "The Sky Bike is the lightest bike in Maple Bay!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is the cheapest bike in Maple Bay!",
+  "text": "The Sky Bike is the cheapest bike in Maple Bay!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is the most light bike in Maple Bay!",
+  "text": "The Sky Bike is the most light bike in Maple Bay!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Now we need the jingle. It is on a small red USB stick. I think I left it on the table outside the café, under the striped awning.",
+  "text": "Now we need the jingle. It is on a small red USB stick. I think I left it on the table outside the café, under the striped awning.",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|You found the red USB stick!",
+  "text": "You found the red USB stick!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|The jingle! Listen: Bayside Bikes, lighter than ever! Perfect. Our advert is ready.",
+  "text": "The jingle! Listen: Bayside Bikes, lighter than ever! Perfect. Our advert is ready.",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|You're the best helper I've ever had. You should work in advertising!",
+  "text": "You're the best helper I've ever had. You should work in advertising!",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "ra_gemma|Bayside Bikes wants a new radio advert. First, look at their billboard across the street, so we get the facts right.",
+  "text": "Bayside Bikes wants a new radio advert. First, look at their billboard across the street, so we get the facts right.",
+  "who": "ra_gemma",
+  "region": "radio"
+ },
+ {
+  "key": "|Snug Boots are warmer than ever.",
+  "text": "Snug Boots are warmer than ever.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|This is the best offer of the year.",
+  "text": "This is the best offer of the year.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The Sky Bike is more expensive, but it is much lighter.",
+  "text": "The Sky Bike is more expensive, but it is much lighter.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Our coffee isn't as expensive as you think.",
+  "text": "Our coffee isn't as expensive as you think.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Our prices are much better than last year.",
+  "text": "Our prices are much better than last year.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|It isn't as expensive as you think.",
+  "text": "It isn't as expensive as you think.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Hi, I'm Priya. I make a podcast called Old Maple Bay. In each episode, someone tells us how life used to be here.",
+  "text": "Hi, I'm Priya. I make a podcast called Old Maple Bay. In each episode, someone tells us how life used to be here.",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|To tell old stories, we use used to for past habits, and the past continuous for the background: I was walking home when…",
+  "text": "To tell old stories, we use used to for past habits, and the past continuous for the background: I was walking home when…",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|microphone",
+  "text": "microphone",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|pop filter",
+  "text": "pop filter",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|sound wave",
+  "text": "sound wave",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|mixing desk",
+  "text": "mixing desk",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|soundproof booth",
+  "text": "soundproof booth",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|storyteller",
+  "text": "storyteller",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|photo album",
+  "text": "photo album",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|fishing boat",
+  "text": "fishing boat",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|typewriter",
+  "text": "typewriter",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|cassette tape",
+  "text": "cassette tape",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|record player",
+  "text": "record player",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|listener",
+  "text": "listener",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|podcast",
+  "text": "podcast",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|episode",
+  "text": "episode",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|record",
+  "text": "record",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|edit",
+  "text": "edit",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|memories",
+  "text": "memories",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|in those days",
+  "text": "in those days",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Welcome to episode twelve of Old Maple Bay.",
+  "text": "Welcome to episode twelve of Old Maple Bay.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|I used to work on a fishing boat.",
+  "text": "I used to work on a fishing boat.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|People didn't use to have mobile phones.",
+  "text": "People didn't use to have mobile phones.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Did you use to listen to the radio?",
+  "text": "Did you use to listen to the radio?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|I was walking home when I heard the news.",
+  "text": "I was walking home when I heard the news.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Let's record it again.",
+  "text": "Let's record it again.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Did you use to listen to the radio?",
+  "text": "Did you use to listen to the radio?",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|Yes, I did. We used to listen every evening.",
+  "text": "Yes, I did. We used to listen every evening.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|What were you doing when you heard the news?",
+  "text": "What were you doing when you heard the news?",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|I was walking home.",
+  "text": "I was walking home.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Shall we record it again?",
+  "text": "Shall we record it again?",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|Yes, let's. I made a small mistake.",
+  "text": "Yes, let's. I made a small mistake.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Ernie isn't here yet. He usually sits on the bench by the duck pond, in the garden behind the station. Could you go and get him?",
+  "text": "Ernie isn't here yet. He usually sits on the bench by the duck pond, in the garden behind the station. Could you go and get him?",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ernie|The podcast! I nearly forgot. You know, I used to work on my father’s fishing boat. One morning I was fixing the nets when I saw a whale!",
+  "text": "The podcast! I nearly forgot. You know, I used to work on my father’s fishing boat. One morning I was fixing the nets when I saw a whale!",
+  "who": "ra_ernie",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ernie|Let's practise for the podcast. Ask me a question about the old days.",
+  "text": "Let's practise for the podcast. Ask me a question about the old days.",
+  "who": "ra_ernie",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ernie|Yes, I did! Every day at five in the morning, even in winter.",
+  "text": "Yes, I did! Every day at five in the morning, even in winter.",
+  "who": "ra_ernie",
+  "region": "radio"
+ },
+ {
+  "key": "|Did you use to go fishing every day?",
+  "text": "Did you use to go fishing every day?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Did you used to go fishing every day?",
+  "text": "Did you used to go fishing every day?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Do you use to go fishing every day?",
+  "text": "Do you use to go fishing every day?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Oh no, one microphone isn't working. There's a spare cable in the blue box next to the water cooler, outside the podcast booth. Can you bring it?",
+  "text": "Oh no, one microphone isn't working. There's a spare cable in the blue box next to the water cooler, outside the podcast booth. Can you bring it?",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|You have the microphone cable!",
+  "text": "You have the microphone cable!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Thanks! Now I need a title for the episode. What was Ernie doing when he saw the whale?",
+  "text": "Thanks! Now I need a title for the episode. What was Ernie doing when he saw the whale?",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|The Morning of the Whale. What a title! Let’s record.",
+  "text": "The Morning of the Whale. What a title! Let’s record.",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|He was fixing the nets when he saw a whale.",
+  "text": "He was fixing the nets when he saw a whale.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|He was painting his boat when he saw a whale.",
+  "text": "He was painting his boat when he saw a whale.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|He fixed the nets when he was seeing a whale.",
+  "text": "He fixed the nets when he was seeing a whale.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Thank you! This will be our best episode. Our listeners are going to love Ernie.",
+  "text": "Thank you! This will be our best episode. Our listeners are going to love Ernie.",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "ra_priya|Today we're recording a new episode with Ernie. He used to be a fisherman, and he has wonderful stories.",
+  "text": "Today we're recording a new episode with Ernie. He used to be a fisherman, and he has wonderful stories.",
+  "who": "ra_priya",
+  "region": "radio"
+ },
+ {
+  "key": "|My grandmother used to sing on the radio.",
+  "text": "My grandmother used to sing on the radio.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|There didn't use to be a bridge here.",
+  "text": "There didn't use to be a bridge here.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|We were having dinner when the storm started.",
+  "text": "We were having dinner when the storm started.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|While Ernie was talking, the microphone stopped working.",
+  "text": "While Ernie was talking, the microphone stopped working.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|We were having dinner when the lights went out.",
+  "text": "We were having dinner when the lights went out.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|RADIO MAPLE · 98.6 FM · Your local radio",
+  "text": "RADIO MAPLE · 98.6 FM · Your local radio",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|LOCAL NEWS · Main Street is closed for roadworks until Friday. · The old bridge was built in 1890. Repairs begin on Monday. · A new library is expected to open in June.",
+  "text": "LOCAL NEWS · Main Street is closed for roadworks until Friday. · The old bridge was built in 1890. Repairs begin on Monday. · A new library is expected to open in June.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|WEATHER · Tonight: heavy rain and strong wind are expected. · Tomorrow: sunny, 18°C.",
+  "text": "WEATHER · Tonight: heavy rain and strong wind are expected. · Tomorrow: sunny, 18°C.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|ON AIR · Quiet, please! Do not open the door.",
+  "text": "ON AIR · Quiet, please! Do not open the door.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|BAYSIDE BIKES · City Bike: 12 kg, $300 · Sky Bike: 9 kg, $450 · Free helmet this week!",
+  "text": "BAYSIDE BIKES · City Bike: 12 kg, $300 · Sky Bike: 9 kg, $450 · Free helmet this week!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|SNUG BOOTS · Warmer than ever! · 100% waterproof · 20% off until Sunday",
+  "text": "SNUG BOOTS · Warmer than ever! · 100% waterproof · 20% off until Sunday",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|MAPLE BAY MUSIC NIGHT · Saturday, 7 p.m. · Town Square · Free entry",
+  "text": "MAPLE BAY MUSIC NIGHT · Saturday, 7 p.m. · Town Square · Free entry",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|OLD MAPLE BAY · A podcast about how life used to be · New episode every Friday",
+  "text": "OLD MAPLE BAY · A podcast about how life used to be · New episode every Friday",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|radio mast",
+  "text": "radio mast",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|ducks",
+  "text": "ducks",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|ice cream cart",
+  "text": "ice cream cart",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|Welcome to my office. I'm Kwame Asante, the director of Radio Maple. I've worked in radio for thirty years.",
+  "text": "Welcome to my office. I'm Kwame Asante, the director of Radio Maple. I've worked in radio for thirty years.",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|Pass this test, and you can visit the Lighthouse Museum. You will learn how Maple Bay used to be.",
+  "text": "Pass this test, and you can visit the Lighthouse Museum. You will learn how Maple Bay used to be.",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "ra_dana|Good evening. Here is the local news. The new swimming pool on Park Road was opened by the mayor this morning.",
+  "text": "Good evening. Here is the local news. The new swimming pool on Park Road was opened by the mayor this morning.",
+  "who": "ra_dana",
+  "region": "radio"
+ },
+ {
+  "key": "ra_lena|Tomorrow will be cold and windy. Snow is expected in the mountains in the afternoon.",
+  "text": "Tomorrow will be cold and windy. Snow is expected in the mountains in the afternoon.",
+  "who": "ra_lena",
+  "region": "radio"
+ },
+ {
+  "key": "ra_milo|What did your coach tell you?",
+  "text": "What did your coach tell you?",
+  "who": "ra_milo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_tess|He told me that I could climb any mountain if I trained hard.",
+  "text": "He told me that I could climb any mountain if I trained hard.",
+  "who": "ra_tess",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ernie|When I was a boy, there was no bridge. We used to cross the river by boat.",
+  "text": "When I was a boy, there was no bridge. We used to cross the river by boat.",
+  "who": "ra_ernie",
+  "region": "radio"
+ },
+ {
+  "key": "|BAYSIDE BIKES. City Bike: 12 kg, $300. Sky Bike: 9 kg, $450. Free helmet this week!",
+  "text": "BAYSIDE BIKES. City Bike: 12 kg, $300. Sky Bike: 9 kg, $450. Free helmet this week!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|LOCAL NEWS. Main Street is closed for roadworks until Friday.. The old bridge was built in 1890.. A new library is expected to open in June.",
+  "text": "LOCAL NEWS. Main Street is closed for roadworks until Friday.. The old bridge was built in 1890.. A new library is expected to open in June.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Thank you for inviting me.",
+  "text": "Thank you for inviting me.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Yes, it was built in 1890.",
+  "text": "Yes, it was built in 1890.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|No, I didn't use to.",
+  "text": "No, I didn't use to.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|What did Ernie use to do?",
+  "text": "What did Ernie use to do?",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "|He used to work on a fishing boat.",
+  "text": "He used to work on a fishing boat.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|Excellent! You passed. Next stop: the Lighthouse Museum. Enjoy the history of Maple Bay!",
+  "text": "Excellent! You passed. Next stop: the Lighthouse Museum. Enjoy the history of Maple Bay!",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|Good try! Listen to a few more programmes and come back. I'm sure you'll do better next time.",
+  "text": "Good try! Listen to a few more programmes and come back. I'm sure you'll do better next time.",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|Tell me about some news from your town. What happened, and what did people say about it? And what did you use to listen to when you were a child?",
+  "text": "Tell me about some news from your town. What happened, and what did people say about it? And what did you use to listen to when you were a child?",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "ra_lena|I've presented the weather for ten years, and I still can't predict it perfectly!",
+  "text": "I've presented the weather for ten years, and I still can't predict it perfectly!",
+  "who": "ra_lena",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ollie|I listen to Radio Maple in my van all day. The traffic news is really useful.",
+  "text": "I listen to Radio Maple in my van all day. The traffic news is really useful.",
+  "who": "ra_ollie",
+  "region": "radio"
+ },
+ {
+  "key": "ra_tess|Climbing a mountain is easier than speaking on the radio!",
+  "text": "Climbing a mountain is easier than speaking on the radio!",
+  "who": "ra_tess",
+  "region": "radio"
+ },
+ {
+  "key": "ra_bea|Every sound you hear on Radio Maple is checked on this mixing desk.",
+  "text": "Every sound you hear on Radio Maple is checked on this mixing desk.",
+  "who": "ra_bea",
+  "region": "radio"
+ },
+ {
+  "key": "ra_hugo|All our bikes are made by hand, here in Maple Bay.",
+  "text": "All our bikes are made by hand, here in Maple Bay.",
+  "who": "ra_hugo",
+  "region": "radio"
+ },
+ {
+  "key": "ra_ernie|This garden used to be a car park, you know. It's much nicer now.",
+  "text": "This garden used to be a car park, you know. It's much nicer now.",
+  "who": "ra_ernie",
+  "region": "radio"
+ },
+ {
+  "key": "ra_june|Welcome to Radio Maple! All visitors are asked to sign in at reception.",
+  "text": "Welcome to Radio Maple! All visitors are asked to sign in at reception.",
+  "who": "ra_june",
+  "region": "radio"
+ },
+ {
+  "key": "ra_sid|My ice cream is the coldest and the creamiest in town!",
+  "text": "My ice cream is the coldest and the creamiest in town!",
+  "who": "ra_sid",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kai|I'm an intern here. I usually make coffee, but yesterday I was allowed to read the traffic news!",
+  "text": "I'm an intern here. I usually make coffee, but yesterday I was allowed to read the traffic news!",
+  "who": "ra_kai",
+  "region": "radio"
+ },
+ {
+  "key": "ra_kwame|Please learn the four topics at Radio Maple first. Then come back to my office for the test.",
+  "text": "Please learn the four topics at Radio Maple first. Then come back to my office for the test.",
+  "who": "ra_kwame",
+  "region": "radio"
+ },
+ {
+  "key": "|Welcome to Radio Maple!",
+  "text": "Welcome to Radio Maple!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|weather report",
+  "text": "weather report",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|headphones",
+  "text": "headphones",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|USB stick",
+  "text": "USB stick",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|microphone cable",
+  "text": "microphone cable",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|radio station",
+  "text": "radio station",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|control room",
+  "text": "control room",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the director's office.",
+  "text": "The bus leaves after you pass the test at the director's office.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The radio mast is on the roof of the station.",
+  "text": "The radio mast is on the roof of the station.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|canopy",
+  "text": "canopy",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|We waited under the canopy until the rain stopped.",
+  "text": "We waited under the canopy until the rain stopped.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|advertising column",
+  "text": "advertising column",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|There is a concert poster on the advertising column.",
+  "text": "There is a concert poster on the advertising column.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|pigeon",
+  "text": "pigeon",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The pigeons eat bread in the square.",
+  "text": "The pigeons eat bread in the square.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|parking meter",
+  "text": "parking meter",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|You have to pay at the parking meter.",
+  "text": "You have to pay at the parking meter.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|manhole cover",
+  "text": "manhole cover",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The manhole cover is made of heavy metal.",
+  "text": "The manhole cover is made of heavy metal.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|awning",
+  "text": "awning",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|We sat under the awning when it started to rain.",
+  "text": "We sat under the awning when it started to rain.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|neon sign",
+  "text": "neon sign",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The neon sign is brighter at night.",
+  "text": "The neon sign is brighter at night.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|bollard",
+  "text": "bollard",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Cars cannot park here because of the bollards.",
+  "text": "Cars cannot park here because of the bollards.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|swivel chair",
+  "text": "swivel chair",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The reporter turned around in her swivel chair.",
+  "text": "The reporter turned around in her swivel chair.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|umbrella stand",
+  "text": "umbrella stand",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Leave your wet umbrella in the umbrella stand.",
+  "text": "Leave your wet umbrella in the umbrella stand.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|fire extinguisher",
+  "text": "fire extinguisher",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The fire extinguisher is kept next to the kitchen.",
+  "text": "The fire extinguisher is kept next to the kitchen.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|air conditioner",
+  "text": "air conditioner",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The air conditioner keeps the studios cool.",
+  "text": "The air conditioner keeps the studios cool.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|plant",
+  "text": "plant",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Water the plant, please.",
+  "text": "Water the plant, please.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|pond",
+  "text": "pond",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|There are ducks in the pond.",
+  "text": "There are ducks in the pond.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|duck",
+  "text": "duck",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "|The duck can swim.",
+  "text": "The duck can swim.",
+  "who": "",
+  "region": "radio"
+ },
+ {
+  "key": "mu_agnes|Hello, dear. I'm Agnes Thorne. I've been studying the history of Maple Bay for forty years.",
+  "text": "Hello, dear. I'm Agnes Thorne. I've been studying the history of Maple Bay for forty years.",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|When we talk about history, we often say what was done, and what had happened before. Let me show you how.",
+  "text": "When we talk about history, we often say what was done, and what had happened before. Let me show you how.",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|founder",
+  "text": "founder",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|ship model",
+  "text": "ship model",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|old map",
+  "text": "old map",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|timeline",
+  "text": "timeline",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|settler",
+  "text": "settler",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|fishing village",
+  "text": "fishing village",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|shipwreck",
+  "text": "shipwreck",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|lighthouse keeper",
+  "text": "lighthouse keeper",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|oil lamp",
+  "text": "oil lamp",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|old photograph",
+  "text": "old photograph",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|diary",
+  "text": "diary",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|antique",
+  "text": "antique",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|century",
+  "text": "century",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|founded",
+  "text": "founded",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|settle",
+  "text": "settle",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|population",
+  "text": "population",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|trade",
+  "text": "trade",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|generation",
+  "text": "generation",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Maple Bay was founded in 1852.",
+  "text": "Maple Bay was founded in 1852.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The first settlers came from Scotland.",
+  "text": "The first settlers came from Scotland.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|They had sailed for three months before they arrived.",
+  "text": "They had sailed for three months before they arrived.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The lighthouse was built in 1871.",
+  "text": "The lighthouse was built in 1871.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Many ships had sunk on Seal Rock before the lighthouse was built.",
+  "text": "Many ships had sunk on Seal Rock before the lighthouse was built.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|This compass was used by the founder himself.",
+  "text": "This compass was used by the founder himself.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|When was Maple Bay founded?",
+  "text": "When was Maple Bay founded?",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|It was founded in 1852.",
+  "text": "It was founded in 1852.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|Who was the town founded by?",
+  "text": "Who was the town founded by?",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|It was founded by Captain Elias Hart.",
+  "text": "It was founded by Captain Elias Hart.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|Why was the lighthouse built?",
+  "text": "Why was the lighthouse built?",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|Because several ships had sunk on Seal Rock.",
+  "text": "Because several ships had sunk on Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|The children always ask the same question. When was the lighthouse built, and why?",
+  "text": "The children always ask the same question. When was the lighthouse built, and why?",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|Exactly right. Many ships had been lost there before the light was built.",
+  "text": "Exactly right. Many ships had been lost there before the light was built.",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|It was built in 1871, after the Morning Star had sunk on Seal Rock.",
+  "text": "It was built in 1871, after the Morning Star had sunk on Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was built in 1852, after the Morning Star had sunk on Seal Rock.",
+  "text": "It was built in 1852, after the Morning Star had sunk on Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was build in 1871, after the Morning Star has sank on Seal Rock.",
+  "text": "It was build in 1871, after the Morning Star has sank on Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|Oh dear, Captain Hart's compass isn't in its glass case! Ollie cleaned the case this morning. I think he left the compass on the bench under the old maps.",
+  "text": "Oh dear, Captain Hart's compass isn't in its glass case! Ollie cleaned the case this morning. I think he left the compass on the bench under the old maps.",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|You found Captain Hart's compass!",
+  "text": "You found Captain Hart's compass!",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_ollie|Oh, the compass! I'm so sorry. I had taken it out because the glass was dirty, and then I forgot about it.",
+  "text": "Oh, the compass! I'm so sorry. I had taken it out because the glass was dirty, and then I forgot about it.",
+  "who": "mu_ollie",
+  "region": "museum"
+ },
+ {
+  "key": "mu_ollie|Mrs. Thorne will want to know. Where was it when you found it?",
+  "text": "Mrs. Thorne will want to know. Where was it when you found it?",
+  "who": "mu_ollie",
+  "region": "museum"
+ },
+ {
+  "key": "mu_ollie|Under the old maps. I'll put it back in its case right now. Thank you!",
+  "text": "Under the old maps. I'll put it back in its case right now. Thank you!",
+  "who": "mu_ollie",
+  "region": "museum"
+ },
+ {
+  "key": "|It was on the bench under the old maps.",
+  "text": "It was on the bench under the old maps.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was on the bench next to the founder's statue.",
+  "text": "It was on the bench next to the founder's statue.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It were on the bench under the old maps.",
+  "text": "It were on the bench under the old maps.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|The hall is ready, and the compass is back where it belongs. You would make a fine historian!",
+  "text": "The hall is ready, and the compass is back where it belongs. You would make a fine historian!",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|A school group is coming this afternoon, and the hall isn't ready yet. Could you help me? Please read the timeline wall first.",
+  "text": "A school group is coming this afternoon, and the hall isn't ready yet. Could you help me? Please read the timeline wall first.",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "|Maple Bay was founded by Captain Elias Hart in 1852.",
+  "text": "Maple Bay was founded by Captain Elias Hart in 1852.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The settlers had sailed for three months before they saw the bay.",
+  "text": "The settlers had sailed for three months before they saw the bay.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The lighthouse was built after the Morning Star had sunk on Seal Rock.",
+  "text": "The lighthouse was built after the Morning Star had sunk on Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|These old photographs were taken more than a century ago.",
+  "text": "These old photographs were taken more than a century ago.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The old maps were drawn by Captain Hart.",
+  "text": "The old maps were drawn by Captain Hart.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Before the lighthouse was built, many ships had sunk on the rocks.",
+  "text": "Before the lighthouse was built, many ships had sunk on the rocks.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|By the time we arrived, the tour had already started.",
+  "text": "By the time we arrived, the tour had already started.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Hi! I'm Rafael. I'm a painter, and I look after the art gallery here.",
+  "text": "Hi! I'm Rafael. I'm a painter, and I look after the art gallery here.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Talking about art is easier when you can say who did what, and which painting you mean. Let's learn how.",
+  "text": "Talking about art is easier when you can say who did what, and which painting you mean. Let's learn how.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|painting",
+  "text": "painting",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|portrait",
+  "text": "portrait",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|landscape",
+  "text": "landscape",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|still life",
+  "text": "still life",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|sculpture",
+  "text": "sculpture",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|easel",
+  "text": "easel",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|paintbrush",
+  "text": "paintbrush",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|palette",
+  "text": "palette",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|frame",
+  "text": "frame",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|sketch",
+  "text": "sketch",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|colorful",
+  "text": "colorful",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|modern art",
+  "text": "modern art",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|painter",
+  "text": "painter",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|exhibition",
+  "text": "exhibition",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|realistic",
+  "text": "realistic",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|background",
+  "text": "background",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|foreground",
+  "text": "foreground",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|be inspired by",
+  "text": "be inspired by",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Clara Bell is the artist who painted most of these pictures.",
+  "text": "Clara Bell is the artist who painted most of these pictures.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|This is the painting which made her famous.",
+  "text": "This is the painting which made her famous.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|I like paintings that tell a story.",
+  "text": "I like paintings that tell a story.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The man who is standing in the foreground is a fisherman.",
+  "text": "The man who is standing in the foreground is a fisherman.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It's a landscape that shows the bay in winter.",
+  "text": "It's a landscape that shows the bay in winter.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|She was inspired by the sea.",
+  "text": "She was inspired by the sea.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Who painted this portrait?",
+  "text": "Who painted this portrait?",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|Clara Bell, the artist who grew up in the lighthouse.",
+  "text": "Clara Bell, the artist who grew up in the lighthouse.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|What kind of paintings do you like?",
+  "text": "What kind of paintings do you like?",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|I like paintings that show the sea.",
+  "text": "I like paintings that show the sea.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Which painting is the most colorful?",
+  "text": "Which painting is the most colorful?",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|The one that Leo Park painted.",
+  "text": "The one that Leo Park painted.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_hana|I'm copying this painting for my class, but I've forgotten the artist's name. Who painted it?",
+  "text": "I'm copying this painting for my class, but I've forgotten the artist's name. Who painted it?",
+  "who": "mu_hana",
+  "region": "museum"
+ },
+ {
+  "key": "mu_hana|Clara Bell, of course! She painted the storms that she had watched from the lighthouse window.",
+  "text": "Clara Bell, of course! She painted the storms that she had watched from the lighthouse window.",
+  "who": "mu_hana",
+  "region": "museum"
+ },
+ {
+  "key": "|Leo Park, the artist who paints modern art.",
+  "text": "Leo Park, the artist who paints modern art.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Clara Bell, the artist which grew up in the lighthouse.",
+  "text": "Clara Bell, the artist which grew up in the lighthouse.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|One of the labels is missing. It's the small white card that goes with the colorful modern painting. I think it fell under the bench in the middle of the gallery.",
+  "text": "One of the labels is missing. It's the small white card that goes with the colorful modern painting. I think it fell under the bench in the middle of the gallery.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|You found the missing label!",
+  "text": "You found the missing label!",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|That's the one! Blue Morning by Leo Park, the painting which everyone photographs.",
+  "text": "That's the one! Blue Morning by Leo Park, the painting which everyone photographs.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Now I'm curious. What kind of paintings do you like?",
+  "text": "Now I'm curious. What kind of paintings do you like?",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Then you will love Clara Bell. Almost every picture she painted shows the sea.",
+  "text": "Then you will love Clara Bell. Almost every picture she painted shows the sea.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|I like paintings who show the sea.",
+  "text": "I like paintings who show the sea.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|I like paintings that shows the sea.",
+  "text": "I like paintings that shows the sea.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|Thanks to you, the gallery is ready for the exhibition. You have a good eye for art!",
+  "text": "Thanks to you, the gallery is ready for the exhibition. You have a good eye for art!",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|We're opening a new exhibition tomorrow, and everything is a mess! Could you give me a hand? Hana, the student at the easel, has a question first.",
+  "text": "We're opening a new exhibition tomorrow, and everything is a mess! Could you give me a hand? Hana, the student at the easel, has a question first.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "|The woman who painted this portrait lived in the lighthouse.",
+  "text": "The woman who painted this portrait lived in the lighthouse.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|This is the painting which made Clara Bell famous.",
+  "text": "This is the painting which made Clara Bell famous.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|I prefer paintings that are colorful and modern.",
+  "text": "I prefer paintings that are colorful and modern.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The portrait she painted of her mother is my favorite.",
+  "text": "The portrait she painted of her mother is my favorite.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Clara Bell is the artist who painted this portrait.",
+  "text": "Clara Bell is the artist who painted this portrait.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|Good afternoon. I'm Captain Kofi Mensah. In 1962, I was the youngest volunteer on the lifeboat you can see behind me.",
+  "text": "Good afternoon. I'm Captain Kofi Mensah. In 1962, I was the youngest volunteer on the lifeboat you can see behind me.",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|A good story needs the right tenses: what happened, what was happening, and what had happened before. Let me teach you.",
+  "text": "A good story needs the right tenses: what happened, what was happening, and what had happened before. Let me teach you.",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "|storm",
+  "text": "storm",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|lightning",
+  "text": "lightning",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|lifeboat",
+  "text": "lifeboat",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|rescue",
+  "text": "rescue",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|oar",
+  "text": "oar",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|rubber boots",
+  "text": "rubber boots",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|flare",
+  "text": "flare",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|raincoat",
+  "text": "raincoat",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|bell",
+  "text": "bell",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|volunteer",
+  "text": "volunteer",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|medal",
+  "text": "medal",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|searchlight",
+  "text": "searchlight",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|suddenly",
+  "text": "suddenly",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|afterwards",
+  "text": "afterwards",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|brave",
+  "text": "brave",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|survive",
+  "text": "survive",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|at first",
+  "text": "at first",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|in the end",
+  "text": "in the end",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|We were sailing home when suddenly the wind changed.",
+  "text": "We were sailing home when suddenly the wind changed.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The waves were getting bigger and bigger.",
+  "text": "The waves were getting bigger and bigger.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|By the time we arrived, the boat had lost its engine.",
+  "text": "By the time we arrived, the boat had lost its engine.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|At first, we couldn't see anything.",
+  "text": "At first, we couldn't see anything.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|In the end, everyone survived.",
+  "text": "In the end, everyone survived.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Afterwards, the whole town had a party for the volunteers.",
+  "text": "Afterwards, the whole town had a party for the volunteers.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|What were you doing when the storm started?",
+  "text": "What were you doing when the storm started?",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "|I was having dinner at home.",
+  "text": "I was having dinner at home.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|What happened suddenly?",
+  "text": "What happened suddenly?",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "|Suddenly, a huge wave hit the boat.",
+  "text": "Suddenly, a huge wave hit the boat.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|What had happened before you arrived?",
+  "text": "What had happened before you arrived?",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "|The boat had lost its engine.",
+  "text": "The boat had lost its engine.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_theo|Hi! I'm Theo from the Maple Bay News. First question: when did the Great Storm happen?",
+  "text": "Hi! I'm Theo from the Maple Bay News. First question: when did the Great Storm happen?",
+  "who": "mu_theo",
+  "region": "museum"
+ },
+ {
+  "key": "mu_theo|The twelfth of November. Got it.",
+  "text": "The twelfth of November. Got it.",
+  "who": "mu_theo",
+  "region": "museum"
+ },
+ {
+  "key": "|It happened on the twelfth of November, 1962.",
+  "text": "It happened on the twelfth of November, 1962.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It happened on the twelfth of December, 1962.",
+  "text": "It happened on the twelfth of December, 1962.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was happen on the twelfth of November, 1962.",
+  "text": "It was happen on the twelfth of November, 1962.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|There's a lady who can help Theo too. Rosa's father was one of the fishermen we rescued. She's sitting on the bench outside on the cliff path, looking at the sea.",
+  "text": "There's a lady who can help Theo too. Rosa's father was one of the fishermen we rescued. She's sitting on the bench outside on the cliff path, looking at the sea.",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rosa|Yes, my father was on the Lucky Gull that night. I was eight, and I was waiting at the harbor with my mother.",
+  "text": "Yes, my father was on the Lucky Gull that night. I was eight, and I was waiting at the harbor with my mother.",
+  "who": "mu_rosa",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rosa|My father never liked to talk about it. Do you know where his boat was when the engine stopped?",
+  "text": "My father never liked to talk about it. Do you know where his boat was when the engine stopped?",
+  "who": "mu_rosa",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rosa|Near Seal Rock, the most dangerous place in the bay. Please tell the young man.",
+  "text": "Near Seal Rock, the most dangerous place in the bay. Please tell the young man.",
+  "who": "mu_rosa",
+  "region": "museum"
+ },
+ {
+  "key": "|It was near Seal Rock when the engine stopped.",
+  "text": "It was near Seal Rock when the engine stopped.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was near the lighthouse when the engine stopped.",
+  "text": "It was near the lighthouse when the engine stopped.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It were near Seal Rock when the engine had stop.",
+  "text": "It were near Seal Rock when the engine had stop.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_theo|Near Seal Rock, in the middle of the night! What a story.",
+  "text": "Near Seal Rock, in the middle of the night! What a story.",
+  "who": "mu_theo",
+  "region": "museum"
+ },
+ {
+  "key": "mu_theo|I need one last sentence for the end of my story. What happened afterwards?",
+  "text": "I need one last sentence for the end of my story. What happened afterwards?",
+  "who": "mu_theo",
+  "region": "museum"
+ },
+ {
+  "key": "mu_theo|A party for the brave volunteers. That is the perfect ending!",
+  "text": "A party for the brave volunteers. That is the perfect ending!",
+  "who": "mu_theo",
+  "region": "museum"
+ },
+ {
+  "key": "|Afterwards, the lifeboat Hope sank near Seal Rock.",
+  "text": "Afterwards, the lifeboat Hope sank near Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Afterwards, the whole town were have a party for the volunteers.",
+  "text": "Afterwards, the whole town were have a party for the volunteers.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|You told the story better than I could. Theo's article will be in Friday's newspaper!",
+  "text": "You told the story better than I could. Theo's article will be in Friday's newspaper!",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|A young journalist called Theo is writing about the Great Storm. My memory isn't perfect any more, so please help him get the facts right. Read the big board next to the lifeboat first.",
+  "text": "A young journalist called Theo is writing about the Great Storm. My memory isn't perfect any more, so please help him get the facts right. Read the big board next to the lifeboat first.",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "|It was raining hard, and the wind was blowing from the north.",
+  "text": "It was raining hard, and the wind was blowing from the north.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|We were pulling the rope when suddenly it broke.",
+  "text": "We were pulling the rope when suddenly it broke.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|When we reached Seal Rock, the fishermen had already put on their life jackets.",
+  "text": "When we reached Seal Rock, the fishermen had already put on their life jackets.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|In the end, we brought all five men home.",
+  "text": "In the end, we brought all five men home.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|We were sailing home when the storm started.",
+  "text": "We were sailing home when the storm started.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was raining, and the wind was blowing hard.",
+  "text": "It was raining, and the wind was blowing hard.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|Hi there! I'm Lani, one of the guides here. I show visitors around the museum every day.",
+  "text": "Hi there! I'm Lani, one of the guides here. I show visitors around the museum every day.",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|A good guide gives clear directions and friendly invitations. Let me teach you what to say.",
+  "text": "A good guide gives clear directions and friendly invitations. Let me teach you what to say.",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|tour guide",
+  "text": "tour guide",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|tour group",
+  "text": "tour group",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|ticket desk",
+  "text": "ticket desk",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|audio guide",
+  "text": "audio guide",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|floor plan",
+  "text": "floor plan",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|entrance",
+  "text": "entrance",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|gift shop",
+  "text": "gift shop",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|brochure",
+  "text": "brochure",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|exhibit",
+  "text": "exhibit",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|cloakroom",
+  "text": "cloakroom",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|locker",
+  "text": "locker",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|observation deck",
+  "text": "observation deck",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|on your left",
+  "text": "on your left",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|on your right",
+  "text": "on your right",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|famous for",
+  "text": "famous for",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|closing time",
+  "text": "closing time",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|admission",
+  "text": "admission",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|this way",
+  "text": "this way",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Welcome to the Lighthouse Museum. I'll be your guide today.",
+  "text": "Welcome to the Lighthouse Museum. I'll be your guide today.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|This is the hall where you can see the old ship model.",
+  "text": "This is the hall where you can see the old ship model.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|On your left, you can see the founder's statue.",
+  "text": "On your left, you can see the founder's statue.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Follow me, please. This way.",
+  "text": "Follow me, please. This way.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Would you like to go up the lighthouse?",
+  "text": "Would you like to go up the lighthouse?",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The museum is famous for its storm and rescue exhibit.",
+  "text": "The museum is famous for its storm and rescue exhibit.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Please don't touch the paintings.",
+  "text": "Please don't touch the paintings.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|Where can I see the old maps?",
+  "text": "Where can I see the old maps?",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|In the history hall, the room where the ship model is.",
+  "text": "In the history hall, the room where the ship model is.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|Would you like to see the gallery?",
+  "text": "Would you like to see the gallery?",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|Yes, I'd love to.",
+  "text": "Yes, I'd love to.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|What is the museum famous for?",
+  "text": "What is the museum famous for?",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|It's famous for its storm and rescue exhibit.",
+  "text": "It's famous for its storm and rescue exhibit.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_dara|Excuse me, where can I see the old ship model?",
+  "text": "Excuse me, where can I see the old ship model?",
+  "who": "mu_dara",
+  "region": "museum"
+ },
+ {
+  "key": "mu_dara|The history hall, on the west side. Thank you!",
+  "text": "The history hall, on the west side. Thank you!",
+  "who": "mu_dara",
+  "region": "museum"
+ },
+ {
+  "key": "|In the Town History Hall. It's the room where the founder's statue is.",
+  "text": "In the Town History Hall. It's the room where the founder's statue is.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|In the Art Gallery. It's the room where Clara Bell's paintings are.",
+  "text": "In the Art Gallery. It's the room where Clara Bell's paintings are.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|In the Town History Hall. It's the room which the founder's statue is in it.",
+  "text": "In the Town History Hall. It's the room which the founder's statue is in it.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_pierre|Can we go up the old lighthouse this afternoon? What time does it close?",
+  "text": "Can we go up the old lighthouse this afternoon? What time does it close?",
+  "who": "mu_pierre",
+  "region": "museum"
+ },
+ {
+  "key": "mu_pierre|Four o'clock. Then we have time for the gallery first. Merci!",
+  "text": "Four o'clock. Then we have time for the gallery first. Merci!",
+  "who": "mu_pierre",
+  "region": "museum"
+ },
+ {
+  "key": "|Yes, you can. It closes at four o'clock, so let's go before then.",
+  "text": "Yes, you can. It closes at four o'clock, so let's go before then.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Yes, you can. It closes at five o'clock, like the museum.",
+  "text": "Yes, you can. It closes at five o'clock, like the museum.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Yes, you can. It close at four o'clock, so let's to go now.",
+  "text": "Yes, you can. It close at four o'clock, so let's to go now.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|Ms. Dara would like an audio guide in her own language. There's a basket of audio guides on the ticket desk, just inside the entrance, on your left.",
+  "text": "Ms. Dara would like an audio guide in her own language. There's a basket of audio guides on the ticket desk, just inside the entrance, on your left.",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|You have an audio guide!",
+  "text": "You have an audio guide!",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_dara|An audio guide in Khmer! Wonderful. Now I can really enjoy the tour.",
+  "text": "An audio guide in Khmer! Wonderful. Now I can really enjoy the tour.",
+  "who": "mu_dara",
+  "region": "museum"
+ },
+ {
+  "key": "mu_dara|Is there anything else you would recommend?",
+  "text": "Is there anything else you would recommend?",
+  "who": "mu_dara",
+  "region": "museum"
+ },
+ {
+  "key": "mu_dara|Yes, I'd love to. Please show me the way!",
+  "text": "Yes, I'd love to. Please show me the way!",
+  "who": "mu_dara",
+  "region": "museum"
+ },
+ {
+  "key": "|Would you like to see the storm exhibit? It's the room where the old lifeboat is.",
+  "text": "Would you like to see the storm exhibit? It's the room where the old lifeboat is.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Would you like see the storm exhibit? It's the room where the old lifeboat is.",
+  "text": "Would you like see the storm exhibit? It's the room where the old lifeboat is.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Would you like to see the storm exhibit? It's the room where the founder's statue is.",
+  "text": "Would you like to see the storm exhibit? It's the room where the founder's statue is.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|You're a natural guide! Visitors always remember a friendly face.",
+  "text": "You're a natural guide! Visitors always remember a friendly face.",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|I have two tour groups at the same time today! Could you look after Ms. Dara and Mr. Pierre for me? Read the museum map first.",
+  "text": "I have two tour groups at the same time today! Could you look after Ms. Dara and Mr. Pierre for me? Read the museum map first.",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|This is the room where Clara Bell painted her first pictures.",
+  "text": "This is the room where Clara Bell painted her first pictures.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The cliff path is the place where people watch the sunset.",
+  "text": "The cliff path is the place where people watch the sunset.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Would you like to see the lifeboat? Yes, I'd love to.",
+  "text": "Would you like to see the lifeboat? Yes, I'd love to.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Let's go to the gift shop. It's on your right.",
+  "text": "Let's go to the gift shop. It's on your right.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|This is the room where the keeper slept.",
+  "text": "This is the room where the keeper slept.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Would you like to see the lighthouse?",
+  "text": "Would you like to see the lighthouse?",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Let's go to the gallery now.",
+  "text": "Let's go to the gallery now.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|LIGHTHOUSE MUSEUM · Open 9:00 – 17:00 · Admission $6",
+  "text": "LIGHTHOUSE MUSEUM · Open 9:00 – 17:00 · Admission $6",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|MUSEUM MAP · West: Town History Hall, ship model, founder's statue · Center: Entrance, Gift Shop, Storm and Rescue · East: Art Gallery · Outside: Old Lighthouse, open 10:00 – 16:00",
+  "text": "MUSEUM MAP · West: Town History Hall, ship model, founder's statue · Center: Entrance, Gift Shop, Storm and Rescue · East: Art Gallery · Outside: Old Lighthouse, open 10:00 – 16:00",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|TIMELINE · 1852 Maple Bay was founded by Captain Elias Hart · 1869 The ship Morning Star sank on Seal Rock · 1871 The lighthouse was built · 1962 The Great Storm · 1990 The lighthouse became a museum",
+  "text": "TIMELINE · 1852 Maple Bay was founded by Captain Elias Hart · 1869 The ship Morning Star sank on Seal Rock · 1871 The lighthouse was built · 1962 The Great Storm · 1990 The lighthouse became a museum",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Captain Elias Hart · Founder of Maple Bay · 1852",
+  "text": "Captain Elias Hart · Founder of Maple Bay · 1852",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Clara Bell (1885 – 1960) · Storm over the Bay · 1925 · She grew up in the lighthouse.",
+  "text": "Clara Bell (1885 – 1960) · Storm over the Bay · 1925 · She grew up in the lighthouse.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|THE GREAT STORM · 12 November 1962 · The fishing boat Lucky Gull lost its engine near Seal Rock. · The lifeboat Hope rescued five fishermen. · Nobody died.",
+  "text": "THE GREAT STORM · 12 November 1962 · The fishing boat Lucky Gull lost its engine near Seal Rock. · The lifeboat Hope rescued five fishermen. · Nobody died.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|OLD LIGHTHOUSE · Built in 1871 · Open 10:00 – 16:00 · 112 steps",
+  "text": "OLD LIGHTHOUSE · Built in 1871 · Open 10:00 – 16:00 · 112 steps",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|sightseeing telescope",
+  "text": "sightseeing telescope",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|Good afternoon. I'm Dr. Lund, the director of this museum. I hear you've been very helpful today.",
+  "text": "Good afternoon. I'm Dr. Lund, the director of this museum. I hear you've been very helpful today.",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|Pass this test, and the bus will take you to Tech Valley, the last part of Maple Bay.",
+  "text": "Pass this test, and the bus will take you to Tech Valley, the last part of Maple Bay.",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "mu_agnes|The lighthouse was built in 1871, two years after the Morning Star had sunk on Seal Rock.",
+  "text": "The lighthouse was built in 1871, two years after the Morning Star had sunk on Seal Rock.",
+  "who": "mu_agnes",
+  "region": "museum"
+ },
+ {
+  "key": "mu_hana|Which painting do you like best?",
+  "text": "Which painting do you like best?",
+  "who": "mu_hana",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rafael|I love the portrait that Clara Bell painted of her mother.",
+  "text": "I love the portrait that Clara Bell painted of her mother.",
+  "who": "mu_rafael",
+  "region": "museum"
+ },
+ {
+  "key": "mu_kofi|We were sailing towards Seal Rock when suddenly a huge wave hit the lifeboat.",
+  "text": "We were sailing towards Seal Rock when suddenly a huge wave hit the lifeboat.",
+  "who": "mu_kofi",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lani|Follow me, please. On your right, you can see the room where the old maps are kept.",
+  "text": "Follow me, please. On your right, you can see the room where the old maps are kept.",
+  "who": "mu_lani",
+  "region": "museum"
+ },
+ {
+  "key": "|MUSEUM MAP. West: Town History Hall. Center: Entrance · Gift Shop · Storm and Rescue. East: Art Gallery. Outside: Old Lighthouse, open 10:00 – 16:00",
+  "text": "MUSEUM MAP. West: Town History Hall. Center: Entrance · Gift Shop · Storm and Rescue. East: Art Gallery. Outside: Old Lighthouse, open 10:00 – 16:00",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|THE GREAT STORM. 12 November 1962. The fishing boat Lucky Gull lost its engine near Seal Rock.. The lifeboat Hope rescued five fishermen.. Nobody died.",
+  "text": "THE GREAT STORM. 12 November 1962. The fishing boat Lucky Gull lost its engine near Seal Rock.. The lifeboat Hope rescued five fishermen.. Nobody died.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Yes, I'd love to. Is it far?",
+  "text": "Yes, I'd love to. Is it far?",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|It was painted in 1925.",
+  "text": "It was painted in 1925.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Yes, I would like to seeing it.",
+  "text": "Yes, I would like to seeing it.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|No, it had sunk.",
+  "text": "No, it had sunk.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|What did the volunteers use to reach the fishermen?",
+  "text": "What did the volunteers use to reach the fishermen?",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "|They used a lifeboat.",
+  "text": "They used a lifeboat.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|Excellent! You passed. Next stop: Tech Valley, the last part of Maple Bay!",
+  "text": "Excellent! You passed. Next stop: Tech Valley, the last part of Maple Bay!",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|A good try! History wasn't written in a day. Practice a little more and come back.",
+  "text": "A good try! History wasn't written in a day. Practice a little more and come back.",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|Tell me about a museum or a place with a long history that you have visited. What did you see there, and what had happened there in the past?",
+  "text": "Tell me about a museum or a place with a long history that you have visited. What did you see there, and what had happened there in the past?",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "mu_hana|I'm copying the paintings that Clara Bell made. Her colors are so soft and calm.",
+  "text": "I'm copying the paintings that Clara Bell made. Her colors are so soft and calm.",
+  "who": "mu_hana",
+  "region": "museum"
+ },
+ {
+  "key": "mu_ollie|I've cleaned this hall every morning for twenty years, and I still find something new.",
+  "text": "I've cleaned this hall every morning for twenty years, and I still find something new.",
+  "who": "mu_ollie",
+  "region": "museum"
+ },
+ {
+  "key": "mu_theo|My editor wants a story that people will remember for a long time.",
+  "text": "My editor wants a story that people will remember for a long time.",
+  "who": "mu_theo",
+  "region": "museum"
+ },
+ {
+  "key": "mu_rosa|Every November I come here and remember the night when my father came home.",
+  "text": "Every November I come here and remember the night when my father came home.",
+  "who": "mu_rosa",
+  "region": "museum"
+ },
+ {
+  "key": "mu_dara|In my country, there are temples which are almost a thousand years old.",
+  "text": "In my country, there are temples which are almost a thousand years old.",
+  "who": "mu_dara",
+  "region": "museum"
+ },
+ {
+  "key": "mu_pierre|I came to Maple Bay because I had read about the Great Storm in a book.",
+  "text": "I came to Maple Bay because I had read about the Great Storm in a book.",
+  "who": "mu_pierre",
+  "region": "museum"
+ },
+ {
+  "key": "mu_finch|Our most popular gift is a little lighthouse that lights up at night.",
+  "text": "Our most popular gift is a little lighthouse that lights up at night.",
+  "who": "mu_finch",
+  "region": "museum"
+ },
+ {
+  "key": "mu_maya|On a clear day, you can see Seal Rock from this viewpoint.",
+  "text": "On a clear day, you can see Seal Rock from this viewpoint.",
+  "who": "mu_maya",
+  "region": "museum"
+ },
+ {
+  "key": "mu_lund|Please finish the four topics in the museum first. Then come back to the old lighthouse door for your test.",
+  "text": "Please finish the four topics in the museum first. Then come back to the old lighthouse door for your test.",
+  "who": "mu_lund",
+  "region": "museum"
+ },
+ {
+  "key": "|Welcome to the Lighthouse Museum!",
+  "text": "Welcome to the Lighthouse Museum!",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|painting label",
+  "text": "painting label",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|old lighthouse",
+  "text": "old lighthouse",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|keeper's cottage",
+  "text": "keeper's cottage",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|history hall",
+  "text": "history hall",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|compass",
+  "text": "compass",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the old lighthouse door.",
+  "text": "The bus leaves after you pass the test at the old lighthouse door.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|cannon",
+  "text": "cannon",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The old cannon was never fired.",
+  "text": "The old cannon was never fired.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|arch",
+  "text": "arch",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The museum has big stone arches.",
+  "text": "The museum has big stone arches.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|banner",
+  "text": "banner",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|A blue banner is hanging on the museum.",
+  "text": "A blue banner is hanging on the museum.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|pillar",
+  "text": "pillar",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The roof stands on thick stone pillars.",
+  "text": "The roof stands on thick stone pillars.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|stone wall",
+  "text": "stone wall",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The stone wall was built by the first settlers.",
+  "text": "The stone wall was built by the first settlers.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|drinking fountain",
+  "text": "drinking fountain",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|You can get water at the drinking fountain.",
+  "text": "You can get water at the drinking fountain.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|hedge",
+  "text": "hedge",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The gardener cuts the hedge every month.",
+  "text": "The gardener cuts the hedge every month.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|telescope",
+  "text": "telescope",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Look through the telescope and you will see Seal Rock.",
+  "text": "Look through the telescope and you will see Seal Rock.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|headland",
+  "text": "headland",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The old lighthouse stands on a headland.",
+  "text": "The old lighthouse stands on a headland.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|wave",
+  "text": "wave",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The waves are big today.",
+  "text": "The waves are big today.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|buoy",
+  "text": "buoy",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|A red buoy is floating near the rocks.",
+  "text": "A red buoy is floating near the rocks.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|railing",
+  "text": "railing",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|Hold the railing on the cliff path.",
+  "text": "Hold the railing on the cliff path.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|seagull",
+  "text": "seagull",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The seagulls fly over the sea.",
+  "text": "The seagulls fly over the sea.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|lighthouse",
+  "text": "lighthouse",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The lighthouse is red and white.",
+  "text": "The lighthouse is red and white.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|cottage",
+  "text": "cottage",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The lighthouse keeper lived in this cottage.",
+  "text": "The lighthouse keeper lived in this cottage.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "museum"
+ },
+ {
+  "key": "te_adaeze|Hi, I'm Adaeze. I've worked at Pinecone Apps since 2019, and I've loved every day of it.",
+  "text": "Hi, I'm Adaeze. I've worked at Pinecone Apps since 2019, and I've loved every day of it.",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|In Tech Valley, people talk about devices, apps and batteries all day. Let me teach you the words, and how to say how long you have had something.",
+  "text": "In Tech Valley, people talk about devices, apps and batteries all day. Let me teach you the words, and how to say how long you have had something.",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "|smartphone",
+  "text": "smartphone",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|tablet",
+  "text": "tablet",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|charger",
+  "text": "charger",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|battery",
+  "text": "battery",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|power bank",
+  "text": "power bank",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|earbuds",
+  "text": "earbuds",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|smartwatch",
+  "text": "smartwatch",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|webcam",
+  "text": "webcam",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|mouse",
+  "text": "mouse",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|cable",
+  "text": "cable",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|router",
+  "text": "router",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|screen",
+  "text": "screen",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|app",
+  "text": "app",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|device",
+  "text": "device",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|update",
+  "text": "update",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|online",
+  "text": "online",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|download",
+  "text": "download",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|install",
+  "text": "install",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|username",
+  "text": "username",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I've had this phone for three years.",
+  "text": "I've had this phone for three years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|She has worked here since 2019.",
+  "text": "She has worked here since 2019.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|How long have you had your laptop?",
+  "text": "How long have you had your laptop?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|My battery is almost dead.",
+  "text": "My battery is almost dead.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|You need a password to go online.",
+  "text": "You need a password to go online.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I haven't updated the app since last year.",
+  "text": "I haven't updated the app since last year.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|How long have you had your phone?",
+  "text": "How long have you had your phone?",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "|I've had it for two years.",
+  "text": "I've had it for two years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|Is your battery low?",
+  "text": "Is your battery low?",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "|Yes, it's almost dead. Can I borrow a charger?",
+  "text": "Yes, it's almost dead. Can I borrow a charger?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|How long have you worked here?",
+  "text": "How long have you worked here?",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "|I've worked here since March.",
+  "text": "I've worked here since March.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|Felix's phone battery is dead. There's a yellow power bank on the charging bench in the solar park, under the solar panels. Can you get it for him?",
+  "text": "Felix's phone battery is dead. There's a yellow power bank on the charging bench in the solar park, under the solar panels. Can you get it for him?",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "|You have the yellow power bank!",
+  "text": "You have the yellow power bank!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_felix|A power bank! You saved me. My phone has been dead since lunch.",
+  "text": "A power bank! You saved me. My phone has been dead since lunch.",
+  "who": "te_felix",
+  "region": "tech"
+ },
+ {
+  "key": "te_felix|I started my internship here in September, and I still work here. How do I say that with 'since'?",
+  "text": "I started my internship here in September, and I still work here. How do I say that with 'since'?",
+  "who": "te_felix",
+  "region": "tech"
+ },
+ {
+  "key": "te_felix|I've worked here since September. Perfect, I'll say that to my manager!",
+  "text": "I've worked here since September. Perfect, I'll say that to my manager!",
+  "who": "te_felix",
+  "region": "tech"
+ },
+ {
+  "key": "|I've worked here since September.",
+  "text": "I've worked here since September.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I've worked here for September.",
+  "text": "I've worked here for September.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I work here since September.",
+  "text": "I work here since September.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_dolores|My grandson gave me this tablet two years ago. I want to tell my friends. How do I say it with 'for'?",
+  "text": "My grandson gave me this tablet two years ago. I want to tell my friends. How do I say it with 'for'?",
+  "who": "te_dolores",
+  "region": "tech"
+ },
+ {
+  "key": "te_dolores|I've had this tablet for two years… and I still can't download apps! Thank you, dear.",
+  "text": "I've had this tablet for two years… and I still can't download apps! Thank you, dear.",
+  "who": "te_dolores",
+  "region": "tech"
+ },
+ {
+  "key": "|I've had this tablet for two years.",
+  "text": "I've had this tablet for two years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I've had this tablet since two years.",
+  "text": "I've had this tablet since two years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I've had this tablet for two months.",
+  "text": "I've had this tablet for two months.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|Thank you! You've only been in Tech Valley for a day, and you're already helping people with technology.",
+  "text": "Thank you! You've only been in Tech Valley for a day, and you're already helping people with technology.",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|Some people in Tech Valley need help with their devices today. Can you help them? Listen carefully.",
+  "text": "Some people in Tech Valley need help with their devices today. Can you help them? Listen carefully.",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "|I have used this laptop for five years.",
+  "text": "I have used this laptop for five years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Adaeze has lived in Tech Valley since 2019.",
+  "text": "Adaeze has lived in Tech Valley since 2019.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|We haven't had any problems since the last update.",
+  "text": "We haven't had any problems since the last update.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|How long have you had that smartwatch? Since my birthday.",
+  "text": "How long have you had that smartwatch? Since my birthday.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I have worked here since 2019.",
+  "text": "I have worked here since 2019.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|She has had her tablet for two years.",
+  "text": "She has had her tablet for two years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|How long have you had this phone?",
+  "text": "How long have you had this phone?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|He has lived in Tech Valley since May.",
+  "text": "He has lived in Tech Valley since May.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Hello! I'm Mina. I look after social media for Tech Valley. Every post you see on that big screen comes from people here.",
+  "text": "Hello! I'm Mina. I look after social media for Tech Valley. Every post you see on that big screen comes from people here.",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Social media is fun, but if you aren't careful, you can have problems. Let's learn the words, and how to talk about what happens if you do something.",
+  "text": "Social media is fun, but if you aren't careful, you can have problems. Let's learn the words, and how to talk about what happens if you do something.",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "|social media post",
+  "text": "social media post",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|profile picture",
+  "text": "profile picture",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|followers",
+  "text": "followers",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|comment",
+  "text": "comment",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|filter",
+  "text": "filter",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|selfie",
+  "text": "selfie",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|influencer",
+  "text": "influencer",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|privacy",
+  "text": "privacy",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|notification",
+  "text": "notification",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|emoji",
+  "text": "emoji",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|livestream",
+  "text": "livestream",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|direct message",
+  "text": "direct message",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|account",
+  "text": "account",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|upload",
+  "text": "upload",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|unfollow",
+  "text": "unfollow",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|go viral",
+  "text": "go viral",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|private",
+  "text": "private",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|public",
+  "text": "public",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|block",
+  "text": "block",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you post a photo, your followers see it.",
+  "text": "If you post a photo, your followers see it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If your account is private, strangers can’t see your posts.",
+  "text": "If your account is private, strangers can’t see your posts.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If I get a hundred followers, I’ll have a party.",
+  "text": "If I get a hundred followers, I’ll have a party.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Don’t share your address online.",
+  "text": "Don’t share your address online.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|What will happen if the video goes viral?",
+  "text": "What will happen if the video goes viral?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If someone is rude, you can block them.",
+  "text": "If someone is rude, you can block them.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|What happens if you make your account private?",
+  "text": "What happens if you make your account private?",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "|Only your followers can see your posts.",
+  "text": "Only your followers can see your posts.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Will you share my post?",
+  "text": "Will you share my post?",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "|Sure. If I like it, I'll share it.",
+  "text": "Sure. If I like it, I'll share it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Did you see my comment?",
+  "text": "Did you see my comment?",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "|Yes, I did. I replied with an emoji.",
+  "text": "Yes, I did. I replied with an emoji.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_jonah|Look! I want to post a photo of my house with my address on it. My account is public. Is that OK?",
+  "text": "Look! I want to post a photo of my house with my address on it. My account is public. Is that OK?",
+  "who": "te_jonah",
+  "region": "tech"
+ },
+ {
+  "key": "te_jonah|Everyone? OK, I won't post it. I'll take another selfie instead!",
+  "text": "Everyone? OK, I won't post it. I'll take another selfie instead!",
+  "who": "te_jonah",
+  "region": "tech"
+ },
+ {
+  "key": "|If you post your address, everyone will know where you live.",
+  "text": "If you post your address, everyone will know where you live.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you will post your address, everyone knows where you live.",
+  "text": "If you will post your address, everyone knows where you live.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you post your address, nobody will see it.",
+  "text": "If you post your address, nobody will see it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Oh! The delivery robot found a phone with a purple case. It left the phone on the small table next to the coffee cart. Can you get it?",
+  "text": "Oh! The delivery robot found a phone with a purple case. It left the phone on the small table next to the coffee cart. Can you get it?",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "|You have the phone with the purple case!",
+  "text": "You have the phone with the purple case!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_zara|My phone! Thank you so much. If I lose my phone, I lose all my photos!",
+  "text": "My phone! Thank you so much. If I lose my phone, I lose all my photos!",
+  "who": "te_zara",
+  "region": "tech"
+ },
+ {
+  "key": "te_zara|Strangers keep leaving comments on my photos. If I make my account private, what will happen?",
+  "text": "Strangers keep leaving comments on my photos. If I make my account private, what will happen?",
+  "who": "te_zara",
+  "region": "tech"
+ },
+ {
+  "key": "te_zara|Only my followers. Great, I'll change my privacy settings right now.",
+  "text": "Only my followers. Great, I'll change my privacy settings right now.",
+  "who": "te_zara",
+  "region": "tech"
+ },
+ {
+  "key": "|If you make it private, only your followers will see your posts.",
+  "text": "If you make it private, only your followers will see your posts.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you make it private, everyone will see your posts.",
+  "text": "If you make it private, everyone will see your posts.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you will make it private, only your followers see your posts.",
+  "text": "If you will make it private, only your followers see your posts.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Fantastic! If you keep helping people like this, you'll have thousands of followers!",
+  "text": "Fantastic! If you keep helping people like this, you'll have thousands of followers!",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Some people here need advice about social media. Read the sign next to the big screen first. Then talk to Jonah. He is taking selfies over there.",
+  "text": "Some people here need advice about social media. Read the sign next to the big screen first. Then talk to Jonah. He is taking selfies over there.",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "|If you post something public, everyone can see it.",
+  "text": "If you post something public, everyone can see it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you forget your password, the app sends you an email.",
+  "text": "If you forget your password, the app sends you an email.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If my video goes viral, I will be famous!",
+  "text": "If my video goes viral, I will be famous!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I won't post the photo if you don't like it.",
+  "text": "I won't post the photo if you don't like it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you press this button, the screen turns off.",
+  "text": "If you press this button, the screen turns off.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If it rains tomorrow, we will stay inside.",
+  "text": "If it rains tomorrow, we will stay inside.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you forget your password, click “Forgot password”.",
+  "text": "If you forget your password, click “Forgot password”.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I'll call you if I have time.",
+  "text": "I'll call you if I have time.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|Hi there, I'm Arjun. I work at the Fix-It Help Desk. When a device stops working, people come to me.",
+  "text": "Hi there, I'm Arjun. I work at the Fix-It Help Desk. When a device stops working, people come to me.",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|First I guess what the problem might be. Then I try a solution. If I were you, I'd learn these words before your laptop breaks!",
+  "text": "First I guess what the problem might be. Then I try a solution. If I were you, I'd learn these words before your laptop breaks!",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "|cracked screen",
+  "text": "cracked screen",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|error message",
+  "text": "error message",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|restart",
+  "text": "restart",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|frozen screen",
+  "text": "frozen screen",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|virus",
+  "text": "virus",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|screwdriver",
+  "text": "screwdriver",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|help desk",
+  "text": "help desk",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|technician",
+  "text": "technician",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|plug",
+  "text": "plug",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|socket",
+  "text": "socket",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|charging port",
+  "text": "charging port",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|loading",
+  "text": "loading",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|problem",
+  "text": "problem",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|solution",
+  "text": "solution",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|fix",
+  "text": "fix",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|crash",
+  "text": "crash",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|switch off",
+  "text": "switch off",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|instructions",
+  "text": "instructions",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|backup",
+  "text": "backup",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|What seems to be the problem?",
+  "text": "What seems to be the problem?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Have you tried restarting it?",
+  "text": "Have you tried restarting it?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|It might be the battery.",
+  "text": "It might be the battery.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|It must be a virus.",
+  "text": "It must be a virus.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If I were you, I would back up my files.",
+  "text": "If I were you, I would back up my files.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If I had a screwdriver, I could fix it.",
+  "text": "If I had a screwdriver, I could fix it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|My laptop won't turn on.",
+  "text": "My laptop won't turn on.",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "|Have you tried charging it?",
+  "text": "Have you tried charging it?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|What would you do if your phone crashed?",
+  "text": "What would you do if your phone crashed?",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "|I would restart it.",
+  "text": "I would restart it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|Why isn't the printer working?",
+  "text": "Why isn't the printer working?",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "|I'm not sure. It might be out of paper.",
+  "text": "I'm not sure. It might be out of paper.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|My laptop won't turn on. The screen is black, and the little charging light is off. What do you think?",
+  "text": "My laptop won't turn on. The screen is black, and the little charging light is off. What do you think?",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|Charging it… of course! But I left my cable at home.",
+  "text": "Charging it… of course! But I left my cable at home.",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "|The battery must be dead. Have you tried charging it?",
+  "text": "The battery must be dead. Have you tried charging it?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The battery must is dead. Have you tried charging it?",
+  "text": "The battery must is dead. Have you tried charging it?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The battery must be full. You don't need to charge it.",
+  "text": "The battery must be full. You don't need to charge it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|Omid needs a cable? No problem. There's a white cable in the basket next to the printer, at the end of my help desk.",
+  "text": "Omid needs a cable? No problem. There's a white cable in the basket next to the printer, at the end of my help desk.",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "|You have the white cable!",
+  "text": "You have the white cable!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|Let me try… yes! The light is on. It's charging!",
+  "text": "Let me try… yes! The light is on. It's charging!",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|Thanks! That was scary. What would you do if your laptop crashed just before a deadline?",
+  "text": "Thanks! That was scary. What would you do if your laptop crashed just before a deadline?",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|A backup! Good idea. I'll make one today.",
+  "text": "A backup! Good idea. I'll make one today.",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "|If my laptop crashed, I would restart it and open my backup.",
+  "text": "If my laptop crashed, I would restart it and open my backup.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If my laptop crashed, I will restart it and open my backup.",
+  "text": "If my laptop crashed, I will restart it and open my backup.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If my laptop would crash, I restarted it.",
+  "text": "If my laptop would crash, I restarted it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|Brilliant! If you lived in Tech Valley, I would give you a job at the help desk.",
+  "text": "Brilliant! If you lived in Tech Valley, I would give you a job at the help desk.",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|The help desk is very busy today. Omid has a problem with his laptop in the co-working space. Could you go and talk to him?",
+  "text": "The help desk is very busy today. Omid has a problem with his laptop in the co-working space. Could you go and talk to him?",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "|If my phone crashed, I would restart it.",
+  "text": "If my phone crashed, I would restart it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If I were you, I wouldn't open that email.",
+  "text": "If I were you, I wouldn't open that email.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The light is off, so the cable must be broken.",
+  "text": "The light is off, so the cable must be broken.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|It isn't printing. It might be out of paper.",
+  "text": "It isn't printing. It might be out of paper.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If I were you, I would restart it.",
+  "text": "If I were you, I would restart it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If I had a screwdriver, I would fix it.",
+  "text": "If I had a screwdriver, I would fix it.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The screen is black and the light is off. The battery must be dead.",
+  "text": "The screen is black and the light is off. The battery must be dead.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I'm not sure. It might be a virus.",
+  "text": "I'm not sure. It might be a virus.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Good afternoon. I'm Ingrid, the HR manager. I interview people who want to work in Tech Valley.",
+  "text": "Good afternoon. I'm Ingrid, the HR manager. I interview people who want to work in Tech Valley.",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|In an interview, you have to talk about your skills and ask polite questions. Could you tell me if you're ready? Good, let's begin.",
+  "text": "In an interview, you have to talk about your skills and ask polite questions. Could you tell me if you're ready? Good, let's begin.",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|job interview",
+  "text": "job interview",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|CV",
+  "text": "CV",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|interviewer",
+  "text": "interviewer",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|candidate",
+  "text": "candidate",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|handshake",
+  "text": "handshake",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|teamwork",
+  "text": "teamwork",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|certificate",
+  "text": "certificate",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|due date",
+  "text": "due date",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|salary",
+  "text": "salary",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|trainee",
+  "text": "trainee",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|coworkers",
+  "text": "coworkers",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|job advert",
+  "text": "job advert",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|experience",
+  "text": "experience",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|skill",
+  "text": "skill",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|strength",
+  "text": "strength",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|weakness",
+  "text": "weakness",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|team",
+  "text": "team",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|apply for",
+  "text": "apply for",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|flexible hours",
+  "text": "flexible hours",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|part-time",
+  "text": "part-time",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|reliable",
+  "text": "reliable",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me about your experience?",
+  "text": "Could you tell me about your experience?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Do you know when the job starts?",
+  "text": "Do you know when the job starts?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I'd like to apply for the job.",
+  "text": "I'd like to apply for the job.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|My biggest strength is teamwork.",
+  "text": "My biggest strength is teamwork.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me what the salary is?",
+  "text": "Could you tell me what the salary is?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I've worked in a team for three years.",
+  "text": "I've worked in a team for three years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Could you tell me about your experience?",
+  "text": "Could you tell me about your experience?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|I've worked as an app tester for two years.",
+  "text": "I've worked as an app tester for two years.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|What is your biggest weakness?",
+  "text": "What is your biggest weakness?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|Sometimes I work too slowly, but I'm getting better.",
+  "text": "Sometimes I work too slowly, but I'm getting better.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Do you know when you can start?",
+  "text": "Do you know when you can start?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|I can start next month.",
+  "text": "I can start next month.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Oh dear, I can't find Linh's CV. I think I left it on the orange sofa in the waiting area, outside the interview room. Could you bring it to me?",
+  "text": "Oh dear, I can't find Linh's CV. I think I left it on the orange sofa in the waiting area, outside the interview room. Could you bring it to me?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|You have Linh's CV!",
+  "text": "You have Linh's CV!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_linh|Hi! I'm Linh. My interview is next and I'm so nervous. I want to ask about the working hours. Which question is polite and correct?",
+  "text": "Hi! I'm Linh. My interview is next and I'm so nervous. I want to ask about the working hours. Which question is polite and correct?",
+  "who": "te_linh",
+  "region": "tech"
+ },
+ {
+  "key": "te_linh|“Could you tell me what the working hours are?” Thank you! I feel better now.",
+  "text": "“Could you tell me what the working hours are?” Thank you! I feel better now.",
+  "who": "te_linh",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me what the working hours are?",
+  "text": "Could you tell me what the working hours are?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me what are the working hours?",
+  "text": "Could you tell me what are the working hours?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me when does the work start?",
+  "text": "Could you tell me when does the work start?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Linh’s CV! Thank you. Now, before her interview, let me interview you.",
+  "text": "Linh’s CV! Thank you. Now, before her interview, let me interview you.",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Could you tell me what your biggest strength is?",
+  "text": "Could you tell me what your biggest strength is?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Teamwork. Very good, we work in small teams here.",
+  "text": "Teamwork. Very good, we work in small teams here.",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|My biggest strength is teamwork. I work well with other people.",
+  "text": "My biggest strength is teamwork. I work well with other people.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me what is your biggest strength?",
+  "text": "Could you tell me what is your biggest strength?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|My biggest strength is that I'm often late.",
+  "text": "My biggest strength is that I'm often late.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|You read our job advert outside. Could you tell me how many hours a week the job is?",
+  "text": "You read our job advert outside. Could you tell me how many hours a week the job is?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Correct. You read carefully. That is an important skill!",
+  "text": "Correct. You read carefully. That is an important skill!",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|It's part-time, twenty hours a week.",
+  "text": "It's part-time, twenty hours a week.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|It's full-time, forty hours a week.",
+  "text": "It's full-time, forty hours a week.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|It's part-time, twelve hours a week.",
+  "text": "It's part-time, twelve hours a week.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Excellent interview. Could you tell me when you can start? Just joking… but you would be a great colleague!",
+  "text": "Excellent interview. Could you tell me when you can start? Just joking… but you would be a great colleague!",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Today you can be my assistant. After that, you can try an interview yourself!",
+  "text": "Today you can be my assistant. After that, you can try an interview yourself!",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me where the interview room is?",
+  "text": "Could you tell me where the interview room is?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Do you know what time the interview begins?",
+  "text": "Do you know what time the interview begins?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me if the job is part-time?",
+  "text": "Could you tell me if the job is part-time?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Can I ask how many people are in the team?",
+  "text": "Can I ask how many people are in the team?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me if the job is full-time?",
+  "text": "Could you tell me if the job is full-time?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Can you tell me what time the interview begins?",
+  "text": "Can you tell me what time the interview begins?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|TECH VALLEY · Welcome to the campus!",
+  "text": "TECH VALLEY · Welcome to the campus!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Pinecone Apps · Making apps since 2016",
+  "text": "Pinecone Apps · Making apps since 2016",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|THINK BEFORE YOU POST · Public posts: everyone can see them. · Private accounts: only followers can see posts.",
+  "text": "THINK BEFORE YOU POST · Public posts: everyone can see them. · Private accounts: only followers can see posts.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|FIX-IT HELP DESK · Before you ask us: 1. Charge it. 2. Restart it. 3. Check the cable.",
+  "text": "FIX-IT HELP DESK · Before you ask us: 1. Charge it. 2. Restart it. 3. Check the cable.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|JOB ADVERT · Junior app tester · Part-time: 20 hours a week · Start: 1 June",
+  "text": "JOB ADVERT · Junior app tester · Part-time: 20 hours a week · Start: 1 June",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|CO-WORKING SPACE · Free Wi-Fi · Please keep quiet",
+  "text": "CO-WORKING SPACE · Free Wi-Fi · Please keep quiet",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|SOLAR PARK · This campus has used solar power since 2018.",
+  "text": "SOLAR PARK · This campus has used solar power since 2018.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|delivery robot",
+  "text": "delivery robot",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|drone",
+  "text": "drone",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|electric scooters",
+  "text": "electric scooters",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|screens",
+  "text": "screens",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|video wall",
+  "text": "video wall",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|wind turbines",
+  "text": "wind turbines",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|Welcome. I'm Dr. Mateo. I started Tech Valley thirty years ago, and I've met learners from all over the world since then.",
+  "text": "Welcome. I'm Dr. Mateo. I started Tech Valley thirty years ago, and I've met learners from all over the world since then.",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|This is the last test in Maple Bay. If you pass it, you will finish your whole journey. Are you ready?",
+  "text": "This is the last test in Maple Bay. If you pass it, you will finish your whole journey. Are you ready?",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "te_adaeze|I've worked at Pinecone Apps since 2019. Before that, I was a student.",
+  "text": "I've worked at Pinecone Apps since 2019. Before that, I was a student.",
+  "who": "te_adaeze",
+  "region": "tech"
+ },
+ {
+  "key": "te_zara|If I make my account private, who can see my posts?",
+  "text": "If I make my account private, who can see my posts?",
+  "who": "te_zara",
+  "region": "tech"
+ },
+ {
+  "key": "te_mina|Only your followers. Strangers can’t.",
+  "text": "Only your followers. Strangers can’t.",
+  "who": "te_mina",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|My laptop won't turn on, and the charging light is off.",
+  "text": "My laptop won't turn on, and the charging light is off.",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "te_arjun|The battery must be dead. Have you tried charging it?",
+  "text": "The battery must be dead. Have you tried charging it?",
+  "who": "te_arjun",
+  "region": "tech"
+ },
+ {
+  "key": "te_ingrid|Could you tell me how long you have worked as a tester?",
+  "text": "Could you tell me how long you have worked as a tester?",
+  "who": "te_ingrid",
+  "region": "tech"
+ },
+ {
+  "key": "te_linh|I've worked as a tester for three years.",
+  "text": "I've worked as a tester for three years.",
+  "who": "te_linh",
+  "region": "tech"
+ },
+ {
+  "key": "|FIX-IT HELP DESK. Before you ask us:. 1. Charge it.. 2. Restart it.. 3. Check the cable.",
+  "text": "FIX-IT HELP DESK. Before you ask us:. 1. Charge it.. 2. Restart it.. 3. Check the cable.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|JOB ADVERT. Junior app tester. Part-time: 20 hours a week. Start: 1 June",
+  "text": "JOB ADVERT. Junior app tester. Part-time: 20 hours a week. Start: 1 June",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Since two years ago I work.",
+  "text": "Since two years ago I work.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Yes, I could tell.",
+  "text": "Yes, I could tell.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|My experience is on Monday.",
+  "text": "My experience is on Monday.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Could you tell me where the help desk is?",
+  "text": "Could you tell me where the help desk is?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|What is the problem with this phone?",
+  "text": "What is the problem with this phone?",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "|It has a cracked screen.",
+  "text": "It has a cracked screen.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|Congratulations! You passed, and you have finished all fifteen regions of Maple Bay! You can now use English at work, online and in everyday life. We're all proud of you!",
+  "text": "Congratulations! You passed, and you have finished all fifteen regions of Maple Bay! You can now use English at work, online and in everyday life. We're all proud of you!",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|Good try! If you practise a little more, I'm sure you'll pass next time. Come back when you're ready.",
+  "text": "Good try! If you practise a little more, I'm sure you'll pass next time. Come back when you're ready.",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|Tell me about the technology in your life. How long have you had your phone? What would you do if the internet stopped working for a week? And what job would you like to apply for?",
+  "text": "Tell me about the technology in your life. How long have you had your phone? What would you do if the internet stopped working for a week? And what job would you like to apply for?",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "te_linh|I've wanted to build robots since I was ten. Now I'm applying for my dream job!",
+  "text": "I've wanted to build robots since I was ten. Now I'm applying for my dream job!",
+  "who": "te_linh",
+  "region": "tech"
+ },
+ {
+  "key": "te_felix|I've been an intern here for three months. I make the coffee and test the apps!",
+  "text": "I've been an intern here for three months. I make the coffee and test the apps!",
+  "who": "te_felix",
+  "region": "tech"
+ },
+ {
+  "key": "te_dolores|If my grandson calls, I can see his face on this tablet. Isn’t that wonderful?",
+  "text": "If my grandson calls, I can see his face on this tablet. Isn’t that wonderful?",
+  "who": "te_dolores",
+  "region": "tech"
+ },
+ {
+  "key": "te_jonah|If I get one more follower, I'll have a thousand!",
+  "text": "If I get one more follower, I'll have a thousand!",
+  "who": "te_jonah",
+  "region": "tech"
+ },
+ {
+  "key": "te_zara|I ride my electric scooter to work every day. If it rains, I take the bus.",
+  "text": "I ride my electric scooter to work every day. If it rains, I take the bus.",
+  "who": "te_zara",
+  "region": "tech"
+ },
+ {
+  "key": "te_omid|I've backed up all my files. If my laptop crashed now, I wouldn't worry.",
+  "text": "I've backed up all my files. If my laptop crashed now, I wouldn't worry.",
+  "who": "te_omid",
+  "region": "tech"
+ },
+ {
+  "key": "te_desmond|The delivery robot brings my milk every morning. It has never been late!",
+  "text": "The delivery robot brings my milk every morning. It has never been late!",
+  "who": "te_desmond",
+  "region": "tech"
+ },
+ {
+  "key": "te_kofi|If the solar panels are dirty, they make less electricity. So I clean them every week.",
+  "text": "If the solar panels are dirty, they make less electricity. So I clean them every week.",
+  "who": "te_kofi",
+  "region": "tech"
+ },
+ {
+  "key": "te_yuki|I've flown drones since 2020. This one takes photos of the whole valley.",
+  "text": "I've flown drones since 2020. This one takes photos of the whole valley.",
+  "who": "te_yuki",
+  "region": "tech"
+ },
+ {
+  "key": "te_mateo|Please learn the four topics in Tech Valley first. Then come back to the Valley Hub for your last test.",
+  "text": "Please learn the four topics in Tech Valley first. Then come back to the Valley Hub for your last test.",
+  "who": "te_mateo",
+  "region": "tech"
+ },
+ {
+  "key": "|Welcome to Tech Valley!",
+  "text": "Welcome to Tech Valley!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|lost phone",
+  "text": "lost phone",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|campus",
+  "text": "campus",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|co-working space",
+  "text": "co-working space",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|solar park",
+  "text": "solar park",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|interview room",
+  "text": "interview room",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the Valley Hub.",
+  "text": "The bus leaves after you pass the test at the Valley Hub.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|car",
+  "text": "car",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The blue car is fast.",
+  "text": "The blue car is fast.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|charging station",
+  "text": "charging station",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The car is at the charging station.",
+  "text": "The car is at the charging station.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|satellite dish",
+  "text": "satellite dish",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|There is a satellite dish on the roof.",
+  "text": "There is a satellite dish on the roof.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|bench",
+  "text": "bench",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Let's sit on the bench.",
+  "text": "Let's sit on the bench.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|data centre",
+  "text": "data centre",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|All our photos are stored in a data centre.",
+  "text": "All our photos are stored in a data centre.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Our post is on the video wall!",
+  "text": "Our post is on the video wall!",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|phone mast",
+  "text": "phone mast",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The phone mast gives us a good signal.",
+  "text": "The phone mast gives us a good signal.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|greenhouse",
+  "text": "greenhouse",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|They grow tomatoes in the greenhouse all year.",
+  "text": "They grow tomatoes in the greenhouse all year.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|trash can",
+  "text": "trash can",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Put it in the trash can, please.",
+  "text": "Put it in the trash can, please.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The delivery robot has brought my lunch.",
+  "text": "The delivery robot has brought my lunch.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|If you fly a drone here, be careful.",
+  "text": "If you fly a drone here, be careful.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|electric scooter",
+  "text": "electric scooter",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|I ride an electric scooter to work.",
+  "text": "I ride an electric scooter to work.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|electric bike",
+  "text": "electric bike",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|My electric bike has a battery, so hills are easy.",
+  "text": "My electric bike has a battery, so hills are easy.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|plant",
+  "text": "plant",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Water the plant, please.",
+  "text": "Water the plant, please.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|rooftop garden",
+  "text": "rooftop garden",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|Let’s have lunch in the rooftop garden.",
+  "text": "Let’s have lunch in the rooftop garden.",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|wind turbine",
+  "text": "wind turbine",
+  "who": "",
+  "region": "tech"
+ },
+ {
+  "key": "|The wind turbines turn all day.",
+  "text": "The wind turbines turn all day.",
+  "who": "",
+  "region": "tech"
  }
 ]

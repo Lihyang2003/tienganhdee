@@ -1,0 +1,24 @@
+{ "id": "tech", "build": "buildTech", "topics": ["te_tech", "te_social", "te_fix", "te_job"],
+  "sheets": { "tech_por": [3, 2, 384], "tech_1": [4, 3, 320], "tech_2": [4, 3, 320], "tech_3": [4, 3, 320], "tech_4": [4, 3, 320], "tech_road": [4, 3, 320] },
+  "voices": {
+    "te_adaeze": ["en-NG-EzinneNeural", 2, 4], "te_mina": ["en-US-JennyNeural", 4, 6], "te_arjun": ["en-IN-PrabhatNeural", 0, 4],
+    "te_ingrid": ["en-GB-SoniaNeural", -6, -4], "te_mateo": ["en-US-GuyNeural", -10, -8], "te_linh": ["en-SG-LunaNeural", 0, 6],
+    "te_felix": ["en-CA-LiamNeural", 6, 6], "te_dolores": ["en-GB-HollieNeural", -14, -10], "te_jonah": ["en-NZ-MitchellNeural", 8, 14],
+    "te_zara": ["en-KE-AsiliaNeural", 2, 2], "te_omid": ["en-US-BrianNeural", -4, -6], "te_desmond": ["en-NG-AbeoNeural", -2, -2],
+    "te_kofi": ["en-TZ-ElimuNeural", -6, -8], "te_yuki": ["en-HK-YanNeural", 2, 4] },
+  "road": [
+    "  te_ebike: R('electric bike', 'xe đạp điện', 'tech_road:0', 'My electric bike has a battery, so hills are easy.', 'Xe đạp điện của tôi có pin, nên lên dốc dễ lắm.'),",
+    "  te_robot: R('delivery robot', 'rô-bốt giao hàng', 'tech_road:1', 'The delivery robot has brought my lunch.', 'Rô-bốt giao hàng đã mang bữa trưa tới cho tôi.'),",
+    "  te_drone: R('drone', 'máy bay không người lái (drone)', 'tech_road:2', 'If you fly a drone here, be careful.', 'Nếu bạn bay drone ở đây, hãy cẩn thận.'),",
+    "  te_scooter: R('electric scooter', 'xe trượt điện', 'tech_road:3', 'I ride an electric scooter to work.', 'Tôi đi xe trượt điện tới chỗ làm.'),",
+    "  te_evcharger: R('charging station', 'trạm sạc xe điện', 'tech_road:4', 'The car is at the charging station.', 'Chiếc ô tô đang ở trạm sạc.'),",
+    "  te_dish: R('satellite dish', 'chảo vệ tinh', 'tech_road:5', 'There is a satellite dish on the roof.', 'Có một cái chảo vệ tinh trên mái nhà.'),",
+    "  te_turbine: R('wind turbine', 'tua-bin gió', 'tech_road:6', 'The wind turbines turn all day.', 'Những tua-bin gió quay cả ngày.'),",
+    "  te_greenhouse: R('greenhouse', 'nhà kính (trồng cây)', 'tech_road:7', 'They grow tomatoes in the greenhouse all year.', 'Họ trồng cà chua trong nhà kính quanh năm.'),",
+    "  te_videowall: R('video wall', 'màn hình lớn ngoài trời', 'tech_road:8', 'Our post is on the video wall!', 'Bài đăng của chúng ta đang ở trên màn hình lớn!'),",
+    "  te_datacentre: R('data centre', 'trung tâm dữ liệu', 'tech_road:9', 'All our photos are stored in a data centre.', 'Tất cả ảnh của chúng ta được lưu ở một trung tâm dữ liệu.'),",
+    "  te_mast: R('phone mast', 'cột ăng-ten điện thoại', 'tech_road:10', 'The phone mast gives us a good signal.', 'Cột ăng-ten giúp điện thoại có sóng tốt.'),",
+    "  te_roofgarden: R('rooftop garden', 'vườn trên sân thượng', 'tech_road:11', 'Let’s have lunch in the rooftop garden.', 'Mình ăn trưa ở vườn trên sân thượng nhé.'),"
+  ],
+  "looks": [["arrival", -26, -14, 0.4, 0.05], ["valley hub", 0, 2, 0, 0.12], ["pinecone apps", -20, -4, 1.3, 0.05], ["solar park", -18, 4, 2.3, 0], ["co-working", 0, 7, 3.14, 0], ["fix-it desk", 25, -6, 0, 0.05], ["coffee cart", 8, 4, -0.9, 0], ["interview room", 12, 10, -1.57, 0], ["valley view", 10, 23, 3.14, 0.12], ["spawn", -30, -23.4, 3.14, 0]],
+  "newWords": 78 }

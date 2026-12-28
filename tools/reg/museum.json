@@ -1,0 +1,195 @@
+{
+ "id": "museum",
+ "build": "buildMuseum",
+ "topics": [
+  "mu_history",
+  "mu_art",
+  "mu_storm",
+  "mu_tour"
+ ],
+ "sheets": {
+  "museum_por": [
+   3,
+   2,
+   384
+  ],
+  "museum_1": [
+   4,
+   3,
+   320
+  ],
+  "museum_2": [
+   4,
+   3,
+   320
+  ],
+  "museum_3": [
+   4,
+   3,
+   320
+  ],
+  "museum_4": [
+   4,
+   3,
+   320
+  ],
+  "museum_road": [
+   4,
+   3,
+   320
+  ]
+ },
+ "voices": {
+  "mu_agnes": [
+   "en-GB-SoniaNeural",
+   -10,
+   -10
+  ],
+  "mu_rafael": [
+   "en-US-AndrewNeural",
+   2,
+   0
+  ],
+  "mu_kofi": [
+   "en-NG-AbeoNeural",
+   -14,
+   -16
+  ],
+  "mu_lani": [
+   "en-PH-RosaNeural",
+   4,
+   2
+  ],
+  "mu_lund": [
+   "en-GB-ThomasNeural",
+   -6,
+   -12
+  ],
+  "mu_hana": [
+   "en-SG-LunaNeural",
+   -2,
+   0
+  ],
+  "mu_ollie": [
+   "en-GB-RyanNeural",
+   -4,
+   -6
+  ],
+  "mu_theo": [
+   "en-US-ChristopherNeural",
+   4,
+   4
+  ],
+  "mu_rosa": [
+   "en-AU-NatashaNeural",
+   -10,
+   -10
+  ],
+  "mu_dara": [
+   "en-HK-YanNeural",
+   0,
+   2
+  ],
+  "mu_pierre": [
+   "en-CA-LiamNeural",
+   -4,
+   -6
+  ],
+  "mu_finch": [
+   "en-KE-ChilembaNeural",
+   -2,
+   -8
+  ],
+  "mu_maya": [
+   "en-ZA-LeahNeural",
+   0,
+   0
+  ]
+ },
+ "road": [
+  "  mu_headland: R('headland', 'mũi đất nhô ra biển', 'museum_road:0', 'The old lighthouse stands on a headland.', 'Ngọn hải đăng cũ đứng trên một mũi đất nhô ra biển.'),",
+  "  mu_railing: R('railing', 'lan can', 'museum_road:1', 'Hold the railing on the cliff path.', 'Hãy vịn lan can trên đường vách đá.'),",
+  "  mu_telescope: R('telescope', 'kính viễn vọng, ống nhòm ngắm cảnh', 'museum_road:2', 'Look through the telescope and you will see Seal Rock.', 'Nhìn qua ống nhòm là bạn sẽ thấy bãi đá Seal Rock.'),",
+  "  mu_arch: R('arch', 'mái vòm, cổng vòm', 'museum_road:3', 'The museum has big stone arches.', 'Bảo tàng có những mái vòm đá lớn.'),",
+  "  mu_pillar: R('pillar', 'cây cột', 'museum_road:4', 'The roof stands on thick stone pillars.', 'Mái nhà đứng trên những cây cột đá dày.'),",
+  "  mu_cannon: R('cannon', 'khẩu thần công', 'museum_road:5', 'The old cannon was never fired.', 'Khẩu thần công cũ chưa bao giờ được bắn.'),",
+  "  mu_stonewall: R('stone wall', 'bức tường đá', 'museum_road:6', 'The stone wall was built by the first settlers.', 'Bức tường đá do những người định cư đầu tiên xây.'),",
+  "  mu_buoy: R('buoy', 'cái phao (nổi trên biển)', 'museum_road:7', 'A red buoy is floating near the rocks.', 'Một cái phao đỏ đang nổi gần bãi đá.'),",
+  "  mu_hedge: R('hedge', 'hàng rào cây xanh', 'museum_road:8', 'The gardener cuts the hedge every month.', 'Người làm vườn cắt hàng rào cây mỗi tháng.'),",
+  "  mu_banner: R('banner', 'băng rôn, cờ vải treo dọc', 'museum_road:9', 'A blue banner is hanging on the museum.', 'Một băng rôn xanh đang treo trên bảo tàng.'),",
+  "  mu_cottage: R('cottage', 'căn nhà nhỏ ở vùng quê', 'museum_road:11', 'The lighthouse keeper lived in this cottage.', 'Người gác hải đăng từng sống trong căn nhà nhỏ này.'),"
+ ],
+ "looks": [
+  [
+   "plaza",
+   -6,
+   -20.5,
+   3.1416,
+   0.12
+  ],
+  [
+   "entrance",
+   -6,
+   -10.5,
+   3.1416,
+   0
+  ],
+  [
+   "history hall",
+   -14,
+   -3,
+   1.5708,
+   0
+  ],
+  [
+   "timeline",
+   -22,
+   -5,
+   0,
+   0
+  ],
+  [
+   "storm and rescue",
+   -4,
+   1.5,
+   3.1416,
+   0
+  ],
+  [
+   "gift shop",
+   -4,
+   -5,
+   0.98,
+   0
+  ],
+  [
+   "art gallery",
+   6,
+   0,
+   -1.5708,
+   0
+  ],
+  [
+   "cliff path",
+   -20,
+   16,
+   -2.356,
+   0
+  ],
+  [
+   "sea view",
+   0,
+   18.5,
+   3.1416,
+   -0.25
+  ],
+  [
+   "old lighthouse",
+   24,
+   8,
+   -1.14,
+   0.35
+  ]
+ ],
+ "newWords": 71
+}

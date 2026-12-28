@@ -101,6 +101,38 @@ VOICES = {
     'ca_rosa': ('en-US-AriaNeural', 2, -2), 'ca_dev': ('en-IN-PrabhatNeural', 2, -4),
     'ca_lily': ('en-GB-SoniaNeural', 2, 6), 'ca_jun': ('en-HK-SamNeural', 0, 2),
     'ca_nico': ('en-AU-WilliamMultilingualNeural', 2, -4), 'ca_ivy': ('en-GB-MaisieNeural', 0, 0),
+    # Vùng 12 · Bayview University
+    'un_okafor': ('en-NG-AbeoNeural', -8, -10), 'un_lena': ('en-GB-SoniaNeural', 6, 6),
+    'un_ravi': ('en-IN-PrabhatNeural', 2, 2), 'un_chen': ('en-HK-YanNeural', 0, 0),
+    'un_harper': ('en-GB-LibbyNeural', -10, -8), 'un_milo': ('en-US-BrianNeural', 4, 2),
+    'un_sara': ('en-CA-ClaraNeural', 4, 6), 'un_jake': ('en-AU-WilliamMultilingualNeural', 2, -2),
+    'un_amara': ('en-KE-AsiliaNeural', 2, 4), 'un_hiro': ('en-SG-WayneNeural', 0, -2),
+    'un_nadia': ('en-ZA-LeahNeural', -2, 4), 'un_pilar': ('en-US-AriaNeural', -2, -2),
+    'un_abbott': ('en-GB-ThomasNeural', -10, -16), 'un_theo': ('en-NZ-MitchellNeural', 2, 4),
+    # Vùng 13 · Radio Maple
+    'ra_dana': ('en-NG-EzinneNeural', 0, 2), 'ra_milo': ('en-PH-JamesNeural', 4, -6),
+    'ra_gemma': ('en-GB-SoniaNeural', 8, 6), 'ra_priya': ('en-IN-NeerjaNeural', 4, 6),
+    'ra_kwame': ('en-NG-AbeoNeural', -4, -16), 'ra_ernie': ('en-GB-RyanNeural', -12, -16),
+    'ra_lena': ('en-AU-NatashaNeural', 6, 0), 'ra_ollie': ('en-NZ-MitchellNeural', 4, -2),
+    'ra_tess': ('en-CA-ClaraNeural', 4, 4), 'ra_bea': ('en-ZA-LeahNeural', 0, -2),
+    'ra_hugo': ('en-US-GuyNeural', -2, -6), 'ra_june': ('en-SG-LunaNeural', -2, 0),
+    'ra_sid': ('en-US-RogerNeural', 0, -10), 'ra_kai': ('en-HK-SamNeural', 6, 10),
+    # Vùng 14 · Lighthouse Museum
+    'mu_agnes': ('en-GB-SoniaNeural', -10, -10), 'mu_rafael': ('en-US-AndrewNeural', 2, 0),
+    'mu_kofi': ('en-NG-AbeoNeural', -14, -16), 'mu_lani': ('en-PH-RosaNeural', 4, 2),
+    'mu_lund': ('en-GB-ThomasNeural', -6, -12), 'mu_hana': ('en-SG-LunaNeural', -2, 0),
+    'mu_ollie': ('en-GB-RyanNeural', -4, -6), 'mu_theo': ('en-US-ChristopherNeural', 4, 4),
+    'mu_rosa': ('en-AU-NatashaNeural', -10, -10), 'mu_dara': ('en-HK-YanNeural', 0, 2),
+    'mu_pierre': ('en-CA-LiamNeural', -4, -6), 'mu_finch': ('en-KE-ChilembaNeural', -2, -8),
+    'mu_maya': ('en-ZA-LeahNeural', 0, 0),
+    # Vùng 15 · Tech Valley
+    'te_adaeze': ('en-NG-EzinneNeural', 2, 4), 'te_mina': ('en-US-JennyNeural', 4, 6),
+    'te_arjun': ('en-IN-PrabhatNeural', 0, 4), 'te_ingrid': ('en-GB-SoniaNeural', -6, -4),
+    'te_mateo': ('en-US-GuyNeural', -10, -8), 'te_linh': ('en-SG-LunaNeural', 0, 6),
+    'te_felix': ('en-CA-LiamNeural', 6, 6), 'te_dolores': ('en-GB-HollieNeural', -14, -10),
+    'te_jonah': ('en-NZ-MitchellNeural', 8, 14), 'te_zara': ('en-KE-AsiliaNeural', 2, 2),
+    'te_omid': ('en-US-BrianNeural', -4, -6), 'te_desmond': ('en-NG-AbeoNeural', -2, -2),
+    'te_kofi': ('en-TZ-ElimuNeural', -6, -8), 'te_yuki': ('en-HK-YanNeural', 2, 4),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 
