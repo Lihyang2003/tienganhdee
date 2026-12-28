@@ -68,7 +68,7 @@ export const REGIONS = [
     T('Viết email ngắn', 'Dear…, attached, best regards, reply', 'Hiện tại hoàn thành cơ bản: I have sent…'),
     T('Lịch họp', 'schedule, agenda, postpone, available', 'will và be going to'),
   ] },
-  { n: 11, id: 'camp', lv: 'A2', en: 'Pine Mountain Camp', vi: 'Trại núi Thông', color: '#4f7d3a', plan: [
+  { n: 11, id: 'camp', lv: 'A2', built: true, en: 'Pine Mountain Camp', vi: 'Trại núi Thông', color: '#4f7d3a', plan: [
     T('Thiên nhiên', 'mountain, lake, forest, river, view', 'So sánh hơn và so sánh nhất'),
     T('Cắm trại', 'tent, sleeping bag, torch, firewood', 'much / many / a lot of'),
     T('Kế hoạch tương lai', 'plan, hope, maybe, next year', 'will, might, be going to'),

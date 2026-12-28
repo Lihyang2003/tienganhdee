@@ -123,4 +123,17 @@ export const ROAD = {
   of_shredder: R('paper shredder', 'máy huỷ giấy', 'office_road:8', 'Put old papers in the paper shredder.', 'Bỏ giấy cũ vào máy huỷ giấy.'),
   of_windowcleaner: R('window cleaner', 'người lau kính', 'office_road:10', 'The window cleaner is very high up!', 'Người lau kính ở trên cao quá!'),
   of_camera: R('security camera', 'camera an ninh', 'office_road:11', 'There is a security camera over the door.', 'Có một camera an ninh phía trên cửa.'),
+  // Vùng 11 · Pine Mountain Camp
+  ca_pinecone: R('pine cone', 'quả thông', 'camp_road:0', 'There are pine cones under the tree.', 'Dưới gốc cây có những quả thông.'),
+  ca_stump: R('tree stump', 'gốc cây', 'camp_road:1', 'You can sit on the tree stump.', 'Bạn có thể ngồi lên gốc cây.'),
+  ca_cabin: R('log cabin', 'nhà gỗ', 'camp_road:2', 'The ranger station is a log cabin.', 'Trạm kiểm lâm là một ngôi nhà gỗ.'),
+  ca_picnictable: R('picnic table', 'bàn ăn ngoài trời', 'camp_road:3', "Let's eat at the picnic table.", 'Mình ăn ở bàn ngoài trời nhé.'),
+  ca_pump: R('water pump', 'cái bơm nước', 'camp_road:4', 'Get some water from the water pump.', 'Lấy ít nước ở cái bơm nước nhé.'),
+  ca_caravan: R('caravan', 'nhà xe kéo', 'camp_road:5', 'They sleep in a caravan.', 'Họ ngủ trong một chiếc nhà xe kéo.'),
+  ca_jetty: R('jetty', 'cầu tàu nhỏ', 'camp_road:6', 'The canoes are next to the jetty.', 'Những chiếc xuồng ở cạnh cầu tàu.'),
+  ca_firepit: R('fire pit', 'bếp lửa trại', 'camp_road:7', 'Make a fire only in the fire pit.', 'Chỉ đốt lửa trong bếp lửa trại.'),
+  ca_logbench: R('log bench', 'ghế khúc gỗ', 'camp_road:8', 'We sit on log benches around the fire.', 'Chúng tôi ngồi trên ghế khúc gỗ quanh đống lửa.'),
+  ca_clothesline: R('clothesline', 'dây phơi quần áo', 'camp_road:9', 'My T-shirt is on the clothesline.', 'Áo phông của tôi ở trên dây phơi.'),
+  ca_binoculars: R('binoculars', 'ống nhòm', 'camp_road:10', 'Look at the mountains through the binoculars.', 'Ngắm núi qua ống nhòm.'),
+  ca_reeds: R('reeds', 'cây sậy', 'camp_road:11', 'The ducks hide in the reeds.', 'Lũ vịt trốn trong đám sậy.'),
 };

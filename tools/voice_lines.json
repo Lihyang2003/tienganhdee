@@ -16156,5 +16156,1793 @@
   "text": "Open the window, please.",
   "who": "",
   "region": "office"
+ },
+ {
+  "key": "ca_hazel|Hi! I'm Hazel, the nature guide at Pine Mountain Camp. This is the lookout point. You can see everything from here!",
+  "text": "Hi! I'm Hazel, the nature guide at Pine Mountain Camp. This is the lookout point. You can see everything from here!",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Look at the lake, the forest and the mountains! Let's learn some nature words, and how to compare things.",
+  "text": "Look at the lake, the forest and the mountains! Let's learn some nature words, and how to compare things.",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|lake",
+  "text": "lake",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|waterfall",
+  "text": "waterfall",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|forest",
+  "text": "forest",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|valley",
+  "text": "valley",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|cliff",
+  "text": "cliff",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|peak",
+  "text": "peak",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|cave",
+  "text": "cave",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|meadow",
+  "text": "meadow",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|stream",
+  "text": "stream",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|wildflowers",
+  "text": "wildflowers",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|deer",
+  "text": "deer",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|owl",
+  "text": "owl",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|high",
+  "text": "high",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|deep",
+  "text": "deep",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|steep",
+  "text": "steep",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|wild",
+  "text": "wild",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|fresh air",
+  "text": "fresh air",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|nature",
+  "text": "nature",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Eagle Peak is higher than Snow Cap.",
+  "text": "Eagle Peak is higher than Snow Cap.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Which is the highest mountain?",
+  "text": "Which is the highest mountain?",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Blue Lake is deeper than the river.",
+  "text": "Blue Lake is deeper than the river.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The air here is fresher than in the city.",
+  "text": "The air here is fresher than in the city.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|This is the most beautiful place at the camp.",
+  "text": "This is the most beautiful place at the camp.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The path to the peak is very steep.",
+  "text": "The path to the peak is very steep.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Which mountain is the highest?",
+  "text": "Which mountain is the highest?",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|Eagle Peak is the highest.",
+  "text": "Eagle Peak is the highest.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Is the lake deeper than the river?",
+  "text": "Is the lake deeper than the river?",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, it is. It's much deeper.",
+  "text": "Yes, it is. It's much deeper.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|What is the most beautiful place here?",
+  "text": "What is the most beautiful place here?",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|I think the waterfall is the most beautiful.",
+  "text": "I think the waterfall is the most beautiful.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_greta|Excuse me. Which mountain is the highest? I want to take a photo of it.",
+  "text": "Excuse me. Which mountain is the highest? I want to take a photo of it.",
+  "who": "ca_greta",
+  "region": "camp"
+ },
+ {
+  "key": "ca_greta|Eagle Peak! It's higher than I thought. What a view!",
+  "text": "Eagle Peak! It's higher than I thought. What a view!",
+  "who": "ca_greta",
+  "region": "camp"
+ },
+ {
+  "key": "|Eagle Peak is the highest. It's 2,140 metres.",
+  "text": "Eagle Peak is the highest. It's 2,140 metres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Snow Cap is the highest. It's 1,920 metres.",
+  "text": "Snow Cap is the highest. It's 1,920 metres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Eagle Peak is the most high. It is 2,140 metres.",
+  "text": "Eagle Peak is the most high. It is 2,140 metres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Shh! Can you hear that? It's an owl! I think it's in the tallest pine tree, next to the wooden bridge.",
+  "text": "Shh! Can you hear that? It's an owl! I think it's in the tallest pine tree, next to the wooden bridge.",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|You found the owl! It is looking at you with its big eyes.",
+  "text": "You found the owl! It is looking at you with its big eyes.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_walt|I want an easy walk today. Which trail is the shortest?",
+  "text": "I want an easy walk today. Which trail is the shortest?",
+  "who": "ca_walt",
+  "region": "camp"
+ },
+ {
+  "key": "ca_walt|The Lake Trail. Good! It's easier than the others, too.",
+  "text": "The Lake Trail. Good! It's easier than the others, too.",
+  "who": "ca_walt",
+  "region": "camp"
+ },
+ {
+  "key": "|The Lake Trail is the shortest. It's only 2 kilometres.",
+  "text": "The Lake Trail is the shortest. It's only 2 kilometres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The Eagle Peak Trail is the shortest. It's only 2 kilometres.",
+  "text": "The Eagle Peak Trail is the shortest. It's only 2 kilometres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The Lake Trail is the most short. It is 2 kilometres.",
+  "text": "The Lake Trail is the most short. It is 2 kilometres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|You walked a lot today! So, what do you think? Is the forest quieter than the city?",
+  "text": "You walked a lot today! So, what do you think? Is the forest quieter than the city?",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|I agree! And the air is fresher, too.",
+  "text": "I agree! And the air is fresher, too.",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, it is. The forest is much quieter than the city.",
+  "text": "Yes, it is. The forest is much quieter than the city.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, it is. The forest is quietest than the city.",
+  "text": "Yes, it is. The forest is quietest than the city.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, it is. The forest is more quieter than the city.",
+  "text": "Yes, it is. The forest is more quieter than the city.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Great job! You are the best helper at the camp!",
+  "text": "Great job! You are the best helper at the camp!",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Visitors ask me questions all day. Can you help me answer them? Read the signs and listen carefully.",
+  "text": "Visitors ask me questions all day. Can you help me answer them? Read the signs and listen carefully.",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "|The Waterfall Trail is longer than the Lake Trail.",
+  "text": "The Waterfall Trail is longer than the Lake Trail.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The air here is cleaner than in the city.",
+  "text": "The air here is cleaner than in the city.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Silver Falls is the highest waterfall in the valley.",
+  "text": "Silver Falls is the highest waterfall in the valley.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|This is the most beautiful lake I know.",
+  "text": "This is the most beautiful lake I know.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Eagle Peak is higher than Bear Mountain.",
+  "text": "Eagle Peak is higher than Bear Mountain.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Blue Lake is the deepest lake in the valley.",
+  "text": "Blue Lake is the deepest lake in the valley.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The waterfall is the most beautiful place here.",
+  "text": "The waterfall is the most beautiful place here.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The weather today is better than yesterday.",
+  "text": "The weather today is better than yesterday.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|Hey there! I'm Bruno, the camp leader. Every night we sit around this campfire, cook and tell stories.",
+  "text": "Hey there! I'm Bruno, the camp leader. Every night we sit around this campfire, cook and tell stories.",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|Camping is easy if you have the right things. Let me show you!",
+  "text": "Camping is easy if you have the right things. Let me show you!",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "|sleeping bag",
+  "text": "sleeping bag",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|torch",
+  "text": "torch",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|firewood",
+  "text": "firewood",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|campfire",
+  "text": "campfire",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|camping stove",
+  "text": "camping stove",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|marshmallows",
+  "text": "marshmallows",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|matches",
+  "text": "matches",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|rope",
+  "text": "rope",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|hammock",
+  "text": "hammock",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|sleeping mat",
+  "text": "sleeping mat",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|bug spray",
+  "text": "bug spray",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|frying pan",
+  "text": "frying pan",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|tent",
+  "text": "tent",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|campsite",
+  "text": "campsite",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|put up",
+  "text": "put up",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|light a fire",
+  "text": "light a fire",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|outdoors",
+  "text": "outdoors",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|mosquito",
+  "text": "mosquito",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|How many tents are there?",
+  "text": "How many tents are there?",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|How much firewood do we need?",
+  "text": "How much firewood do we need?",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|We don't have much water.",
+  "text": "We don't have much water.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|There are a lot of mosquitoes tonight!",
+  "text": "There are a lot of mosquitoes tonight!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Let's put up the tent before it gets dark.",
+  "text": "Let's put up the tent before it gets dark.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Can you light the fire, please?",
+  "text": "Can you light the fire, please?",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|How many sleeping bags do we have?",
+  "text": "How many sleeping bags do we have?",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "|We have four sleeping bags.",
+  "text": "We have four sleeping bags.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|How much water is there?",
+  "text": "How much water is there?",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "|There isn't much. Only one bottle.",
+  "text": "There isn't much. Only one bottle.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|Do we need a lot of firewood?",
+  "text": "Do we need a lot of firewood?",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, we do. It's a cold night.",
+  "text": "Yes, we do. It's a cold night.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|We need a lot of firewood tonight. There's some behind the green tent, next to an old tree stump.",
+  "text": "We need a lot of firewood tonight. There's some behind the green tent, next to an old tree stump.",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "|You have a big bundle of firewood!",
+  "text": "You have a big bundle of firewood!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|That's a lot of firewood! Thanks. Now the fire will burn all night.",
+  "text": "That's a lot of firewood! Thanks. Now the fire will burn all night.",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "ca_rosa|I want to make tea for everyone. How much water do we have?",
+  "text": "I want to make tea for everyone. How much water do we have?",
+  "who": "ca_rosa",
+  "region": "camp"
+ },
+ {
+  "key": "ca_rosa|Only one bottle? Then I'll get some more from the water pump.",
+  "text": "Only one bottle? Then I'll get some more from the water pump.",
+  "who": "ca_rosa",
+  "region": "camp"
+ },
+ {
+  "key": "|We don't have much water. Only one bottle.",
+  "text": "We don't have much water. Only one bottle.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|We have a lot of water. Ten bottles.",
+  "text": "We have a lot of water. Ten bottles.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|We don't have many water. Only one bottle.",
+  "text": "We don't have many water. Only one bottle.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_dev|It's getting dark and my tent isn't ready! Is there a lot of firewood for the campfire now?",
+  "text": "It's getting dark and my tent isn't ready! Is there a lot of firewood for the campfire now?",
+  "who": "ca_dev",
+  "region": "camp"
+ },
+ {
+  "key": "ca_dev|Great! I'll put up my tent and then I'll come to the fire.",
+  "text": "Great! I'll put up my tent and then I'll come to the fire.",
+  "who": "ca_dev",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, there is. There's a lot of firewood now.",
+  "text": "Yes, there is. There's a lot of firewood now.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, there are. There are many firewood now.",
+  "text": "Yes, there are. There are many firewood now.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|No, there isn't. We don't have many firewood.",
+  "text": "No, there isn't. We don't have many firewood.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|Everything is ready! Come and sit down. Do you want a marshmallow?",
+  "text": "Everything is ready! Come and sit down. Do you want a marshmallow?",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|Tonight is our big campfire night. Can you help me get everything ready?",
+  "text": "Tonight is our big campfire night. Can you help me get everything ready?",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "|How many campers are there tonight? Twelve.",
+  "text": "How many campers are there tonight? Twelve.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|We don't have much water. Let's get some from the pump.",
+  "text": "We don't have much water. Let's get some from the pump.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|There are a lot of stars in the sky tonight.",
+  "text": "There are a lot of stars in the sky tonight.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|How much firewood do we need? A lot!",
+  "text": "How much firewood do we need? A lot!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|There are a lot of mosquitoes here!",
+  "text": "There are a lot of mosquitoes here!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|Hello! I'm Amara. I teach canoeing here on Blue Lake. I love talking about plans: plans for tomorrow and plans for next year!",
+  "text": "Hello! I'm Amara. I teach canoeing here on Blue Lake. I love talking about plans: plans for tomorrow and plans for next year!",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|When you talk about the future, you can use going to, will or might. Let's learn how.",
+  "text": "When you talk about the future, you can use going to, will or might. Let's learn how.",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|canoe",
+  "text": "canoe",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|paddle",
+  "text": "paddle",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|life jacket",
+  "text": "life jacket",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|fishing rod",
+  "text": "fishing rod",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|go hiking",
+  "text": "go hiking",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|graduate",
+  "text": "graduate",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|get married",
+  "text": "get married",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|save money",
+  "text": "save money",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|learn to drive",
+  "text": "learn to drive",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|move house",
+  "text": "move house",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|start a business",
+  "text": "start a business",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|travel abroad",
+  "text": "travel abroad",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|plan",
+  "text": "plan",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|hope",
+  "text": "hope",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|maybe",
+  "text": "maybe",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|next year",
+  "text": "next year",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|future",
+  "text": "future",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|probably",
+  "text": "probably",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|What are you going to do tomorrow?",
+  "text": "What are you going to do tomorrow?",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I'm going to paddle across the lake.",
+  "text": "I'm going to paddle across the lake.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I might go fishing. I'm not sure.",
+  "text": "I might go fishing. I'm not sure.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I hope to start a business one day.",
+  "text": "I hope to start a business one day.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Maybe I'll come back next summer.",
+  "text": "Maybe I'll come back next summer.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|It will probably rain this afternoon.",
+  "text": "It will probably rain this afternoon.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|What are you going to do next year?",
+  "text": "What are you going to do next year?",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|I'm going to travel abroad.",
+  "text": "I'm going to travel abroad.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|Will you come back to the camp?",
+  "text": "Will you come back to the camp?",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|Maybe. I might come back next summer.",
+  "text": "Maybe. I might come back next summer.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|What do you hope to do in the future?",
+  "text": "What do you hope to do in the future?",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|I hope to start a business.",
+  "text": "I hope to start a business.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|Look at the plans board. What is Lily going to do tomorrow?",
+  "text": "Look at the plans board. What is Lily going to do tomorrow?",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|Right. That's a long way. She needs a life jacket!",
+  "text": "Right. That's a long way. She needs a life jacket!",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|She's going to canoe to Pine Island.",
+  "text": "She's going to canoe to Pine Island.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|She's going to go fishing.",
+  "text": "She's going to go fishing.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|She going to canoe to Pine Island.",
+  "text": "She going to canoe to Pine Island.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|You must always wear a life jacket in a canoe. There's a yellow one on the canoe rack, next to the red canoe. Can you get it for Lily?",
+  "text": "You must always wear a life jacket in a canoe. There's a yellow one on the canoe rack, next to the red canoe. Can you get it for Lily?",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|You have a yellow life jacket!",
+  "text": "You have a yellow life jacket!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_lily|A life jacket! Thank you. Now I'm ready for my trip tomorrow.",
+  "text": "A life jacket! Thank you. Now I'm ready for my trip tomorrow.",
+  "who": "ca_lily",
+  "region": "camp"
+ },
+ {
+  "key": "ca_jun|Hi! Are you going to come fishing with me tomorrow?",
+  "text": "Hi! Are you going to come fishing with me tomorrow?",
+  "who": "ca_jun",
+  "region": "camp"
+ },
+ {
+  "key": "ca_jun|OK! If you come, I'll bring an extra fishing rod.",
+  "text": "OK! If you come, I'll bring an extra fishing rod.",
+  "who": "ca_jun",
+  "region": "camp"
+ },
+ {
+  "key": "|I might come. I'm not sure yet.",
+  "text": "I might come. I'm not sure yet.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I might to come. I'm not sure yet.",
+  "text": "I might to come. I'm not sure yet.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, I'm going to come. I'm not sure yet.",
+  "text": "Yes, I'm going to come. I'm not sure yet.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|Thank you! You will be a great canoe teacher one day. Maybe next year!",
+  "text": "Thank you! You will be a great canoe teacher one day. Maybe next year!",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "ca_amara|Every camper writes a plan for tomorrow on the board next to the canoe hut. Can you help me with the campers?",
+  "text": "Every camper writes a plan for tomorrow on the board next to the canoe hut. Can you help me with the campers?",
+  "who": "ca_amara",
+  "region": "camp"
+ },
+ {
+  "key": "|We're going to paddle to Pine Island tomorrow morning.",
+  "text": "We're going to paddle to Pine Island tomorrow morning.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|That bag looks heavy. I'll carry it for you.",
+  "text": "That bag looks heavy. I'll carry it for you.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I might learn to drive next year. I'm not sure.",
+  "text": "I might learn to drive next year. I'm not sure.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I hope I will graduate next year.",
+  "text": "I hope I will graduate next year.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I'm going to learn to drive next year.",
+  "text": "I'm going to learn to drive next year.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|It will probably be sunny tomorrow.",
+  "text": "It will probably be sunny tomorrow.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|She is going to get married in June.",
+  "text": "She is going to get married in June.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|Hello. I'm Ranger Mae. I work at this ranger station. My job is to keep everyone safe in the forest.",
+  "text": "Hello. I'm Ranger Mae. I work at this ranger station. My job is to keep everyone safe in the forest.",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|The forest is beautiful, but it can be dangerous. There are rules, and you must know them.",
+  "text": "The forest is beautiful, but it can be dangerous. There are rules, and you must know them.",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "|trail map",
+  "text": "trail map",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|compass",
+  "text": "compass",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|whistle",
+  "text": "whistle",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|first aid kit",
+  "text": "first aid kit",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|no signal",
+  "text": "no signal",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|bear",
+  "text": "bear",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|snake",
+  "text": "snake",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|poisonous mushroom",
+  "text": "poisonous mushroom",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|trail marker",
+  "text": "trail marker",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|fire danger",
+  "text": "fire danger",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|ranger",
+  "text": "ranger",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|get lost",
+  "text": "get lost",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|danger",
+  "text": "danger",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|dangerous",
+  "text": "dangerous",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|careful",
+  "text": "careful",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|safe",
+  "text": "safe",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|signal",
+  "text": "signal",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|emergency",
+  "text": "emergency",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You must stay on the trail.",
+  "text": "You must stay on the trail.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You mustn't feed the animals.",
+  "text": "You mustn't feed the animals.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You must carry a map and a whistle.",
+  "text": "You must carry a map and a whistle.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|If you get lost, stay where you are.",
+  "text": "If you get lost, stay where you are.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|If you blow your whistle, people will hear you.",
+  "text": "If you blow your whistle, people will hear you.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Be careful! The path is very steep.",
+  "text": "Be careful! The path is very steep.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|What must I take on the trail?",
+  "text": "What must I take on the trail?",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "|You must take a map, water and a whistle.",
+  "text": "You must take a map, water and a whistle.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|Can I feed the deer?",
+  "text": "Can I feed the deer?",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "|No, you mustn't feed the animals.",
+  "text": "No, you mustn't feed the animals.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|What will happen if I get lost?",
+  "text": "What will happen if I get lost?",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "|If you get lost, the rangers will find you.",
+  "text": "If you get lost, the rangers will find you.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_nico|I'm going up the Waterfall Trail now. I have a map. What else must I carry?",
+  "text": "I'm going up the Waterfall Trail now. I have a map. What else must I carry?",
+  "who": "ca_nico",
+  "region": "camp"
+ },
+ {
+  "key": "ca_nico|Water, a whistle and a torch. OK, I'll get them now. Thanks!",
+  "text": "Water, a whistle and a torch. OK, I'll get them now. Thanks!",
+  "who": "ca_nico",
+  "region": "camp"
+ },
+ {
+  "key": "|You must carry water, a whistle and a torch.",
+  "text": "You must carry water, a whistle and a torch.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You mustn't carry water. It's too heavy.",
+  "text": "You mustn't carry water. It's too heavy.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You must to carry water, a whistle and a torch.",
+  "text": "You must to carry water, a whistle and a torch.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|Oh no! Theo isn't back. He called on the radio. He's in the forest west of the ranger station, on a big grey rock next to a yellow trail marker. Please find him!",
+  "text": "Oh no! Theo isn't back. He called on the radio. He's in the forest west of the ranger station, on a big grey rock next to a yellow trail marker. Please find him!",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "ca_theo|You found me! I left the trail and I got lost. I'm so sorry.",
+  "text": "You found me! I left the trail and I got lost. I'm so sorry.",
+  "who": "ca_theo",
+  "region": "camp"
+ },
+ {
+  "key": "ca_theo|It's getting dark. Will we be safe if we walk back now?",
+  "text": "It's getting dark. Will we be safe if we walk back now?",
+  "who": "ca_theo",
+  "region": "camp"
+ },
+ {
+  "key": "ca_theo|OK. I'll stay on the trail with you. Let's go back to the ranger station.",
+  "text": "OK. I'll stay on the trail with you. Let's go back to the ranger station.",
+  "who": "ca_theo",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes. If we stay on the trail, we will be safe.",
+  "text": "Yes. If we stay on the trail, we will be safe.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes. If we will stay on the trail, we are safe.",
+  "text": "Yes. If we will stay on the trail, we are safe.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|No. If we stay on the trail, we will get lost.",
+  "text": "No. If we stay on the trail, we will get lost.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|Theo is safe! Thank you. Theo, next time you mustn't leave the trail!",
+  "text": "Theo is safe! Thank you. Theo, next time you mustn't leave the trail!",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|You were a great help today. If you want a job here one day, you can be a ranger!",
+  "text": "You were a great help today. If you want a job here one day, you can be a ranger!",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|Busy day! Some campers don't read the rules. Can you help me keep them safe?",
+  "text": "Busy day! Some campers don't read the rules. Can you help me keep them safe?",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "|You must carry water on the trail.",
+  "text": "You must carry water on the trail.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You mustn't light a fire outside the fire pit.",
+  "text": "You mustn't light a fire outside the fire pit.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|If you see a bear, walk away slowly.",
+  "text": "If you see a bear, walk away slowly.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You mustn't feed the bears. It's dangerous.",
+  "text": "You mustn't feed the bears. It's dangerous.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|If it rains, we will stay in the tent.",
+  "text": "If it rains, we will stay in the tent.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Pine Mountain Camp · Welcome, campers!",
+  "text": "Pine Mountain Camp · Welcome, campers!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|TRAILS · Lake Trail 2 km (easy) · Waterfall Trail 4 km (medium) · Eagle Peak Trail 9 km (hard)",
+  "text": "TRAILS · Lake Trail 2 km (easy) · Waterfall Trail 4 km (medium) · Eagle Peak Trail 9 km (hard)",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|CAMP RULES · You must stay on the trail. · You mustn’t feed the animals. · You mustn’t swim after dark. · Fires only in the fire pit.",
+  "text": "CAMP RULES · You must stay on the trail. · You mustn’t feed the animals. · You mustn’t swim after dark. · Fires only in the fire pit.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|ON THE TRAIL YOU MUST CARRY · a map · water · a whistle · a torch",
+  "text": "ON THE TRAIL YOU MUST CARRY · a map · water · a whistle · a torch",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|LOOKOUT POINT · Eagle Peak 2,140 m · Snow Cap 1,920 m · Bear Mountain 1,850 m",
+  "text": "LOOKOUT POINT · Eagle Peak 2,140 m · Snow Cap 1,920 m · Bear Mountain 1,850 m",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|CAMP KITCHEN · Water: only 1 bottle left! · Marshmallows: 3 big bags · Sausages: 40",
+  "text": "CAMP KITCHEN · Water: only 1 bottle left! · Marshmallows: 3 big bags · Sausages: 40",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|TOMORROW’S PLANS · Lily: canoe to Pine Island · Jun: go fishing (maybe) · Theo: climb Eagle Peak",
+  "text": "TOMORROW’S PLANS · Lily: canoe to Pine Island · Jun: go fishing (maybe) · Theo: climb Eagle Peak",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|CANOE HIRE · 9:00–17:00 · You must wear a life jacket.",
+  "text": "CANOE HIRE · 9:00–17:00 · You must wear a life jacket.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|Hello! I'm Oren, the chief ranger at Pine Mountain Camp. I think this is the best view of Silver Falls.",
+  "text": "Hello! I'm Oren, the chief ranger at Pine Mountain Camp. I think this is the best view of Silver Falls.",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|If you pass my test, you will be ready for Bayview University!",
+  "text": "If you pass my test, you will be ready for Bayview University!",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "ca_hazel|Eagle Peak is the highest mountain here. It's 2,140 metres high.",
+  "text": "Eagle Peak is the highest mountain here. It's 2,140 metres high.",
+  "who": "ca_hazel",
+  "region": "camp"
+ },
+ {
+  "key": "ca_bruno|How many sleeping bags do we need?",
+  "text": "How many sleeping bags do we need?",
+  "who": "ca_bruno",
+  "region": "camp"
+ },
+ {
+  "key": "ca_rosa|We need nine. There are nine campers tonight.",
+  "text": "We need nine. There are nine campers tonight.",
+  "who": "ca_rosa",
+  "region": "camp"
+ },
+ {
+  "key": "ca_lily|Tomorrow I'm going to canoe to Pine Island. I might go fishing in the afternoon.",
+  "text": "Tomorrow I'm going to canoe to Pine Island. I might go fishing in the afternoon.",
+  "who": "ca_lily",
+  "region": "camp"
+ },
+ {
+  "key": "ca_mae|If you see a bear, don't run. Walk away slowly and make a lot of noise.",
+  "text": "If you see a bear, don't run. Walk away slowly and make a lot of noise.",
+  "who": "ca_mae",
+  "region": "camp"
+ },
+ {
+  "key": "|TRAILS. Lake Trail 2 km (easy). Waterfall Trail 4 km (medium). Eagle Peak Trail 9 km (hard)",
+  "text": "TRAILS. Lake Trail 2 km (easy). Waterfall Trail 4 km (medium). Eagle Peak Trail 9 km (hard)",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|CAMP RULES. You must stay on the trail.. You mustn’t feed the animals.. You mustn’t swim after dark.. Fires only in the fire pit.",
+  "text": "CAMP RULES. You must stay on the trail.. You mustn’t feed the animals.. You mustn’t swim after dark.. Fires only in the fire pit.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I'm going to go hiking.",
+  "text": "I'm going to go hiking.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Yes, I am.",
+  "text": "Yes, I am.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|It was very beautiful.",
+  "text": "It was very beautiful.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Two kilometres.",
+  "text": "Two kilometres.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I'm going to travel abroad next year.",
+  "text": "I'm going to travel abroad next year.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|What do we need for the campfire?",
+  "text": "What do we need for the campfire?",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "|We need a lot of firewood.",
+  "text": "We need a lot of firewood.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|Excellent! You passed. Next stop: Bayview University!",
+  "text": "Excellent! You passed. Next stop: Bayview University!",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|Good try! If you practise a little more, you will pass next time.",
+  "text": "Good try! If you practise a little more, you will pass next time.",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|Tell me about a beautiful place in nature that you know. Is it bigger than Blue Lake? What are you going to do on your next trip?",
+  "text": "Tell me about a beautiful place in nature that you know. Is it bigger than Blue Lake? What are you going to do on your next trip?",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "ca_theo|Tomorrow I will climb Eagle Peak. But this time I will stay on the trail!",
+  "text": "Tomorrow I will climb Eagle Peak. But this time I will stay on the trail!",
+  "who": "ca_theo",
+  "region": "camp"
+ },
+ {
+  "key": "ca_greta|I saw an eagle this morning. It was bigger than my cat!",
+  "text": "I saw an eagle this morning. It was bigger than my cat!",
+  "who": "ca_greta",
+  "region": "camp"
+ },
+ {
+  "key": "ca_walt|I came to this camp fifty years ago. It's still the most beautiful place in the world.",
+  "text": "I came to this camp fifty years ago. It's still the most beautiful place in the world.",
+  "who": "ca_walt",
+  "region": "camp"
+ },
+ {
+  "key": "ca_rosa|Tonight we're having sausages. We have a lot of them!",
+  "text": "Tonight we're having sausages. We have a lot of them!",
+  "who": "ca_rosa",
+  "region": "camp"
+ },
+ {
+  "key": "ca_dev|This tent has too many poles. I need some help!",
+  "text": "This tent has too many poles. I need some help!",
+  "who": "ca_dev",
+  "region": "camp"
+ },
+ {
+  "key": "ca_lily|I'm going to see the sunrise from Pine Island tomorrow.",
+  "text": "I'm going to see the sunrise from Pine Island tomorrow.",
+  "who": "ca_lily",
+  "region": "camp"
+ },
+ {
+  "key": "ca_jun|I haven't caught many fish today. Maybe tomorrow!",
+  "text": "I haven't caught many fish today. Maybe tomorrow!",
+  "who": "ca_jun",
+  "region": "camp"
+ },
+ {
+  "key": "ca_nico|If it is sunny tomorrow, I will go up to the waterfall again.",
+  "text": "If it is sunny tomorrow, I will go up to the waterfall again.",
+  "who": "ca_nico",
+  "region": "camp"
+ },
+ {
+  "key": "ca_ivy|I love marshmallows! I want a lot of them!",
+  "text": "I love marshmallows! I want a lot of them!",
+  "who": "ca_ivy",
+  "region": "camp"
+ },
+ {
+  "key": "ca_oren|Please learn the four topics at the camp first. Then come back to the waterfall viewpoint for the test.",
+  "text": "Please learn the four topics at the camp first. Then come back to the waterfall viewpoint for the test.",
+  "who": "ca_oren",
+  "region": "camp"
+ },
+ {
+  "key": "|Welcome to Pine Mountain Camp!",
+  "text": "Welcome to Pine Mountain Camp!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Where do you want to go?",
+  "text": "Where do you want to go?",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|ranger station",
+  "text": "ranger station",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|lookout point",
+  "text": "lookout point",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|canoe rack",
+  "text": "canoe rack",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|camp kitchen",
+  "text": "camp kitchen",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The bus leaves after you pass the test at the waterfall viewpoint.",
+  "text": "The bus leaves after you pass the test at the waterfall viewpoint.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|This part of town is coming soon!",
+  "text": "This part of town is coming soon!",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|bus",
+  "text": "bus",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|I go to the market by bus.",
+  "text": "I go to the market by bus.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|caravan",
+  "text": "caravan",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|They sleep in a caravan.",
+  "text": "They sleep in a caravan.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|water pump",
+  "text": "water pump",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Get some water from the water pump.",
+  "text": "Get some water from the water pump.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|pine cone",
+  "text": "pine cone",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|There are pine cones under the tree.",
+  "text": "There are pine cones under the tree.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|tree stump",
+  "text": "tree stump",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|You can sit on the tree stump.",
+  "text": "You can sit on the tree stump.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|clothesline",
+  "text": "clothesline",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|My T-shirt is on the clothesline.",
+  "text": "My T-shirt is on the clothesline.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|log cabin",
+  "text": "log cabin",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The ranger station is a log cabin.",
+  "text": "The ranger station is a log cabin.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|tree",
+  "text": "tree",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The tree is very tall.",
+  "text": "The tree is very tall.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|log bench",
+  "text": "log bench",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|We sit on log benches around the fire.",
+  "text": "We sit on log benches around the fire.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|picnic table",
+  "text": "picnic table",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Let's eat at the picnic table.",
+  "text": "Let's eat at the picnic table.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|jetty",
+  "text": "jetty",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The canoes are next to the jetty.",
+  "text": "The canoes are next to the jetty.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|reeds",
+  "text": "reeds",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The ducks hide in the reeds.",
+  "text": "The ducks hide in the reeds.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|rock",
+  "text": "rock",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The turtle is on the rock.",
+  "text": "The turtle is on the rock.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|fire pit",
+  "text": "fire pit",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Make a fire only in the fire pit.",
+  "text": "Make a fire only in the fire pit.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|bridge",
+  "text": "bridge",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Walk over the bridge.",
+  "text": "Walk over the bridge.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|flowers",
+  "text": "flowers",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The flowers smell nice.",
+  "text": "The flowers smell nice.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|binoculars",
+  "text": "binoculars",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|Look at the mountains through the binoculars.",
+  "text": "Look at the mountains through the binoculars.",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|mountain",
+  "text": "mountain",
+  "who": "",
+  "region": "camp"
+ },
+ {
+  "key": "|The mountains are very big.",
+  "text": "The mountains are very big.",
+  "who": "",
+  "region": "camp"
  }
 ]

@@ -24,6 +24,7 @@ const REG = {
   clinic: { data: () => import('./data_clinic.js'), world: () => import('./world_clinic.js').then(m => m.buildClinic), topics: ['cl_symptoms', 'cl_booking', 'cl_pharmacy', 'cl_emergency'] },
   station: { data: () => import('./data_station.js'), world: () => import('./world_station.js').then(m => m.buildStation), topics: ['st_tickets', 'st_times', 'st_city', 'st_story'] },
   office: { data: () => import('./data_office.js'), world: () => import('./world_office.js').then(m => m.buildOffice), topics: ['of_work', 'of_phone', 'of_email', 'of_meeting'] },
+  camp: { data: () => import('./data_camp.js'), world: () => import('./world_camp.js').then(m => m.buildCamp), topics: ['ca_nature', 'ca_camping', 'ca_plans', 'ca_safety'] },
 };
 const regInfo = id => REGIONS.find(r => r.id === id);
 const built = id => !!REG[id];

@@ -93,6 +93,14 @@ VOICES = {
     'of_raj': ('en-IN-PrabhatNeural', 2, -2), 'of_wade': ('en-US-GuyNeural', -4, -6),
     'of_tess': ('en-NZ-MollyNeural', -4, -4), 'of_omari': ('en-KE-ChilembaNeural', 2, 2),
     'of_greta': ('en-ZA-LeahNeural', -12, -12),
+    # Vùng 11 · Pine Mountain Camp
+    'ca_hazel': ('en-CA-ClaraNeural', 6, 8), 'ca_bruno': ('en-US-BrianNeural', -4, -10),
+    'ca_amara': ('en-NG-EzinneNeural', 2, 4), 'ca_mae': ('en-GB-LibbyNeural', -4, -4),
+    'ca_oren': ('en-GB-ThomasNeural', -12, -16), 'ca_theo': ('en-SG-WayneNeural', 6, 16),
+    'ca_greta': ('en-AU-NatashaNeural', -10, -10), 'ca_walt': ('en-US-RogerNeural', -14, -10),
+    'ca_rosa': ('en-US-AriaNeural', 2, -2), 'ca_dev': ('en-IN-PrabhatNeural', 2, -4),
+    'ca_lily': ('en-GB-SoniaNeural', 2, 6), 'ca_jun': ('en-HK-SamNeural', 0, 2),
+    'ca_nico': ('en-AU-WilliamMultilingualNeural', 2, -4), 'ca_ivy': ('en-GB-MaisieNeural', 0, 0),
 }
 SLOW = -30  # đọc chậm: giảm thêm
 
