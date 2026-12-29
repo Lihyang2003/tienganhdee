@@ -115,7 +115,7 @@ function makeQs(T) {
   else { const it = pick(its, 1)[0]; qs.push({ k: 'listen-en', it, ask: 'Nghe và chọn câu bạn nghe được', opts: [it.en, ...distract(it, 'en')] }); }
   { const it = pick(W.length >= 4 ? W : its, 1)[0]; qs.push({ k: 'read', it, ask: 'Đọc và chọn nghĩa đúng', opts: [it.vi, ...distract(it, 'vi')] }); }
   { const it = pick(its, 1)[0]; qs.push({ k: 'read-vi', it, ask: 'Chọn câu tiếng Anh đúng nghĩa', opts: [it.en, ...distract(it, 'en')] }); }
-  const longS = Sn.filter(s => s.en.split(' ').length >= 3);
+  const nW = s => s.en.split(' ').length, fitS = Sn.filter(s => nW(s) >= 3 && nW(s) <= 14), longS = fitS.length ? fitS : Sn.filter(s => nW(s) >= 3); // xếp chữ: tránh câu quá dài
   if (longS.length) { const it = pick(longS, 1)[0]; qs.push({ k: 'order', it, ask: 'Xếp lại thành câu đúng' }); }
   if (T.pairs?.length) { const p = pick(T.pairs, 1)[0]; const others = shuffle(T.pairs.filter(x => x !== p).map(x => x.a)).slice(0, 2); const extra = shuffle(its.filter(x => isSent(x.en) && x.en !== p.a && !others.includes(x.en))).slice(0, 3 - others.length).map(x => x.en); qs.push({ k: 'reply', p, who: T.npc, ask: 'Nghe câu hỏi và chọn câu trả lời', opts: [p.a, ...others, ...extra] }); }
   if (T.grammar?.quiz?.length) { const g = pick(T.grammar.quiz, 1)[0]; qs.push({ k: 'gram', g, ask: 'Chọn từ đúng cho chỗ trống', opts: [g.a, ...g.bad] }); }
@@ -197,8 +197,8 @@ export async function replyStep(st) {
   const c = open(head(st.line.who, S.NPCS[st.line.who]?.name || '', 'Trả lời bằng tiếng Anh'));
   return new Promise(res => {
     const opts = shuffle([st.ok, ...st.bad]);
-    const v = c.view(`<div class="qt"><span class="en">${esc(st.line.en)}</span>${S.vi ? esc(st.line.vi) : ''}</div><div class="row" style="margin-bottom:12px"><button class="btn" data-p>${ICON.play}Nghe lại</button></div>
-      <div class="qk">CHỌN CÂU TRẢ LỜI · HOẶC BẤM MIC VÀ NÓI</div><div class="opts" style="margin-top:8px">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div><div class="sb" style="margin-top:12px"></div><div class="fb"></div>`);
+    const v = c.view(`<div class="qt${st.line.en.length > 70 ? ' long' : ''}"><span class="en">${esc(st.line.en)}</span>${S.vi ? esc(st.line.vi) : ''}</div>
+      <div class="row qrow"><button class="btn sm" data-p>${ICON.play}Nghe lại</button><span class="qk">CHỌN CÂU TRẢ LỜI · HOẶC BẤM MIC VÀ NÓI</span></div><div class="opts${opts.some(o => o.length > 60) ? ' long' : ''}" style="margin-top:8px">${opts.map((o, i) => `<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div><div class="sb" style="margin-top:12px"></div><div class="fb"></div>`);
     v.querySelector('[data-p]').onclick = () => say(st.line.en, st.line.who);
     const fb = v.querySelector('.fb');
     const judge = (o, bySpeech) => {
@@ -277,6 +277,13 @@ export async function review(list) {
 }
 
 // ---------- trò chuyện tự do với người dân (Claude trả lời) ----------
+// Độ khó câu trả lời của Claude theo cấp độ vùng
+const LEVEL_RULE = {
+  A1: 'use only very simple A1 English, 1 or 2 short sentences.',
+  A2: 'use clear A2 English, 2 or 3 sentences of 8 to 15 words, everyday words, simple linking words (because, so, when, but).',
+  B1: 'use natural B1 English, 2 to 4 sentences, richer vocabulary and B1 structures (relative clauses, present perfect, conditionals, linking words like although, however, as a result); give a reason or opinion, not just facts.',
+  'B1+': 'use natural upper-B1 English close to B2, 3 or 4 sentences, precise vocabulary and collocations, varied structures (passive, perfect forms, conditionals, reported speech, although / whereas / as a result); give an opinion with a reason and an example.',
+};
 export async function freeTalk(FT) {
   const sample = await Promise.race([window.claude?.use?.('sample') ?? null, new Promise(r => setTimeout(() => r(null), 6000))]).catch(() => null);
   const who = S.NPCS[FT.npc], nm = FT.name || who?.name || 'Friend';
@@ -294,7 +301,7 @@ export async function freeTalk(FT) {
     if (++turns > 8) { hist.push({ who: 'npc', en: 'It was lovely to talk with you. See you later!', vi: 'Nói chuyện với cháu vui lắm. Hẹn gặp lại!' }); draw(); return; }
     wait = true; hist.push({ who: 'npc', en: '…', vi: '' }); draw();
     const convo = hist.slice(0, -1).map(m => `${m.who === 'me' ? 'Learner' : nm}: ${m.en}`).join('\n');
-    const prompt = `${FT.persona}\nReply to the learner's last message as ${nm}. Rules: use only very simple A1 English, 1 or 2 short sentences, then ask one easy follow-up question about the learner (${FT.follow || 'name, country, age, family, home'}). Be warm. If the learner's last message has a grammar or word mistake, give a corrected natural version in fix_en, else fix_en is "". tip_vi is a very short Vietnamese explanation of the fix, else "". reply_vi is a natural Vietnamese translation of reply_en.\nConversation:\n${convo}\nAnswer only with JSON: {"reply_en": string, "reply_vi": string, "fix_en": string, "tip_vi": string}`;
+    const prompt = `${FT.persona}\nReply to the learner's last message as ${nm}. Rules: ${LEVEL_RULE[FT.lv] || LEVEL_RULE.A1} Then ask one follow-up question about the learner (${FT.follow || 'name, country, age, family, home'}). Be warm. If the learner's last message has a grammar or word mistake, give a corrected natural version in fix_en, else fix_en is "". tip_vi is a very short Vietnamese explanation of the fix, else "". reply_vi is a natural Vietnamese translation of reply_en.\nConversation:\n${convo}\nAnswer only with JSON: {"reply_en": string, "reply_vi": string, "fix_en": string, "tip_vi": string}`;
     try {
       const r = await sample.json(prompt, { modelTier: 'default' });
       hist.pop(); const me = hist[hist.length - 1];

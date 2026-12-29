@@ -265,7 +265,7 @@ async function mayor() {
     return;
   }
   const v = await line(D.FREE_TALK.open, { buttons: [{ t: 'Trò chuyện tự do', v: 'chat', cls: 'pri' }, { t: 'Thi lại', v: 'test' }, { t: 'Tạm biệt', v: 'bye' }] });
-  if (v === 'chat') await L.freeTalk(D.FREE_TALK);
+  if (v === 'chat') await L.freeTalk({ ...D.FREE_TALK, lv: regInfo(R)?.n >= 14 ? 'B1+' : regInfo(R)?.lv });
   if (v === 'test') { const r = await L.runTest(D.TEST, D.META.title); if (r) test.best = Math.max(test.best, r.score); }
 }
 // xe buýt: đi thẳng tới vùng kề bên, hoặc mở bản đồ để chọn bất kỳ vùng nào đã dựng
