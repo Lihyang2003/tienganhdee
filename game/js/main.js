@@ -2,7 +2,7 @@
 import * as THREE from 'three';
 import { makePlayer } from './player.js';
 import { REGIONS, LEVELS } from './data_regions.js';
-import { sky as makeSky } from './build.js';
+import { makeGfx } from './gfx.js';
 import { ctx, loadVoice, music, sfx, speech, say } from './audio.js';
 import { ROAD } from './data_road.js';
 import { $, esc, S, toast, line, talk, modal, closeModal, isBusy, imgBg, ICON, hold, release } from './ui.js';
@@ -55,27 +55,22 @@ const prevDone = id => { const n = regInfo(id)?.n; if (n === 1) return true; con
 
 // ---------- cảnh 3D ----------
 const canvas = $('c');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: !touch, powerPreference: 'high-performance' });
-renderer.setPixelRatio(Math.min(devicePixelRatio, touch ? 1.5 : 1.75));
-renderer.setSize(innerWidth, innerHeight);
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
-renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
 const scene = new THREE.Scene();
-scene.fog = new THREE.Fog(0xcfe6f2, 60, 230);
+scene.fog = new THREE.Fog(0xcfe6f2, 70, 480);
 const camera = new THREE.PerspectiveCamera(touch ? 74 : 70, innerWidth / innerHeight, .08, 600);
 camera.rotation.order = 'YXZ';
-const SUN = new THREE.Vector3(.5, .62, -.6).normalize();
-const hemi = new THREE.HemisphereLight(0xd8ecff, 0x7a8a4a, 1.35);
-const sun = new THREE.DirectionalLight(0xfff0d6, 2.6);
-sun.castShadow = true; sun.shadow.mapSize.set(touch ? 1024 : 2048, touch ? 1024 : 2048);
-Object.assign(sun.shadow.camera, { left: -34, right: 34, top: 34, bottom: -34, near: 1, far: 160 }); sun.shadow.bias = -.0006; sun.shadow.normalBias = .04;
+const hemi = new THREE.HemisphereLight(0xd8ecff, 0x7a8a4a, .5), sun = new THREE.DirectionalLight(0xfff0d6, 3); sun.castShadow = true;
 scene.add(hemi, sun, sun.target);
-const KEEP = new Set([hemi, sun, sun.target]);
+const gfx = makeGfx(renderer, scene, camera, { hemi, sun }, { touch }); scene.add(...gfx.lights);
+gfx.config(save.opts);
+const KEEP = new Set([hemi, sun, sun.target, ...gfx.lights]);
 
 let R = null, D = null, P = null;
 const W = {}; // cảnh hiện tại (người chơi giữ tham chiếu này, đổi vùng thì thay nội dung)
-const raycaster = new THREE.Raycaster();
-addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+const raycaster = new THREE.Raycaster(); raycaster.layers.enableAll(); // bản gốc đã gộp nằm ở lớp ẩn nhưng vẫn bấm được
+addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); gfx.resize(); });
 
 function clearScene() {
   for (const o of [...scene.children]) {
@@ -92,7 +87,7 @@ async function loadRegion(id, onProg) {
   const nw = build(scene, { mobile: touch });
   for (const k of Object.keys(W)) delete W[k];
   Object.assign(W, nw);
-  scene.add(makeSky());
+  gfx.region(W, Object.assign({}, W.spawn, save.pos[id] || {}));
   setupSpots(); $('roadw').hidden = true;
   onProg?.(.5);
   if (!P) P = makePlayer(camera, canvas, W, { interact: () => interact(aimed), tap: tapAt, blocked: () => toast('Đường bị chắn, đi vòng nhé') });
@@ -323,6 +318,8 @@ function openSettings() {
     <div class="opts" style="grid-template-columns:1fr">
       <button class="opt" data-k="vi">Hiện nghĩa tiếng Việt dưới câu thoại: <b>${save.opts.vi ? 'Bật' : 'Tắt'}</b></button>
       <button class="opt" data-k="music">Nhạc nền: <b>${save.opts.music ? 'Bật' : 'Tắt'}</b></button>
+      <button class="opt" data-k="gfx">Đồ hoạ: <b>${{ auto: 'Tự động', high: 'Cao', mid: 'Vừa', low: 'Thấp' }[save.opts.gfx || 'auto']}</b></button>
+      <button class="opt" data-k="tod">Thời gian trong game: <b>${{ auto: 'Tự đổi', day: 'Ban ngày', sunset: 'Hoàng hôn', night: 'Ban đêm' }[save.opts.tod || 'auto']}</b></button>
       <button class="opt" data-k="mic">Thử micro và chấm giọng nói</button>
       <button class="opt" data-k="reset">Chơi lại từ đầu (xoá tiến trình)</button>
     </div>
@@ -332,10 +329,19 @@ function openSettings() {
     const k = b.dataset.k; sfx.click();
     if (k === 'vi') { save.opts.vi = S.vi = !save.opts.vi; }
     if (k === 'music') { save.opts.music = !save.opts.music; music(save.opts.music); }
+    if (k === 'tod') { const L = ['auto', 'day', 'sunset', 'night']; save.opts.tod = L[(L.indexOf(save.opts.tod || 'auto') + 1) % 4]; gfx.setTod(save.opts.tod); }
+    if (k === 'gfx') { const L = ['auto', 'high', 'mid', 'low']; save.opts.gfx = L[(L.indexOf(save.opts.gfx || 'auto') + 1) % 4]; clearTimeout(gfxT); gfxT = setTimeout(rebuild, 900); }
     if (k === 'mic') { closeModal(); await L.wordCard({ en: 'Hello! Nice to meet you.', vi: 'Xin chào! Rất vui được gặp bạn.' }, 'Thử micro'); return; }
     if (k === 'reset') { if (b.dataset.sure) { localStorage.removeItem(KEY); save = fresh(); hot?.snapshot?.(() => ({ save })); location.reload(); return; } b.dataset.sure = 1; b.innerHTML = '<b style="color:var(--bad)">Bấm lần nữa để xoá hết tiến trình</b>'; return; }
     persist(); closeModal(); openSettings();
   });
+}
+// đổi mức đồ hoạ: dựng lại vùng đang đứng (đợi người chơi bấm xong)
+let gfxT = 0, gfxBusy = false;
+async function rebuild() {
+  if (gfxBusy) { gfxT = setTimeout(rebuild, 400); return; } gfxBusy = true;
+  save.pos[R] = { x: +P.x.toFixed(2), z: +P.z.toFixed(2), yaw: +P.yaw.toFixed(3) }; persist(); gfx.config(save.opts);
+  try { await loadRegion(R); } finally { gfxBusy = false; } toast('Đã đổi mức đồ hoạ');
 }
 $('bMap').onclick = () => { sfx.click(); if (!isBusy()) openMap(); };
 $('regionChip').onclick = $('bMap').onclick;
@@ -377,6 +383,8 @@ function tapAt(x, y) {
 }
 
 // ---------- khởi động ----------
+// đo hiệu năng (chỉ dùng khi ?dev)
+async function stats() { renderer.info.autoReset = false; renderer.info.reset(); const t0 = performance.now(); let n = 0; await new Promise(r => { const f = () => (++n >= 60 ? r() : requestAnimationFrame(f)); requestAnimationFrame(f); }); const i = renderer.info.render, k = n; const o = { fps: Math.round(1000 * n / (performance.now() - t0)), calls: Math.round(i.calls / k), tris: Math.round(i.triangles / k), ...gfx.info() }; renderer.info.autoReset = true; return o; }
 let started = false, last = performance.now(), saveT = 0, spotT = 0;
 async function boot(hotData) {
   const hs = migrate(hotData?.save); if (hs) save = hs;
@@ -393,7 +401,7 @@ async function boot(hotData) {
   const resume = !!save.pos[R];
   prog(1); lbl.textContent = resume ? 'Sẵn sàng · chơi tiếp' : 'Sẵn sàng!';
   $('bStart').disabled = false; $('bStart').textContent = resume ? 'Chơi tiếp' : 'Bắt đầu';
-  if (DEV) window.__mb = { save: () => save, W, P, interact, TS, refresh, L, speech, travel, go: (x, z) => { P.x = x; P.z = z; }, start: () => $('bStart').click(), get R() { return R; }, get D() { return D; } };
+  if (DEV) window.__mb = { renderer, scene, camera, gfx, stats, save: () => save, W, P, interact, TS, refresh, L, speech, travel, go: (x, z) => { P.x = x; P.z = z; }, start: () => $('bStart').click(), get R() { return R; }, get D() { return D; } };
 }
 $('bStart').onclick = async () => {
   ctx(); sfx.chime(); music(save.opts.music);
@@ -407,12 +415,11 @@ function frame(now) {
   const dt = Math.min(.05, Math.max(0, (now - last) / 1000)); last = now; const t = now / 1000;
   if (!W.update) return;
   if (started) { P.update(dt); aim(); }
-  else { P.yaw += dt * .04; camera.position.set(P.x, 1.62, P.z); camera.rotation.set(-.02, P.yaw, 0, 'YXZ'); }
+  else { if (!DEV) P.yaw += dt * .04; camera.position.set(P.x, 1.62, P.z); camera.rotation.set(DEV ? P.pitch : -.02, P.yaw, 0, 'YXZ'); }
   W.update(dt, t, P);
   for (const s of W.spots || []) if (s.sp?.visible) { s.sp.position.y = (s.y ?? 1.5) + Math.sin(t * 2.4 + s.ph) * .12; s.sp.material.rotation = t * .8 + s.ph; s.sp.scale.setScalar(.55 + Math.sin(t * 4 + s.ph) * .08); }
   if (started && (spotT += dt) > .2) { spotT = 0; checkSpots(); }
-  sun.target.position.set(P.x, 0, P.z); sun.position.copy(sun.target.position).addScaledVector(SUN, 70);
-  renderer.render(scene, camera);
+  gfx.update(dt, t, P); gfx.render();
   if (started && (saveT += dt) > 3) { saveT = 0; save.pos[R] = { x: +P.x.toFixed(2), z: +P.z.toFixed(2), yaw: +P.yaw.toFixed(3) }; persist(); }
 }
 hot?.ready ? hot.ready(boot) : boot(hot?.data ?? {});

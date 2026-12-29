@@ -12,7 +12,7 @@ export default async (page, shot) => {
   await page.click('#bMap'); await page.waitForTimeout(600); await shot('map');
   const go = await page.$$eval('[data-go]', a => a.map(e => e.dataset.go)); console.log('map can go', JSON.stringify(go));
   await page.click('[data-go="office"]');
-  await page.waitForFunction(() => window.__mb.R === 'office', null, { timeout: 60000 }); await page.waitForTimeout(1500); await drive(page);
+  await page.waitForFunction(() => window.__mb.R === 'office', null, { timeout: 60000 }); await page.waitForTimeout(4000); await drive(page);
   console.log('now in', await page.evaluate(() => window.__mb.R)); await shot('office');
   await page.evaluate(() => { const m = window.__mb, e = m.W.ias.find(e => e.id === 'gate_bus'); m.P.x = e.x; m.P.z = e.z + 1.6; m.P.face(e.x, e.z); setTimeout(() => m.interact(e), 0); });
   await page.waitForTimeout(900); await shot('bus');

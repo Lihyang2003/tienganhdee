@@ -339,7 +339,7 @@ export function buildCamp(scene, Q) {
   for (const [x, z, ry] of [[-38.6, 13.2, 0], [-26.8, 12.6, -.3]]) { add(logBench(2), x, z, ry); solid(x - 1.1, z - .35, x + 1.1, z + .35); }
 
   // ---------- núi xa phía nam (Eagle Peak cao nhất), dãy núi quanh trại ----------
-  const peak = (x, z, r, h, cc) => { const m = new THREE.Mesh(new THREE.ConeGeometry(r, h, 7), B.mat(cc)); m.position.set(x, h / 2 - 6, z); scene.add(m); const s = new THREE.Mesh(new THREE.ConeGeometry(r * .32, h * .32, 7), B.mat(0xf4f7f8)); s.position.set(x, h - 6 - h * .16 + .5, z); scene.add(s); };
+  const peak = (x, z, r, h, cc) => { const m = B.peak(r, h, cc); m.position.set(x, h / 2 - 6, z); scene.add(m); };
   peak(8, 135, 42, 96, 0x6f8a7a); peak(-58, 128, 36, 78, 0x7a958a); peak(74, 122, 34, 70, 0x5f7a6e); peak(-20, 150, 30, 60, 0x82a090); peak(40, 160, 30, 64, 0x7a958a);
   add(B.mountains());
 
